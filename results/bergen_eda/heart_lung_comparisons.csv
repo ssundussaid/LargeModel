@@ -1,0 +1,9 @@
+Grouping_variable,Target,Group,Sample_size,Positive_cases,Prevalence
+COPD_control,sign_CACS,0,424,134,31.60377358490566
+COPD_control,sign_CACS,1,333,186,55.85585585585585
+COPD_control,cor_stenosis,0,371,21,5.660377358490567
+COPD_control,cor_stenosis,1,254,32,12.598425196850393
+sign_CACS,COPD_control,0,437,147,33.63844393592677
+sign_CACS,COPD_control,1,320,186,58.12500000000001
+cor_stenosis,COPD_control,0,572,222,38.81118881118881
+cor_stenosis,COPD_control,1,53,32,60.37735849056604
