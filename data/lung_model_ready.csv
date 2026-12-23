@@ -1,0 +1,4810 @@
+Age,Gender,Smoking Status,Lung Capacity,Disease Type
+71.0,Female,No,4.49,COPD
+34.0,Female,Yes,,Bronchitis
+80.0,Male,Yes,1.95,COPD
+40.0,Female,Yes,,Bronchitis
+43.0,Male,Yes,4.6,COPD
+22.0,Female,No,3.65,Bronchitis
+41.0,Male,Yes,2.98,Asthma
+72.0,Male,,2.61,Lung Cancer
+21.0,Female,No,4.05,Lung Cancer
+49.0,Male,Yes,5.7,Pneumonia
+57.0,Female,Yes,4.36,Bronchitis
+21.0,Male,No,1.37,Pneumonia
+83.0,Male,No,3.3,Pneumonia
+79.0,Male,Yes,5.45,Bronchitis
+40.0,Female,No,1.47,Lung Cancer
+,Female,No,5.94,Bronchitis
+77.0,Male,Yes,5.75,Asthma
+41.0,Female,,1.39,Pneumonia
+68.0,,Yes,5.67,Pneumonia
+61.0,Female,Yes,5.22,Pneumonia
+34.0,Male,No,3.2,Pneumonia
+81.0,Male,Yes,4.17,Bronchitis
+81.0,Male,Yes,4.87,Lung Cancer
+66.0,Male,,1.17,Lung Cancer
+81.0,Female,Yes,3.97,Pneumonia
+70.0,Female,No,1.93,Bronchitis
+74.0,Male,No,2.73,Pneumonia
+83.0,Male,No,2.74,Asthma
+22.0,Male,Yes,3.35,Asthma
+70.0,Female,No,2.67,Lung Cancer
+26.0,Male,No,1.54,Pneumonia
+40.0,Male,Yes,1.73,Asthma
+58.0,Female,No,1.17,COPD
+37.0,Female,Yes,3.35,Asthma
+23.0,Female,No,5.77,Pneumonia
+79.0,Female,No,1.58,Pneumonia
+33.0,Male,No,5.73,Asthma
+28.0,Female,No,4.67,Pneumonia
+72.0,Female,Yes,4.19,Pneumonia
+79.0,Male,No,5.13,Lung Cancer
+63.0,Male,Yes,1.53,Pneumonia
+27.0,Female,No,3.52,Bronchitis
+66.0,Male,No,4.49,Lung Cancer
+54.0,Female,No,3.93,Lung Cancer
+55.0,Female,No,5.16,Bronchitis
+,Female,No,1.36,Asthma
+23.0,Male,No,4.45,COPD
+25.0,Male,Yes,2.9,Asthma
+73.0,Male,No,2.7,Bronchitis
+,Male,Yes,4.1,COPD
+73.0,Female,No,5.45,COPD
+82.0,Female,Yes,3.48,COPD
+37.0,Female,Yes,5.12,Bronchitis
+53.0,,No,1.51,Pneumonia
+81.0,Female,Yes,1.31,COPD
+33.0,Female,No,1.26,COPD
+67.0,Female,No,2.9,Asthma
+34.0,Female,No,2.69,COPD
+81.0,Male,Yes,4.59,COPD
+59.0,Male,Yes,4.71,Bronchitis
+72.0,,Yes,1.25,Lung Cancer
+43.0,Male,No,2.11,Asthma
+45.0,Female,No,2.37,Asthma
+79.0,Male,Yes,3.74,Asthma
+60.0,Female,No,1.72,Bronchitis
+48.0,Male,Yes,1.67,Bronchitis
+64.0,Male,Yes,5.02,Bronchitis
+84.0,Female,Yes,1.9,Asthma
+28.0,Female,No,3.03,Pneumonia
+20.0,Male,Yes,2.78,Lung Cancer
+27.0,Female,Yes,4.96,COPD
+82.0,Male,Yes,3.55,COPD
+30.0,Male,Yes,,Pneumonia
+27.0,,Yes,4.69,Lung Cancer
+54.0,Female,Yes,2.98,COPD
+54.0,Male,Yes,2.31,Pneumonia
+52.0,Male,No,2.88,Bronchitis
+24.0,,No,3.49,Asthma
+60.0,,No,2.72,Lung Cancer
+26.0,Female,Yes,2.99,Asthma
+31.0,Male,No,1.1,Pneumonia
+,Female,No,,COPD
+52.0,,No,1.85,Asthma
+67.0,Male,Yes,1.22,Bronchitis
+42.0,Female,No,4.27,Lung Cancer
+81.0,Female,No,4.87,Pneumonia
+56.0,Male,Yes,5.07,COPD
+63.0,Female,No,3.47,Bronchitis
+54.0,Male,Yes,2.03,Lung Cancer
+84.0,Male,No,4.69,Lung Cancer
+66.0,Male,Yes,4.5,Bronchitis
+22.0,Female,No,2.23,COPD
+20.0,Male,No,5.52,Lung Cancer
+24.0,Female,No,1.52,Pneumonia
+33.0,Male,Yes,5.91,Asthma
+46.0,,No,5.3,Pneumonia
+28.0,Female,Yes,4.44,Lung Cancer
+34.0,Male,Yes,5.69,Asthma
+61.0,Female,Yes,4.61,Bronchitis
+70.0,Male,Yes,1.95,Asthma
+82.0,Male,No,3.21,Asthma
+71.0,Male,,1.36,Asthma
+23.0,Male,,2.95,Lung Cancer
+42.0,Male,Yes,4.71,COPD
+34.0,Female,No,2.93,Lung Cancer
+62.0,Male,Yes,2.65,COPD
+,Female,Yes,3.98,Bronchitis
+55.0,Female,Yes,5.36,Bronchitis
+32.0,Male,No,1.24,Bronchitis
+78.0,Male,Yes,1.79,Bronchitis
+47.0,Female,No,4.48,Pneumonia
+85.0,Female,No,1.53,Lung Cancer
+61.0,Female,Yes,4.32,COPD
+64.0,Male,Yes,2.43,Bronchitis
+81.0,Female,No,1.99,Pneumonia
+76.0,Male,Yes,5.68,Pneumonia
+,,Yes,1.09,Pneumonia
+47.0,Female,No,3.19,Lung Cancer
+47.0,Female,No,1.11,Bronchitis
+81.0,Male,Yes,2.61,Bronchitis
+81.0,Female,Yes,1.66,Lung Cancer
+20.0,Female,No,2.88,Pneumonia
+46.0,Male,Yes,4.36,COPD
+,Male,Yes,4.91,Asthma
+22.0,Male,Yes,3.65,Asthma
+89.0,Male,No,3.95,Asthma
+28.0,,No,2.44,Pneumonia
+81.0,Male,Yes,1.81,Asthma
+56.0,Male,Yes,2.25,Asthma
+70.0,Male,No,2.12,Bronchitis
+63.0,,No,3.6,Pneumonia
+43.0,Male,No,3.81,Pneumonia
+78.0,Male,Yes,5.72,Bronchitis
+51.0,Female,No,1.98,Pneumonia
+71.0,Female,,4.21,COPD
+81.0,Female,No,5.09,Lung Cancer
+,Male,Yes,3.8,Bronchitis
+71.0,Male,,2.28,Asthma
+31.0,Male,No,2.31,Pneumonia
+58.0,Female,Yes,1.2,COPD
+22.0,Male,Yes,4.72,Lung Cancer
+75.0,Female,Yes,1.24,COPD
+,Male,No,2.1,Pneumonia
+21.0,Female,,4.53,Pneumonia
+21.0,Female,No,4.91,COPD
+73.0,Male,No,3.28,Pneumonia
+20.0,Female,No,4.49,Pneumonia
+,Male,Yes,2.94,Asthma
+21.0,Female,,1.8,Bronchitis
+72.0,Male,Yes,2.99,Pneumonia
+,Female,No,3.9,Pneumonia
+51.0,Male,No,5.74,Lung Cancer
+89.0,Female,Yes,,Bronchitis
+51.0,Female,Yes,3.54,Bronchitis
+87.0,Female,No,2.64,Bronchitis
+74.0,Male,Yes,3.54,COPD
+75.0,Male,No,1.12,Asthma
+36.0,,Yes,2.57,Asthma
+57.0,Male,No,5.1,Lung Cancer
+43.0,Female,Yes,3.77,Bronchitis
+,Male,Yes,3.25,Bronchitis
+89.0,Female,No,2.43,Pneumonia
+30.0,Male,No,,COPD
+35.0,Female,No,2.92,COPD
+89.0,Female,No,5.84,Asthma
+22.0,Female,No,3.19,Bronchitis
+39.0,Male,Yes,2.97,Lung Cancer
+78.0,Female,No,5.23,COPD
+55.0,Male,No,3.13,COPD
+38.0,Male,No,3.76,COPD
+,Female,Yes,2.15,Bronchitis
+38.0,Male,Yes,4.72,Bronchitis
+71.0,Male,No,5.05,Pneumonia
+52.0,Female,Yes,4.9,Asthma
+59.0,Male,No,2.08,COPD
+58.0,Male,No,4.58,COPD
+20.0,Female,No,5.0,Pneumonia
+30.0,Female,Yes,2.73,COPD
+76.0,Male,Yes,1.86,COPD
+42.0,Male,No,3.25,Bronchitis
+50.0,Male,Yes,2.76,Asthma
+61.0,Male,Yes,,COPD
+26.0,Female,,1.94,Lung Cancer
+35.0,Male,No,5.3,COPD
+79.0,Female,Yes,2.29,COPD
+21.0,Female,Yes,2.13,Asthma
+20.0,Male,Yes,3.4,Lung Cancer
+67.0,Female,No,3.49,COPD
+31.0,,Yes,2.08,Lung Cancer
+88.0,Female,No,2.36,Bronchitis
+56.0,Female,No,1.85,Bronchitis
+51.0,Female,No,4.59,Lung Cancer
+28.0,Male,Yes,4.85,COPD
+,Female,Yes,3.31,Lung Cancer
+,Male,Yes,4.57,Lung Cancer
+22.0,Male,No,,Bronchitis
+39.0,Male,Yes,1.69,Lung Cancer
+,Male,,5.83,Pneumonia
+73.0,Male,Yes,5.11,Pneumonia
+52.0,,Yes,2.02,Bronchitis
+,Female,Yes,1.93,COPD
+55.0,Female,Yes,1.63,COPD
+57.0,Female,No,1.69,Bronchitis
+44.0,Male,No,,COPD
+37.0,Female,No,3.35,Asthma
+85.0,Female,No,4.91,Pneumonia
+73.0,,Yes,4.73,Asthma
+54.0,Male,No,4.02,Asthma
+,Female,No,4.43,Asthma
+60.0,Male,No,1.09,Bronchitis
+52.0,Female,Yes,2.56,Asthma
+87.0,Male,No,4.19,Lung Cancer
+52.0,Male,No,1.05,COPD
+,Male,Yes,1.16,Bronchitis
+40.0,Female,Yes,5.26,Lung Cancer
+67.0,Female,No,,Lung Cancer
+39.0,Male,No,2.33,Pneumonia
+27.0,Female,Yes,4.44,Pneumonia
+26.0,Male,No,4.96,Lung Cancer
+86.0,Male,Yes,2.53,Pneumonia
+36.0,Female,No,1.18,COPD
+,Female,No,5.66,COPD
+67.0,Female,No,2.73,Pneumonia
+41.0,Male,No,3.46,Lung Cancer
+49.0,Female,Yes,4.84,COPD
+70.0,Female,No,2.35,Pneumonia
+73.0,Male,No,2.21,COPD
+27.0,Female,No,5.96,COPD
+46.0,Female,Yes,1.99,Asthma
+46.0,Male,Yes,3.88,Pneumonia
+40.0,Female,Yes,5.63,Pneumonia
+49.0,Female,Yes,1.73,Bronchitis
+47.0,Male,Yes,5.85,Asthma
+83.0,Female,Yes,5.74,COPD
+88.0,Male,Yes,5.42,COPD
+80.0,Female,Yes,2.07,Lung Cancer
+67.0,Male,No,,COPD
+38.0,Female,Yes,4.8,Pneumonia
+23.0,Female,Yes,5.93,COPD
+54.0,Female,Yes,1.9,Pneumonia
+83.0,Female,Yes,4.83,Pneumonia
+68.0,Male,No,2.69,Asthma
+36.0,Male,Yes,1.88,COPD
+63.0,Male,No,3.11,Asthma
+49.0,Male,No,4.97,Pneumonia
+65.0,Male,No,3.32,COPD
+25.0,Male,Yes,3.69,COPD
+56.0,Male,Yes,5.98,Asthma
+43.0,Female,Yes,3.0,Asthma
+65.0,Female,No,4.08,Pneumonia
+72.0,,No,,Pneumonia
+79.0,Female,No,2.96,COPD
+82.0,Male,No,4.48,COPD
+51.0,Male,Yes,5.69,Bronchitis
+52.0,Male,Yes,,Bronchitis
+86.0,Female,Yes,,Lung Cancer
+37.0,,,,Pneumonia
+44.0,Female,No,2.06,Lung Cancer
+73.0,Male,Yes,3.51,Lung Cancer
+77.0,Male,Yes,1.1,Asthma
+86.0,Male,No,2.26,Asthma
+65.0,Male,Yes,3.59,Bronchitis
+43.0,Female,Yes,,Lung Cancer
+51.0,Female,No,2.32,Bronchitis
+66.0,Male,No,3.57,Pneumonia
+42.0,Female,No,3.87,COPD
+85.0,Male,Yes,5.63,Asthma
+46.0,Male,No,,Pneumonia
+21.0,,Yes,3.07,Pneumonia
+36.0,Male,Yes,5.65,Asthma
+52.0,Female,No,4.92,Asthma
+,Male,Yes,2.0,Lung Cancer
+62.0,Male,No,1.65,Bronchitis
+67.0,Female,No,4.38,Pneumonia
+58.0,Male,Yes,3.8,Lung Cancer
+61.0,Female,Yes,4.95,Lung Cancer
+45.0,Male,No,4.69,Pneumonia
+69.0,Male,No,4.13,Pneumonia
+,Male,No,3.67,Bronchitis
+32.0,Male,No,1.57,Pneumonia
+79.0,Male,,5.14,Asthma
+26.0,Female,Yes,2.26,COPD
+76.0,Male,Yes,4.89,Bronchitis
+55.0,Female,Yes,5.79,Asthma
+,Female,Yes,4.48,Asthma
+39.0,Male,No,3.98,Bronchitis
+84.0,Female,Yes,3.3,COPD
+27.0,,Yes,,Asthma
+35.0,Female,No,2.77,Lung Cancer
+33.0,Male,Yes,4.18,Bronchitis
+34.0,Female,No,4.76,Bronchitis
+85.0,Female,No,4.39,Pneumonia
+51.0,Male,No,1.99,COPD
+82.0,Female,No,3.47,Lung Cancer
+70.0,Male,No,4.96,Lung Cancer
+44.0,Male,Yes,3.38,Pneumonia
+77.0,Male,Yes,3.68,Asthma
+82.0,Male,,4.86,Asthma
+81.0,Male,No,4.31,Lung Cancer
+41.0,Female,Yes,3.05,COPD
+77.0,Female,Yes,5.48,Asthma
+77.0,Female,Yes,1.81,Bronchitis
+68.0,Male,Yes,5.98,Pneumonia
+,Female,No,1.59,COPD
+61.0,Female,Yes,1.07,Asthma
+89.0,Female,No,5.45,Lung Cancer
+34.0,Female,No,2.22,Pneumonia
+73.0,Female,Yes,4.65,Asthma
+79.0,Male,No,5.06,Lung Cancer
+,Male,No,5.29,Asthma
+72.0,Female,No,5.96,Pneumonia
+79.0,Male,No,2.47,Bronchitis
+24.0,Male,No,4.55,Bronchitis
+,Female,No,1.58,Lung Cancer
+25.0,Female,No,3.03,Bronchitis
+66.0,Male,Yes,5.24,Pneumonia
+74.0,,Yes,2.84,Lung Cancer
+59.0,Male,No,3.96,Asthma
+71.0,Male,No,3.52,COPD
+35.0,,Yes,4.23,Asthma
+32.0,Male,Yes,,Pneumonia
+49.0,Male,Yes,1.28,Lung Cancer
+36.0,Female,No,5.32,Lung Cancer
+82.0,Female,No,3.41,Bronchitis
+38.0,,Yes,1.39,COPD
+77.0,Female,Yes,3.8,Pneumonia
+,Male,Yes,2.66,Asthma
+81.0,Female,,1.77,COPD
+42.0,Female,No,5.25,Pneumonia
+28.0,Female,Yes,3.61,Pneumonia
+31.0,Female,Yes,5.67,Bronchitis
+77.0,Male,No,,Lung Cancer
+20.0,,No,1.03,COPD
+53.0,Female,No,3.14,Bronchitis
+67.0,Female,Yes,1.99,Pneumonia
+20.0,Male,Yes,5.55,Bronchitis
+35.0,Female,Yes,1.87,Bronchitis
+80.0,Female,No,2.43,COPD
+83.0,Male,No,3.58,Lung Cancer
+82.0,Male,Yes,2.32,Bronchitis
+88.0,Female,Yes,2.05,Bronchitis
+41.0,Female,No,4.0,Bronchitis
+86.0,Female,Yes,1.44,Asthma
+45.0,Male,Yes,1.29,Bronchitis
+35.0,Male,Yes,2.86,Bronchitis
+70.0,Male,No,4.6,Pneumonia
+76.0,Male,Yes,3.77,Asthma
+48.0,Female,Yes,3.11,Bronchitis
+88.0,Male,Yes,3.83,Bronchitis
+66.0,Male,Yes,2.83,COPD
+81.0,Female,No,5.68,COPD
+88.0,Female,No,1.27,Asthma
+35.0,Female,No,4.37,Pneumonia
+67.0,Male,Yes,5.46,Asthma
+58.0,Female,,5.02,Asthma
+52.0,Female,Yes,1.92,COPD
+42.0,Male,No,2.48,COPD
+29.0,Male,Yes,4.59,Pneumonia
+88.0,Female,No,1.42,Bronchitis
+53.0,,No,5.06,Pneumonia
+71.0,,No,4.59,Bronchitis
+29.0,Female,Yes,4.65,Lung Cancer
+,,Yes,1.5,COPD
+77.0,Female,,4.59,Lung Cancer
+20.0,Male,,4.4,Lung Cancer
+88.0,Male,Yes,5.15,COPD
+23.0,Male,Yes,1.21,Lung Cancer
+35.0,Female,Yes,1.12,Asthma
+21.0,Male,Yes,1.74,Pneumonia
+51.0,Female,Yes,3.79,COPD
+43.0,Female,No,5.59,Asthma
+31.0,Female,No,2.96,Pneumonia
+69.0,Female,Yes,5.22,Pneumonia
+54.0,Male,No,1.0,Pneumonia
+52.0,Male,No,1.84,Lung Cancer
+52.0,Male,Yes,1.15,Lung Cancer
+80.0,Female,Yes,2.64,Lung Cancer
+70.0,Female,No,5.54,Lung Cancer
+,Male,Yes,1.48,Asthma
+31.0,Female,No,4.03,Lung Cancer
+,Female,No,3.26,COPD
+84.0,Male,No,5.69,Pneumonia
+59.0,Female,No,2.06,Lung Cancer
+62.0,Female,Yes,1.15,Pneumonia
+63.0,Female,Yes,3.17,Asthma
+48.0,Male,Yes,2.39,Pneumonia
+32.0,Male,Yes,5.35,Asthma
+31.0,Male,Yes,4.02,Bronchitis
+65.0,Male,No,,Asthma
+21.0,Male,Yes,3.66,Lung Cancer
+54.0,Female,Yes,1.46,Pneumonia
+27.0,Female,Yes,3.23,Pneumonia
+45.0,Female,Yes,6.0,Pneumonia
+53.0,Male,Yes,5.18,COPD
+26.0,Male,No,5.47,COPD
+87.0,Male,Yes,5.12,Lung Cancer
+77.0,Female,Yes,1.52,Bronchitis
+48.0,Male,,2.14,COPD
+55.0,Male,Yes,1.02,Asthma
+,Female,No,2.52,Lung Cancer
+55.0,Male,No,1.54,Bronchitis
+29.0,Female,No,3.36,Asthma
+43.0,Male,No,4.39,Pneumonia
+83.0,Male,Yes,5.37,COPD
+68.0,Female,Yes,4.75,Asthma
+55.0,Female,No,5.69,Bronchitis
+43.0,Female,No,1.27,Lung Cancer
+42.0,Female,Yes,1.06,Asthma
+81.0,Female,No,4.31,Lung Cancer
+56.0,Female,No,2.45,Pneumonia
+31.0,Male,No,2.27,Bronchitis
+74.0,Male,Yes,2.65,Bronchitis
+32.0,Female,,2.35,COPD
+42.0,Male,Yes,3.56,Bronchitis
+49.0,Female,Yes,3.2,Asthma
+36.0,Male,Yes,3.56,Asthma
+81.0,Female,No,4.36,Asthma
+78.0,Male,Yes,2.26,Bronchitis
+38.0,Male,,1.83,Bronchitis
+68.0,Male,Yes,2.75,Asthma
+31.0,Male,No,4.71,COPD
+80.0,Female,No,4.78,COPD
+,Female,,4.33,Bronchitis
+28.0,Female,Yes,2.17,Bronchitis
+47.0,Male,No,3.94,Lung Cancer
+71.0,Female,Yes,3.85,Bronchitis
+35.0,Male,No,3.42,Asthma
+88.0,Male,No,3.75,Pneumonia
+44.0,Female,Yes,3.83,Bronchitis
+71.0,Male,No,4.58,Asthma
+72.0,Female,No,1.55,Lung Cancer
+42.0,Female,No,4.75,Bronchitis
+76.0,Male,No,1.33,COPD
+58.0,Female,Yes,5.88,COPD
+72.0,Female,No,5.78,Pneumonia
+61.0,Female,No,1.3,Pneumonia
+77.0,Female,No,3.22,Bronchitis
+,,Yes,1.93,Bronchitis
+33.0,Female,Yes,3.43,Bronchitis
+24.0,Male,No,5.15,Pneumonia
+54.0,Female,No,5.75,Bronchitis
+37.0,Female,Yes,4.17,Asthma
+28.0,Female,Yes,2.77,Lung Cancer
+77.0,Female,Yes,4.02,COPD
+36.0,Male,Yes,2.56,COPD
+26.0,Male,No,5.55,Asthma
+65.0,Female,Yes,5.35,Bronchitis
+32.0,Female,No,3.79,Pneumonia
+,Female,No,2.62,Bronchitis
+28.0,Male,Yes,1.17,COPD
+69.0,Male,Yes,5.08,COPD
+,Male,Yes,3.25,Pneumonia
+85.0,Male,No,2.63,COPD
+24.0,Male,No,3.36,Bronchitis
+48.0,Female,,5.09,Asthma
+56.0,Male,Yes,1.62,Pneumonia
+57.0,Male,No,,Asthma
+27.0,Female,Yes,5.49,Bronchitis
+84.0,Male,No,5.73,Pneumonia
+,Female,Yes,2.99,Asthma
+64.0,,No,2.09,Pneumonia
+23.0,Female,No,2.87,Bronchitis
+55.0,Female,Yes,2.66,Pneumonia
+89.0,Female,,1.88,Bronchitis
+50.0,Female,No,4.04,Pneumonia
+73.0,Male,Yes,,Bronchitis
+38.0,Female,Yes,4.81,Pneumonia
+58.0,Female,No,4.8,Asthma
+86.0,Male,,5.43,COPD
+64.0,Female,No,4.65,COPD
+32.0,Female,,5.64,Pneumonia
+77.0,Female,Yes,2.66,Lung Cancer
+80.0,Male,No,1.07,Bronchitis
+58.0,Female,Yes,1.03,Pneumonia
+20.0,Female,No,2.2,Pneumonia
+22.0,Male,Yes,1.5,Lung Cancer
+81.0,Female,Yes,2.3,Bronchitis
+82.0,Female,Yes,1.89,Bronchitis
+,Male,No,,Lung Cancer
+75.0,Male,No,5.55,Asthma
+52.0,Male,,1.04,Bronchitis
+57.0,,No,,Asthma
+25.0,Female,Yes,1.76,Asthma
+77.0,Male,No,5.56,Pneumonia
+63.0,Male,Yes,5.46,Pneumonia
+64.0,Male,No,4.27,COPD
+51.0,Female,No,4.36,Pneumonia
+64.0,Female,No,1.03,Bronchitis
+,Male,No,5.92,Bronchitis
+66.0,Female,,,Asthma
+40.0,Male,Yes,5.48,Bronchitis
+55.0,,No,4.3,Pneumonia
+38.0,Female,No,2.72,Pneumonia
+39.0,Female,No,5.47,Pneumonia
+76.0,Female,No,2.46,Lung Cancer
+37.0,,Yes,3.81,Bronchitis
+66.0,Female,No,1.5,COPD
+68.0,Female,Yes,5.61,Bronchitis
+,Male,No,1.7,Bronchitis
+34.0,Female,Yes,2.12,Lung Cancer
+20.0,Male,Yes,4.82,Asthma
+73.0,,Yes,4.1,Pneumonia
+22.0,Female,Yes,2.16,Pneumonia
+35.0,Male,No,1.0,Lung Cancer
+76.0,Male,Yes,4.79,Pneumonia
+31.0,Male,,5.93,Asthma
+47.0,Male,No,5.52,Pneumonia
+55.0,,Yes,3.62,Asthma
+27.0,Male,Yes,3.39,Asthma
+77.0,,Yes,3.24,Pneumonia
+79.0,Female,No,4.88,COPD
+69.0,Male,Yes,3.63,Bronchitis
+47.0,Female,,2.58,COPD
+60.0,Male,No,2.29,COPD
+83.0,Female,No,1.19,Pneumonia
+46.0,Female,Yes,3.92,Bronchitis
+82.0,Male,Yes,2.15,Pneumonia
+36.0,Male,No,1.74,Pneumonia
+52.0,Male,Yes,4.27,Asthma
+48.0,,No,4.41,Pneumonia
+32.0,Female,Yes,4.76,Lung Cancer
+65.0,Male,No,3.52,Bronchitis
+54.0,Male,No,5.47,Asthma
+25.0,Female,,5.68,Bronchitis
+88.0,Female,Yes,5.04,Asthma
+66.0,Female,Yes,4.18,Lung Cancer
+44.0,Male,Yes,2.52,Pneumonia
+85.0,Female,Yes,5.91,Asthma
+29.0,Male,No,2.37,Asthma
+75.0,Female,No,2.01,Asthma
+49.0,Female,No,3.21,Lung Cancer
+24.0,Male,Yes,1.28,Bronchitis
+,Male,Yes,5.89,Lung Cancer
+,Male,Yes,3.94,Asthma
+37.0,Female,No,3.78,Asthma
+68.0,Female,Yes,4.28,Pneumonia
+30.0,Female,Yes,3.49,Lung Cancer
+45.0,Male,No,1.16,Lung Cancer
+82.0,Female,No,4.06,COPD
+78.0,Male,Yes,4.58,Bronchitis
+46.0,Male,No,3.08,COPD
+68.0,Male,Yes,4.79,COPD
+52.0,,No,2.14,Bronchitis
+20.0,Female,No,2.11,Pneumonia
+40.0,,No,1.81,Pneumonia
+74.0,Female,Yes,2.86,Bronchitis
+25.0,Male,Yes,5.24,Bronchitis
+88.0,Male,Yes,5.14,Lung Cancer
+24.0,Female,,2.91,Lung Cancer
+22.0,Male,No,3.95,Lung Cancer
+72.0,Male,No,4.6,Lung Cancer
+42.0,Female,No,2.21,Asthma
+56.0,Male,Yes,5.86,Pneumonia
+36.0,,Yes,4.09,Asthma
+,Male,No,5.91,Asthma
+70.0,Male,No,2.69,Lung Cancer
+64.0,Male,Yes,4.52,Lung Cancer
+23.0,Male,No,2.11,Bronchitis
+81.0,Female,Yes,2.31,Lung Cancer
+84.0,Female,No,3.56,Bronchitis
+,Male,No,2.6,Bronchitis
+53.0,Male,Yes,1.84,Asthma
+58.0,Female,Yes,2.31,Lung Cancer
+45.0,Female,No,1.18,Asthma
+,Female,Yes,4.52,Lung Cancer
+73.0,Female,Yes,3.46,Asthma
+,Female,No,,Asthma
+69.0,Male,No,1.86,Asthma
+31.0,Female,No,1.51,Pneumonia
+84.0,Female,Yes,4.06,Asthma
+,Female,No,1.47,COPD
+24.0,Male,No,4.77,COPD
+76.0,Male,No,1.1,COPD
+36.0,Male,No,2.25,Bronchitis
+,Male,No,5.45,Asthma
+42.0,Male,Yes,4.59,COPD
+33.0,Male,No,1.36,Bronchitis
+85.0,,No,5.11,COPD
+70.0,Male,Yes,3.47,Lung Cancer
+57.0,Male,No,5.23,Pneumonia
+83.0,Female,No,4.0,Asthma
+57.0,Male,Yes,4.41,Pneumonia
+69.0,Female,No,5.97,Pneumonia
+49.0,Female,Yes,2.16,Lung Cancer
+70.0,Male,No,4.12,Lung Cancer
+82.0,Female,Yes,3.3,Lung Cancer
+71.0,Female,Yes,1.2,Bronchitis
+57.0,Female,No,1.07,COPD
+49.0,Female,Yes,1.6,Asthma
+70.0,Male,,4.25,Lung Cancer
+24.0,Female,No,3.84,Asthma
+48.0,Male,No,3.77,Asthma
+23.0,Female,Yes,1.16,Asthma
+29.0,Female,No,3.35,Lung Cancer
+75.0,Female,Yes,5.62,Lung Cancer
+36.0,,Yes,2.99,COPD
+36.0,Male,No,4.12,Lung Cancer
+88.0,,No,4.9,Lung Cancer
+53.0,Female,Yes,4.92,Asthma
+25.0,Female,No,3.6,COPD
+72.0,Female,No,5.29,Pneumonia
+85.0,Female,Yes,2.96,Lung Cancer
+62.0,Male,Yes,5.44,Lung Cancer
+42.0,Female,Yes,2.2,Pneumonia
+35.0,Female,Yes,1.27,COPD
+27.0,Male,Yes,,Asthma
+23.0,,No,3.09,Bronchitis
+,Female,Yes,,Lung Cancer
+,Female,No,2.16,Bronchitis
+44.0,Male,No,5.51,Lung Cancer
+86.0,Female,Yes,5.17,Bronchitis
+86.0,Female,No,3.77,Pneumonia
+46.0,Male,Yes,4.08,Lung Cancer
+51.0,Male,No,3.37,Lung Cancer
+69.0,Male,Yes,2.96,Bronchitis
+80.0,Male,Yes,5.58,COPD
+70.0,Female,Yes,1.63,Bronchitis
+38.0,Male,Yes,3.09,Lung Cancer
+,,No,2.72,Lung Cancer
+24.0,Male,No,3.49,COPD
+61.0,,No,3.29,Asthma
+80.0,Male,No,3.59,COPD
+41.0,Female,No,1.7,Asthma
+40.0,Male,Yes,3.57,Lung Cancer
+89.0,Male,Yes,2.21,Pneumonia
+,Male,Yes,1.32,Bronchitis
+31.0,Male,Yes,4.81,COPD
+65.0,Female,No,3.14,COPD
+53.0,Male,Yes,4.13,Pneumonia
+68.0,Male,Yes,4.64,Asthma
+64.0,Male,No,4.4,COPD
+46.0,Male,No,3.35,Asthma
+45.0,Female,Yes,2.94,Asthma
+66.0,Male,Yes,2.88,Asthma
+75.0,Female,No,4.2,Asthma
+67.0,Female,Yes,5.25,Bronchitis
+80.0,Male,Yes,,Pneumonia
+45.0,Female,No,1.85,Bronchitis
+55.0,Male,Yes,1.68,COPD
+20.0,Female,Yes,4.15,Bronchitis
+27.0,Female,No,2.51,COPD
+71.0,,No,1.09,COPD
+66.0,Female,No,5.44,Asthma
+75.0,Male,Yes,2.13,Pneumonia
+33.0,Male,No,5.65,Asthma
+47.0,Male,Yes,4.59,Asthma
+33.0,Female,No,2.17,COPD
+78.0,Male,,3.61,Bronchitis
+75.0,Male,,1.86,Bronchitis
+26.0,Male,No,,Lung Cancer
+22.0,Male,No,2.61,COPD
+42.0,Male,Yes,1.8,COPD
+37.0,,No,2.03,Lung Cancer
+57.0,Female,Yes,4.94,COPD
+34.0,Female,No,1.84,Pneumonia
+83.0,Male,No,1.14,Pneumonia
+47.0,Female,Yes,4.15,Lung Cancer
+58.0,,No,5.88,Bronchitis
+63.0,Male,Yes,3.85,Pneumonia
+36.0,Female,Yes,4.92,Lung Cancer
+32.0,Female,No,4.11,COPD
+44.0,Female,No,2.58,Pneumonia
+87.0,Female,Yes,3.71,COPD
+29.0,Male,Yes,1.46,Lung Cancer
+86.0,Female,Yes,4.39,Pneumonia
+37.0,,Yes,4.63,COPD
+53.0,Female,Yes,5.83,Bronchitis
+27.0,Female,Yes,2.3,Bronchitis
+59.0,,No,1.09,Asthma
+61.0,Female,No,3.73,Lung Cancer
+,Male,Yes,4.53,COPD
+,Female,No,4.95,Asthma
+71.0,Female,No,1.97,Lung Cancer
+45.0,Male,No,2.31,Bronchitis
+83.0,,No,3.56,COPD
+78.0,Female,Yes,2.65,Pneumonia
+75.0,Male,No,5.3,Bronchitis
+78.0,Male,No,3.37,Pneumonia
+89.0,Male,Yes,5.0,Pneumonia
+52.0,Female,Yes,3.9,COPD
+72.0,Male,Yes,4.87,COPD
+41.0,Female,Yes,2.66,Pneumonia
+40.0,Female,No,5.16,Asthma
+89.0,Female,Yes,2.37,Pneumonia
+89.0,Female,No,3.73,Pneumonia
+23.0,Male,No,2.07,COPD
+81.0,Female,Yes,3.38,Lung Cancer
+81.0,Male,Yes,2.59,Bronchitis
+,Female,Yes,2.33,COPD
+74.0,Male,Yes,5.83,Asthma
+28.0,Female,Yes,1.8,Bronchitis
+22.0,Male,Yes,4.94,COPD
+50.0,Female,No,5.92,COPD
+59.0,Female,,1.1,Lung Cancer
+55.0,Male,No,4.5,Asthma
+43.0,Female,No,2.26,Asthma
+25.0,Female,Yes,1.2,COPD
+85.0,Female,Yes,3.01,Lung Cancer
+23.0,Male,No,,COPD
+25.0,Female,No,1.06,Pneumonia
+70.0,Female,No,3.94,Pneumonia
+81.0,Male,Yes,,Lung Cancer
+76.0,Male,Yes,5.37,COPD
+85.0,Male,Yes,1.42,Lung Cancer
+27.0,Male,No,4.41,COPD
+45.0,Male,No,4.4,COPD
+70.0,Female,Yes,4.35,Pneumonia
+64.0,Female,Yes,5.71,Bronchitis
+63.0,Female,No,5.12,Asthma
+24.0,Male,No,1.21,Asthma
+89.0,Female,Yes,,Lung Cancer
+45.0,Male,No,,Asthma
+87.0,Male,Yes,2.55,Pneumonia
+38.0,Female,Yes,,Bronchitis
+39.0,,No,2.92,COPD
+31.0,Male,No,3.16,COPD
+66.0,Female,No,5.9,Pneumonia
+20.0,,Yes,1.44,Asthma
+33.0,Male,No,5.61,COPD
+83.0,Female,No,3.4,Asthma
+57.0,Male,Yes,4.12,Pneumonia
+56.0,,Yes,5.15,COPD
+30.0,Female,No,2.8,Lung Cancer
+22.0,Female,Yes,3.15,Bronchitis
+52.0,Female,Yes,3.05,Asthma
+25.0,Female,Yes,2.87,Asthma
+69.0,Male,No,5.63,Asthma
+29.0,Male,No,5.14,Asthma
+24.0,Female,Yes,1.54,Pneumonia
+42.0,Male,Yes,1.54,Pneumonia
+29.0,Male,Yes,3.14,Pneumonia
+63.0,Female,No,1.49,Pneumonia
+21.0,Female,Yes,4.1,COPD
+32.0,Male,Yes,1.72,Pneumonia
+59.0,Female,No,3.61,COPD
+21.0,Female,Yes,1.04,Lung Cancer
+84.0,Female,No,2.58,Pneumonia
+82.0,Male,No,4.39,Lung Cancer
+36.0,Female,No,3.42,Pneumonia
+34.0,Male,Yes,5.37,Bronchitis
+57.0,Female,Yes,1.23,COPD
+54.0,Female,No,5.23,Asthma
+68.0,Female,Yes,5.56,Lung Cancer
+88.0,Female,No,5.1,Asthma
+81.0,Female,No,1.64,Bronchitis
+79.0,Male,Yes,5.99,Bronchitis
+69.0,Male,Yes,2.29,COPD
+28.0,Male,Yes,4.62,COPD
+53.0,Female,Yes,,Lung Cancer
+54.0,Male,No,2.18,Pneumonia
+20.0,Male,No,5.54,Bronchitis
+59.0,Female,Yes,2.55,Asthma
+83.0,Female,Yes,5.88,Pneumonia
+41.0,Male,No,2.41,Bronchitis
+83.0,Female,Yes,1.27,Bronchitis
+30.0,Female,Yes,4.55,COPD
+33.0,Female,Yes,3.66,Asthma
+79.0,Female,No,3.39,Asthma
+49.0,Male,No,2.12,COPD
+54.0,Male,Yes,4.53,Pneumonia
+56.0,Female,No,1.95,COPD
+24.0,Male,Yes,3.76,Asthma
+45.0,Male,Yes,2.27,Lung Cancer
+81.0,Female,Yes,5.78,Pneumonia
+23.0,Male,No,1.14,Bronchitis
+61.0,Male,No,2.0,Lung Cancer
+37.0,Male,No,2.21,Pneumonia
+58.0,Female,No,2.16,Asthma
+33.0,Male,Yes,3.46,Lung Cancer
+51.0,Female,Yes,5.36,Pneumonia
+70.0,Female,No,4.56,Bronchitis
+57.0,Female,No,3.9,Bronchitis
+42.0,Male,No,1.45,COPD
+82.0,,Yes,4.47,Lung Cancer
+34.0,Female,No,1.83,Pneumonia
+44.0,Male,Yes,4.93,Lung Cancer
+36.0,Male,Yes,2.25,Bronchitis
+85.0,Male,No,3.09,Pneumonia
+72.0,Male,Yes,2.75,Asthma
+,,,5.29,Asthma
+58.0,,No,1.63,Pneumonia
+89.0,Male,No,1.71,Lung Cancer
+86.0,Female,No,5.53,Asthma
+26.0,Female,No,3.17,Bronchitis
+70.0,Female,Yes,3.44,Pneumonia
+61.0,Male,No,5.64,Lung Cancer
+83.0,Female,Yes,3.6,Bronchitis
+34.0,Female,Yes,3.44,Lung Cancer
+48.0,,No,,Asthma
+52.0,Female,Yes,4.45,Pneumonia
+46.0,Male,No,1.53,COPD
+48.0,Female,Yes,,COPD
+57.0,Male,No,1.36,Bronchitis
+76.0,Male,Yes,4.93,COPD
+46.0,Female,Yes,,COPD
+74.0,Male,,1.5,Bronchitis
+52.0,Female,Yes,4.17,Pneumonia
+87.0,Male,Yes,5.4,Bronchitis
+85.0,Male,Yes,5.44,Asthma
+29.0,Female,Yes,5.79,Asthma
+24.0,Male,Yes,5.34,COPD
+57.0,Female,No,1.01,Bronchitis
+32.0,Male,Yes,2.9,Bronchitis
+50.0,Female,Yes,5.09,Bronchitis
+71.0,Male,No,4.01,Lung Cancer
+75.0,Male,No,4.03,Lung Cancer
+34.0,Male,Yes,2.83,Lung Cancer
+,Male,No,5.52,Pneumonia
+27.0,Female,No,3.52,Bronchitis
+24.0,Male,Yes,3.32,Lung Cancer
+48.0,Female,Yes,5.99,Bronchitis
+66.0,,No,3.47,COPD
+87.0,Female,No,1.89,Lung Cancer
+64.0,Male,Yes,3.57,COPD
+21.0,Female,Yes,,Pneumonia
+46.0,Male,Yes,4.88,Asthma
+55.0,Female,Yes,4.94,Pneumonia
+45.0,Female,No,2.27,Pneumonia
+62.0,Female,Yes,5.31,Lung Cancer
+46.0,Female,Yes,5.47,COPD
+88.0,Male,Yes,1.97,Lung Cancer
+39.0,Female,Yes,1.65,Asthma
+30.0,Female,Yes,5.88,Pneumonia
+57.0,Male,No,5.34,Bronchitis
+25.0,Male,Yes,,Asthma
+42.0,Male,No,5.43,COPD
+66.0,,Yes,3.71,Asthma
+65.0,Female,No,4.23,Lung Cancer
+31.0,Female,No,3.73,Bronchitis
+32.0,,Yes,1.26,Lung Cancer
+79.0,Female,Yes,3.53,Pneumonia
+62.0,Male,Yes,4.24,Asthma
+87.0,Male,Yes,3.51,Pneumonia
+24.0,Female,No,3.46,Pneumonia
+56.0,Female,Yes,1.86,COPD
+50.0,Female,Yes,2.39,COPD
+28.0,Female,No,1.79,Lung Cancer
+70.0,Female,Yes,1.98,Lung Cancer
+48.0,Male,No,5.86,COPD
+59.0,Male,Yes,1.77,Asthma
+,Female,,2.35,COPD
+30.0,Male,Yes,3.95,Lung Cancer
+42.0,Female,No,,Bronchitis
+20.0,Female,No,1.77,Pneumonia
+65.0,Female,Yes,4.97,Bronchitis
+40.0,Male,Yes,4.93,Bronchitis
+55.0,Male,Yes,2.19,Pneumonia
+73.0,Female,No,2.44,COPD
+,Male,No,5.69,Asthma
+20.0,Male,No,5.13,Bronchitis
+82.0,Female,Yes,4.49,Asthma
+73.0,Male,Yes,,Lung Cancer
+74.0,Male,No,3.09,Bronchitis
+59.0,Female,Yes,,Lung Cancer
+34.0,Female,No,1.94,COPD
+40.0,Male,Yes,,Bronchitis
+66.0,Female,Yes,4.01,Lung Cancer
+72.0,Male,No,2.64,Lung Cancer
+28.0,Female,Yes,4.9,COPD
+71.0,Female,Yes,5.2,Asthma
+76.0,Female,Yes,2.62,Asthma
+45.0,Female,Yes,5.19,Bronchitis
+60.0,Male,Yes,1.52,COPD
+54.0,Female,No,5.19,Bronchitis
+44.0,Female,No,1.41,COPD
+57.0,Male,Yes,,Pneumonia
+21.0,,Yes,3.36,COPD
+26.0,Female,No,5.54,COPD
+53.0,,No,2.82,Pneumonia
+36.0,Female,Yes,2.44,Lung Cancer
+62.0,Female,Yes,3.5,Lung Cancer
+78.0,Female,No,3.28,Lung Cancer
+70.0,Female,,2.72,Asthma
+,Male,No,4.47,COPD
+43.0,,No,4.8,Pneumonia
+44.0,Female,,5.26,Asthma
+71.0,Female,Yes,5.86,Pneumonia
+89.0,Female,Yes,2.33,Asthma
+52.0,Female,Yes,4.58,Asthma
+,Female,Yes,2.97,Asthma
+48.0,Male,No,,Pneumonia
+82.0,Male,,3.38,Bronchitis
+41.0,Male,No,5.97,Asthma
+45.0,Male,Yes,4.64,Lung Cancer
+47.0,Male,No,5.76,COPD
+68.0,Female,Yes,5.51,Bronchitis
+39.0,Female,Yes,5.07,Pneumonia
+82.0,Female,No,3.3,Bronchitis
+80.0,Female,Yes,2.26,Pneumonia
+68.0,Female,Yes,2.85,Pneumonia
+,Female,,1.1,Lung Cancer
+32.0,Male,Yes,3.62,Asthma
+70.0,Female,No,3.53,Bronchitis
+75.0,Male,Yes,3.63,Asthma
+81.0,Male,No,5.87,Asthma
+51.0,Female,Yes,5.56,Asthma
+49.0,Female,Yes,1.81,Pneumonia
+48.0,Female,No,2.84,Asthma
+68.0,Female,Yes,3.12,Bronchitis
+64.0,Female,No,2.8,Pneumonia
+49.0,Female,Yes,4.99,Bronchitis
+,Female,No,3.62,Pneumonia
+,Male,Yes,3.86,COPD
+38.0,Female,Yes,5.27,COPD
+37.0,Female,Yes,5.03,COPD
+20.0,Male,No,1.66,COPD
+66.0,Female,No,4.57,Pneumonia
+85.0,Female,No,3.18,Asthma
+57.0,Male,No,2.47,Lung Cancer
+70.0,Female,No,1.25,Lung Cancer
+82.0,Female,,3.44,COPD
+23.0,,Yes,2.78,Asthma
+20.0,Female,Yes,,Bronchitis
+27.0,Female,Yes,4.47,Asthma
+,Female,Yes,4.85,Bronchitis
+74.0,Male,No,2.22,Lung Cancer
+22.0,,Yes,1.25,Asthma
+51.0,,No,5.24,Asthma
+29.0,Male,Yes,1.05,Lung Cancer
+53.0,Male,No,5.69,Asthma
+,,No,4.14,Bronchitis
+51.0,Male,No,2.61,Asthma
+69.0,Female,Yes,2.23,Bronchitis
+26.0,Female,Yes,1.05,COPD
+27.0,Male,Yes,2.18,Asthma
+84.0,Female,Yes,1.69,Bronchitis
+76.0,,No,4.06,Lung Cancer
+86.0,Male,No,1.83,COPD
+78.0,Male,No,3.64,Asthma
+,Male,Yes,2.49,Asthma
+,Female,No,,Bronchitis
+27.0,Male,Yes,1.19,Asthma
+54.0,Male,No,4.7,COPD
+51.0,Male,No,2.59,Asthma
+65.0,Male,Yes,4.98,Asthma
+35.0,Female,Yes,3.16,Pneumonia
+87.0,Male,No,3.26,Asthma
+56.0,Female,No,3.56,Asthma
+73.0,Male,,4.57,COPD
+33.0,Male,,2.37,Asthma
+74.0,Male,,1.61,Lung Cancer
+67.0,Male,Yes,3.78,Asthma
+26.0,Male,No,2.63,Pneumonia
+26.0,Male,Yes,3.21,Bronchitis
+52.0,Male,No,4.23,COPD
+42.0,Male,Yes,3.47,Lung Cancer
+38.0,Female,No,4.1,Bronchitis
+38.0,Male,No,3.72,Lung Cancer
+55.0,Female,Yes,4.7,COPD
+48.0,Male,No,4.53,Pneumonia
+79.0,Female,No,3.67,COPD
+21.0,Male,No,4.39,Lung Cancer
+20.0,Male,Yes,5.37,Lung Cancer
+66.0,Male,No,3.16,COPD
+88.0,Female,,3.06,Asthma
+39.0,Female,Yes,4.82,COPD
+30.0,Female,No,3.91,Pneumonia
+21.0,Female,Yes,1.36,COPD
+86.0,Male,No,5.46,Bronchitis
+31.0,Male,Yes,1.15,Asthma
+39.0,Male,No,4.74,Bronchitis
+24.0,Female,Yes,4.79,COPD
+56.0,Male,No,5.77,Asthma
+57.0,Female,No,1.27,Bronchitis
+28.0,Female,No,3.98,Bronchitis
+72.0,Female,,3.14,Asthma
+63.0,Female,Yes,2.65,Asthma
+43.0,Female,Yes,1.45,Lung Cancer
+49.0,Male,No,3.81,Asthma
+78.0,Female,Yes,3.4,COPD
+33.0,Female,No,1.52,Pneumonia
+28.0,Male,No,4.06,Lung Cancer
+59.0,,Yes,4.69,Asthma
+85.0,Female,Yes,4.84,Pneumonia
+44.0,Male,No,5.53,Lung Cancer
+41.0,Male,Yes,3.05,COPD
+23.0,Male,No,5.77,Pneumonia
+45.0,Female,Yes,5.33,Asthma
+77.0,Male,,2.48,Asthma
+48.0,Male,Yes,1.8,COPD
+56.0,Male,Yes,3.18,Lung Cancer
+89.0,Female,Yes,3.01,Pneumonia
+37.0,Male,No,3.88,COPD
+61.0,,Yes,3.92,Lung Cancer
+60.0,Female,Yes,,Bronchitis
+57.0,Male,No,3.55,Bronchitis
+53.0,Female,No,1.52,Lung Cancer
+36.0,Female,No,5.29,Asthma
+56.0,Male,Yes,2.55,Asthma
+44.0,Female,Yes,5.86,Bronchitis
+46.0,Male,No,1.59,Asthma
+76.0,Female,,5.79,Asthma
+50.0,Female,,1.46,Lung Cancer
+25.0,Male,No,2.16,Lung Cancer
+59.0,Male,Yes,1.23,Asthma
+31.0,Female,Yes,4.53,Lung Cancer
+72.0,Female,Yes,5.25,Pneumonia
+29.0,Male,Yes,3.17,Bronchitis
+,Female,Yes,5.64,Pneumonia
+36.0,Female,No,3.95,Pneumonia
+45.0,Female,Yes,4.15,Asthma
+81.0,Female,No,5.23,Asthma
+,Male,No,2.48,Pneumonia
+21.0,Male,Yes,5.53,COPD
+73.0,Male,No,5.5,COPD
+84.0,Male,Yes,5.88,Bronchitis
+70.0,Male,No,5.51,Pneumonia
+72.0,Female,Yes,1.64,Lung Cancer
+55.0,Male,No,5.12,COPD
+45.0,Female,Yes,,Asthma
+48.0,Female,No,5.95,Pneumonia
+40.0,Female,No,3.36,Lung Cancer
+30.0,Male,No,3.77,Lung Cancer
+59.0,Female,No,3.65,Lung Cancer
+30.0,Male,Yes,2.61,Asthma
+55.0,Female,Yes,1.38,COPD
+78.0,Female,Yes,5.48,Lung Cancer
+58.0,Male,No,5.01,COPD
+73.0,Female,No,1.7,Bronchitis
+74.0,Female,No,4.88,Asthma
+43.0,Female,,4.13,COPD
+41.0,Female,No,3.05,COPD
+88.0,Male,No,2.27,Lung Cancer
+75.0,Female,Yes,5.3,Lung Cancer
+52.0,Female,Yes,4.5,Asthma
+55.0,,Yes,3.74,COPD
+39.0,Female,Yes,4.05,Pneumonia
+81.0,Female,Yes,1.46,Lung Cancer
+45.0,Female,Yes,3.37,Lung Cancer
+85.0,Female,Yes,1.97,Bronchitis
+36.0,Female,No,4.31,COPD
+20.0,Male,No,5.56,COPD
+80.0,Female,No,3.02,COPD
+62.0,,No,2.04,Lung Cancer
+61.0,Female,,4.24,Asthma
+58.0,Female,No,4.74,Pneumonia
+54.0,Female,Yes,5.34,Bronchitis
+,Male,Yes,3.68,Bronchitis
+63.0,Male,No,4.76,COPD
+70.0,Male,Yes,1.7,Lung Cancer
+,Female,Yes,2.95,Bronchitis
+63.0,Female,Yes,3.56,Bronchitis
+78.0,Female,Yes,5.65,Bronchitis
+68.0,Female,No,5.37,COPD
+,Male,Yes,1.67,Asthma
+36.0,Female,No,1.86,Asthma
+76.0,Female,No,2.79,Lung Cancer
+74.0,Female,No,2.45,Pneumonia
+31.0,Male,No,5.51,Pneumonia
+81.0,Female,No,5.81,Asthma
+,Female,No,4.27,Asthma
+40.0,Female,No,5.19,Lung Cancer
+,Male,No,2.04,Lung Cancer
+31.0,Female,No,3.62,Asthma
+34.0,Female,No,,Bronchitis
+78.0,Female,No,4.71,Bronchitis
+45.0,Male,,2.1,Bronchitis
+45.0,Female,No,2.84,Pneumonia
+66.0,Female,No,2.82,Asthma
+51.0,Female,No,,COPD
+29.0,Male,No,3.22,Lung Cancer
+35.0,Female,No,4.78,Pneumonia
+36.0,Female,No,4.75,Lung Cancer
+42.0,Male,Yes,2.33,COPD
+,Male,,3.86,Bronchitis
+26.0,Female,,5.47,COPD
+26.0,Female,No,5.73,COPD
+28.0,Male,Yes,2.07,Asthma
+67.0,Male,No,1.37,COPD
+78.0,Female,Yes,5.46,Asthma
+37.0,Female,Yes,5.96,Asthma
+78.0,Male,Yes,4.4,Asthma
+36.0,Female,No,,COPD
+,Female,Yes,5.13,Pneumonia
+50.0,Female,Yes,5.22,Bronchitis
+43.0,Female,Yes,3.85,Bronchitis
+64.0,Male,Yes,5.67,Asthma
+22.0,Female,No,3.16,Bronchitis
+56.0,Female,Yes,3.69,Asthma
+62.0,Male,Yes,3.23,Pneumonia
+59.0,Female,No,3.82,COPD
+74.0,Female,No,3.35,COPD
+58.0,Female,No,1.24,Asthma
+34.0,Female,Yes,5.41,Asthma
+23.0,Female,Yes,3.22,Pneumonia
+44.0,Male,Yes,3.94,Bronchitis
+32.0,Male,,1.7,Pneumonia
+52.0,Male,No,1.02,COPD
+,,,2.23,COPD
+61.0,Male,Yes,4.52,Bronchitis
+85.0,Female,Yes,1.5,COPD
+74.0,Female,Yes,5.54,Asthma
+61.0,Female,Yes,2.08,COPD
+53.0,Male,No,2.02,Lung Cancer
+,Male,Yes,1.07,Bronchitis
+32.0,,No,,Bronchitis
+,Male,Yes,5.38,Lung Cancer
+51.0,Female,Yes,4.07,Pneumonia
+58.0,Male,No,1.94,Asthma
+65.0,Male,Yes,2.43,Bronchitis
+48.0,Female,No,3.38,COPD
+81.0,Female,Yes,5.77,Asthma
+81.0,Male,No,2.24,COPD
+76.0,Male,Yes,4.66,Asthma
+35.0,Male,No,3.2,Asthma
+75.0,Female,Yes,2.49,COPD
+29.0,Female,Yes,3.28,COPD
+49.0,Male,No,1.36,Asthma
+44.0,Male,Yes,4.99,Bronchitis
+24.0,,No,2.22,COPD
+68.0,Female,Yes,1.34,Lung Cancer
+,Female,,5.78,Asthma
+64.0,,Yes,1.97,Pneumonia
+33.0,Female,Yes,5.41,Asthma
+49.0,Female,,5.05,Asthma
+81.0,Female,Yes,4.64,Pneumonia
+56.0,Female,No,2.85,Pneumonia
+44.0,Male,Yes,1.92,Pneumonia
+67.0,Female,No,3.22,Pneumonia
+84.0,,Yes,1.83,Pneumonia
+72.0,Female,No,5.91,Asthma
+34.0,Male,Yes,1.48,Asthma
+68.0,Male,Yes,3.95,Lung Cancer
+87.0,Female,No,4.13,Lung Cancer
+31.0,,Yes,3.69,COPD
+78.0,,Yes,4.31,Asthma
+56.0,Female,Yes,1.58,Pneumonia
+,Male,No,3.78,COPD
+62.0,Male,Yes,2.44,Bronchitis
+89.0,Male,No,5.7,Asthma
+,Female,No,4.81,Lung Cancer
+75.0,Male,No,5.86,Asthma
+82.0,Female,Yes,1.19,Asthma
+65.0,Female,,2.43,Asthma
+30.0,,No,1.98,Asthma
+81.0,Female,Yes,1.06,Bronchitis
+44.0,Male,No,2.21,Lung Cancer
+71.0,,No,4.39,Asthma
+23.0,Male,Yes,2.16,Bronchitis
+78.0,Female,Yes,3.55,COPD
+39.0,Male,No,5.44,Asthma
+82.0,Male,Yes,4.47,Bronchitis
+73.0,Female,Yes,2.97,Pneumonia
+76.0,Female,Yes,2.86,COPD
+60.0,Male,No,3.28,Lung Cancer
+22.0,Female,,1.89,Asthma
+,Female,Yes,4.17,Asthma
+24.0,Female,No,2.82,Bronchitis
+24.0,Male,Yes,5.26,Lung Cancer
+,Male,Yes,4.78,Pneumonia
+68.0,Female,Yes,2.82,Lung Cancer
+28.0,Male,Yes,2.05,Asthma
+39.0,Female,No,4.88,Bronchitis
+80.0,Male,No,3.43,Pneumonia
+54.0,Female,No,2.12,Bronchitis
+,Female,No,1.98,COPD
+81.0,Female,Yes,1.83,Lung Cancer
+36.0,Male,Yes,4.89,Bronchitis
+22.0,Male,No,2.14,Bronchitis
+51.0,Male,No,3.63,Asthma
+32.0,Male,Yes,3.26,Bronchitis
+,Female,Yes,3.9,Pneumonia
+33.0,Female,Yes,5.39,Lung Cancer
+30.0,Male,No,5.34,COPD
+75.0,Female,Yes,3.26,Bronchitis
+86.0,Female,Yes,1.08,Pneumonia
+48.0,Male,No,3.13,COPD
+28.0,Female,No,4.03,Pneumonia
+86.0,Female,No,3.79,Bronchitis
+44.0,Male,Yes,4.26,Bronchitis
+61.0,Female,Yes,1.77,Lung Cancer
+28.0,Female,No,4.23,Asthma
+59.0,Female,Yes,1.91,Pneumonia
+44.0,Male,Yes,4.75,Asthma
+24.0,Male,Yes,2.7,Asthma
+30.0,Female,No,4.55,COPD
+78.0,Female,No,,COPD
+57.0,Female,Yes,3.04,Pneumonia
+37.0,,Yes,4.98,Asthma
+,,No,4.15,COPD
+56.0,Female,No,3.94,Asthma
+79.0,Female,Yes,2.77,Bronchitis
+67.0,Female,Yes,3.41,Bronchitis
+47.0,Female,No,3.99,Lung Cancer
+88.0,Male,Yes,3.36,Pneumonia
+59.0,Female,No,4.49,Asthma
+64.0,Female,Yes,3.17,Bronchitis
+81.0,Female,No,2.01,Pneumonia
+77.0,Male,Yes,2.07,Bronchitis
+86.0,Female,Yes,1.03,Pneumonia
+75.0,,No,2.5,Pneumonia
+59.0,Male,No,4.74,Bronchitis
+59.0,Male,Yes,4.97,COPD
+52.0,Male,Yes,2.01,Pneumonia
+25.0,Male,No,5.8,Asthma
+38.0,Female,No,3.51,Bronchitis
+59.0,Female,Yes,5.58,COPD
+78.0,Male,Yes,4.53,Bronchitis
+78.0,Male,No,4.61,Lung Cancer
+60.0,Female,No,2.1,Lung Cancer
+32.0,Female,No,1.04,Pneumonia
+64.0,Male,No,4.58,Pneumonia
+72.0,Female,Yes,2.72,Lung Cancer
+61.0,Female,Yes,4.93,Lung Cancer
+82.0,Male,No,2.69,Pneumonia
+46.0,Male,Yes,5.1,COPD
+57.0,Female,Yes,1.65,Asthma
+79.0,Female,No,1.87,Bronchitis
+26.0,Female,Yes,2.7,Lung Cancer
+24.0,Male,Yes,3.04,Asthma
+64.0,Male,,2.74,Bronchitis
+77.0,Male,No,4.82,Bronchitis
+50.0,Female,No,1.48,Lung Cancer
+42.0,Female,Yes,2.76,COPD
+61.0,Male,Yes,5.19,COPD
+29.0,Female,Yes,1.33,Asthma
+51.0,Male,Yes,5.71,Asthma
+72.0,Female,Yes,5.93,Pneumonia
+49.0,Male,Yes,1.44,COPD
+58.0,Female,No,2.46,Asthma
+50.0,Female,Yes,2.86,Pneumonia
+21.0,Male,Yes,4.88,Bronchitis
+31.0,Male,No,3.98,Asthma
+58.0,Male,,4.22,Pneumonia
+85.0,Male,Yes,4.79,COPD
+32.0,Male,Yes,1.59,Bronchitis
+,Female,Yes,5.17,Asthma
+46.0,Male,No,4.53,COPD
+36.0,Male,Yes,3.89,Bronchitis
+,Male,No,5.45,Lung Cancer
+83.0,Male,Yes,4.5,COPD
+54.0,Male,Yes,,Lung Cancer
+89.0,Female,No,3.15,Asthma
+49.0,Male,Yes,3.47,Pneumonia
+82.0,Male,No,1.28,Asthma
+47.0,Male,,5.77,COPD
+79.0,Female,No,,Lung Cancer
+56.0,Female,Yes,4.49,Lung Cancer
+41.0,Male,Yes,3.53,Bronchitis
+87.0,Male,Yes,1.13,Asthma
+39.0,Female,Yes,5.62,Asthma
+87.0,Female,No,5.26,COPD
+83.0,Female,Yes,3.62,Lung Cancer
+36.0,Male,Yes,2.14,COPD
+31.0,Male,No,1.61,COPD
+41.0,Female,,2.82,Lung Cancer
+36.0,Male,Yes,2.28,COPD
+29.0,Female,No,3.53,Lung Cancer
+84.0,Female,No,5.83,COPD
+41.0,Female,No,3.87,Pneumonia
+69.0,Male,No,5.45,COPD
+33.0,Female,,4.25,COPD
+83.0,Female,Yes,3.38,Pneumonia
+66.0,Male,Yes,5.27,Asthma
+48.0,Female,,3.36,Lung Cancer
+55.0,Male,Yes,5.34,Bronchitis
+71.0,Female,Yes,2.46,Pneumonia
+26.0,Male,Yes,1.64,Asthma
+48.0,Female,Yes,5.28,COPD
+30.0,Female,No,3.94,Asthma
+52.0,Female,Yes,5.45,Pneumonia
+25.0,Female,Yes,5.69,COPD
+51.0,Female,Yes,1.27,Asthma
+70.0,Male,No,3.5,Bronchitis
+77.0,Male,Yes,2.87,Lung Cancer
+45.0,Female,Yes,,Lung Cancer
+65.0,Female,No,4.97,Pneumonia
+48.0,Female,Yes,2.4,COPD
+23.0,Male,Yes,3.78,COPD
+32.0,,No,4.54,Lung Cancer
+58.0,Female,Yes,1.67,Asthma
+34.0,Male,No,5.07,COPD
+48.0,Female,Yes,4.03,Bronchitis
+48.0,Female,Yes,5.75,Bronchitis
+51.0,Female,Yes,2.7,COPD
+21.0,,No,1.54,COPD
+66.0,Female,No,3.53,Lung Cancer
+41.0,Female,No,1.43,Pneumonia
+,Female,Yes,5.85,Lung Cancer
+86.0,Male,Yes,1.19,Pneumonia
+75.0,Male,No,4.77,Bronchitis
+,Male,No,3.63,Pneumonia
+66.0,Female,Yes,2.84,Lung Cancer
+78.0,Male,,1.33,COPD
+25.0,Female,Yes,4.11,Pneumonia
+38.0,Male,Yes,3.93,Lung Cancer
+,Female,No,2.4,Bronchitis
+88.0,Male,Yes,5.55,Pneumonia
+22.0,Female,Yes,2.52,Bronchitis
+20.0,Male,Yes,3.25,Bronchitis
+77.0,,Yes,3.72,Asthma
+57.0,Male,Yes,1.5,Pneumonia
+34.0,Female,Yes,5.66,Lung Cancer
+,Male,Yes,2.87,Pneumonia
+80.0,Male,No,1.4,Pneumonia
+54.0,Male,No,2.94,Bronchitis
+83.0,,No,4.0,Bronchitis
+44.0,Female,Yes,3.57,Bronchitis
+43.0,Male,No,4.47,Bronchitis
+31.0,Female,Yes,1.28,Lung Cancer
+,,,2.42,COPD
+34.0,Female,Yes,5.1,Asthma
+46.0,Female,Yes,1.4,Bronchitis
+79.0,Male,No,5.28,Bronchitis
+65.0,Female,Yes,1.46,Asthma
+36.0,Female,Yes,5.17,Bronchitis
+72.0,Female,No,2.8,COPD
+27.0,,No,4.06,Pneumonia
+46.0,Male,No,1.76,Asthma
+65.0,Male,Yes,1.33,Lung Cancer
+69.0,,,2.08,Asthma
+22.0,Female,Yes,1.64,COPD
+83.0,Female,Yes,2.56,Lung Cancer
+63.0,Male,No,,Pneumonia
+72.0,Male,No,3.94,Bronchitis
+43.0,Male,No,4.95,Asthma
+22.0,Male,Yes,,Asthma
+39.0,Female,Yes,3.06,Pneumonia
+65.0,Male,Yes,3.37,Asthma
+34.0,Male,Yes,3.07,Lung Cancer
+44.0,Female,Yes,5.21,COPD
+36.0,Male,No,2.15,Lung Cancer
+28.0,Male,Yes,1.03,Asthma
+67.0,,No,2.01,Bronchitis
+79.0,Male,No,5.45,Bronchitis
+82.0,,No,5.3,Pneumonia
+21.0,Female,No,1.38,Asthma
+30.0,Male,Yes,1.53,Pneumonia
+83.0,Male,Yes,3.48,Asthma
+40.0,Male,Yes,,Lung Cancer
+,Male,Yes,2.37,COPD
+83.0,Female,No,,Asthma
+57.0,Male,No,3.97,Bronchitis
+51.0,Female,No,2.62,Bronchitis
+30.0,Female,Yes,1.13,COPD
+64.0,Female,Yes,4.75,Asthma
+52.0,Female,Yes,2.07,COPD
+60.0,Female,Yes,5.17,Lung Cancer
+27.0,Male,No,3.1,COPD
+30.0,,No,3.89,Lung Cancer
+70.0,Female,Yes,5.36,Bronchitis
+60.0,Male,Yes,5.32,Lung Cancer
+36.0,Male,No,2.86,Asthma
+65.0,Female,No,2.04,Asthma
+51.0,,No,4.88,Asthma
+39.0,Female,Yes,1.96,Pneumonia
+52.0,Male,No,5.52,Lung Cancer
+59.0,Male,No,1.99,Asthma
+51.0,Female,No,,COPD
+21.0,Male,No,1.1,COPD
+52.0,Female,Yes,4.11,Pneumonia
+49.0,Female,Yes,4.31,Lung Cancer
+52.0,Female,Yes,2.56,Lung Cancer
+45.0,Male,,2.6,Lung Cancer
+41.0,Female,Yes,2.7,Pneumonia
+85.0,Male,,4.4,Lung Cancer
+57.0,Female,No,1.29,Lung Cancer
+65.0,Female,No,5.65,Asthma
+34.0,Male,No,2.11,Lung Cancer
+63.0,Female,No,6.0,Asthma
+68.0,,Yes,1.86,Asthma
+80.0,Male,No,4.86,Lung Cancer
+86.0,Male,Yes,2.12,COPD
+25.0,Male,No,1.4,Bronchitis
+28.0,Female,No,5.37,COPD
+25.0,Male,No,,Lung Cancer
+51.0,Male,,3.02,Lung Cancer
+60.0,Female,No,4.51,COPD
+27.0,Male,Yes,3.79,Lung Cancer
+69.0,Female,Yes,5.26,Asthma
+81.0,Female,No,2.58,Pneumonia
+,Male,Yes,3.62,Lung Cancer
+26.0,Female,Yes,3.43,Lung Cancer
+23.0,Male,No,2.77,COPD
+25.0,Male,No,5.46,Asthma
+77.0,,No,1.83,COPD
+41.0,Male,No,1.75,COPD
+45.0,Female,No,3.88,Lung Cancer
+22.0,Female,No,4.29,Asthma
+60.0,Male,Yes,1.97,Lung Cancer
+79.0,Male,No,2.95,Lung Cancer
+33.0,Female,No,5.73,Lung Cancer
+31.0,Male,Yes,2.23,Lung Cancer
+31.0,Female,No,4.34,Pneumonia
+32.0,Male,Yes,4.7,Bronchitis
+44.0,,No,3.24,Asthma
+64.0,Female,No,5.69,Pneumonia
+,Female,Yes,4.68,Bronchitis
+74.0,Male,No,3.29,Bronchitis
+64.0,Male,Yes,3.85,Bronchitis
+27.0,Male,No,4.46,Pneumonia
+72.0,Male,No,3.96,Asthma
+74.0,Male,Yes,5.39,COPD
+51.0,Female,No,2.78,Bronchitis
+70.0,Female,No,2.5,COPD
+63.0,,Yes,2.07,COPD
+89.0,Female,No,1.19,Lung Cancer
+37.0,Female,Yes,1.22,COPD
+41.0,Female,No,5.35,Lung Cancer
+56.0,Female,Yes,4.39,Asthma
+75.0,Male,,,Asthma
+78.0,Female,Yes,4.07,Lung Cancer
+22.0,Male,Yes,5.25,Asthma
+47.0,Female,No,,Bronchitis
+54.0,Female,No,5.35,Asthma
+,Male,Yes,2.8,Lung Cancer
+73.0,Female,No,5.63,Bronchitis
+82.0,,Yes,4.49,COPD
+,Female,No,2.29,COPD
+68.0,Male,No,3.82,COPD
+50.0,Female,Yes,3.67,Lung Cancer
+,Male,Yes,1.69,COPD
+80.0,Male,No,3.96,Asthma
+39.0,Female,No,1.26,Pneumonia
+56.0,Male,No,5.74,Pneumonia
+23.0,Female,No,4.21,COPD
+39.0,Male,Yes,5.38,COPD
+,Female,No,4.38,Pneumonia
+43.0,Male,No,2.78,COPD
+,Female,Yes,3.56,Bronchitis
+68.0,Male,Yes,4.38,Pneumonia
+70.0,Female,,5.8,Lung Cancer
+55.0,,No,2.27,Pneumonia
+85.0,Male,Yes,5.37,Asthma
+53.0,Female,Yes,,Bronchitis
+55.0,Female,Yes,4.35,Lung Cancer
+25.0,Male,Yes,5.66,COPD
+58.0,Male,No,2.99,Asthma
+61.0,Male,No,5.77,Asthma
+77.0,Male,No,4.51,Bronchitis
+31.0,Female,,1.21,Lung Cancer
+22.0,Male,Yes,5.53,Asthma
+37.0,Male,Yes,3.42,Lung Cancer
+40.0,Female,Yes,3.83,Asthma
+34.0,,Yes,1.75,Lung Cancer
+45.0,Female,No,3.35,Bronchitis
+27.0,Female,No,5.16,Asthma
+61.0,Female,Yes,,Bronchitis
+63.0,Female,No,,Bronchitis
+33.0,Female,Yes,,Lung Cancer
+21.0,Female,Yes,,Lung Cancer
+56.0,Female,No,4.64,Asthma
+88.0,Male,,4.99,COPD
+57.0,,,5.73,Asthma
+60.0,Female,Yes,4.04,Bronchitis
+81.0,Male,,2.27,Lung Cancer
+79.0,Male,No,5.62,Bronchitis
+33.0,Female,Yes,4.88,Pneumonia
+,Female,Yes,4.48,Bronchitis
+36.0,Male,No,5.62,COPD
+47.0,Female,Yes,4.56,COPD
+85.0,Female,Yes,2.84,Asthma
+54.0,Male,Yes,4.57,Asthma
+24.0,Male,No,1.2,Asthma
+84.0,Female,No,2.93,Lung Cancer
+,Female,No,3.03,COPD
+75.0,Female,No,1.83,Bronchitis
+55.0,Male,No,1.12,Pneumonia
+64.0,Male,Yes,1.67,COPD
+42.0,Male,No,4.27,COPD
+66.0,Male,No,5.01,COPD
+50.0,Female,Yes,5.94,Asthma
+30.0,Female,No,2.73,Lung Cancer
+29.0,Female,Yes,4.0,Bronchitis
+86.0,Female,No,5.69,Asthma
+33.0,Male,Yes,1.84,Lung Cancer
+29.0,Female,Yes,,COPD
+20.0,Female,No,4.77,Lung Cancer
+24.0,,No,1.44,Asthma
+39.0,Male,Yes,,COPD
+27.0,Female,Yes,5.07,Asthma
+62.0,Male,Yes,1.17,Bronchitis
+20.0,Female,Yes,1.46,COPD
+76.0,Male,Yes,1.25,Lung Cancer
+83.0,Male,,2.67,Asthma
+47.0,Female,Yes,3.55,Pneumonia
+,Male,No,3.66,Lung Cancer
+66.0,Female,Yes,2.34,Lung Cancer
+56.0,Male,No,5.56,COPD
+68.0,Male,No,2.84,Lung Cancer
+63.0,Male,Yes,1.23,Asthma
+75.0,Male,Yes,2.5,Pneumonia
+47.0,Male,No,3.66,Bronchitis
+25.0,Female,,3.04,Pneumonia
+39.0,Female,No,1.66,COPD
+21.0,Male,No,5.1,Asthma
+56.0,Female,No,5.98,Lung Cancer
+39.0,Male,Yes,2.65,COPD
+45.0,Female,Yes,2.91,Bronchitis
+48.0,Female,No,4.09,Bronchitis
+20.0,Male,Yes,4.59,Asthma
+54.0,Male,No,2.96,Lung Cancer
+89.0,Male,Yes,5.52,Bronchitis
+88.0,Female,Yes,3.25,COPD
+52.0,Male,No,4.23,Pneumonia
+70.0,Male,Yes,5.76,Bronchitis
+31.0,Female,Yes,4.97,Bronchitis
+39.0,Female,No,1.2,Asthma
+72.0,Male,Yes,2.66,Asthma
+62.0,Female,Yes,3.35,COPD
+69.0,Male,No,2.57,Asthma
+48.0,Male,Yes,4.5,Lung Cancer
+76.0,Male,Yes,5.13,COPD
+58.0,Female,Yes,4.66,Lung Cancer
+75.0,Female,No,5.95,Asthma
+62.0,Female,No,2.36,COPD
+69.0,Female,No,5.37,Bronchitis
+42.0,Male,No,4.83,Pneumonia
+63.0,Female,No,2.81,Bronchitis
+57.0,Male,Yes,,Lung Cancer
+42.0,Male,Yes,1.52,Bronchitis
+64.0,Male,No,4.95,Bronchitis
+71.0,Female,Yes,3.66,Pneumonia
+69.0,Male,Yes,2.46,Pneumonia
+27.0,Male,Yes,4.28,Bronchitis
+27.0,Male,No,,Bronchitis
+48.0,Female,No,1.15,COPD
+24.0,Female,,3.17,Bronchitis
+,Female,Yes,3.85,Asthma
+,Male,No,5.38,Pneumonia
+62.0,Female,Yes,4.77,Lung Cancer
+36.0,Male,No,4.73,Pneumonia
+45.0,Female,Yes,2.02,Pneumonia
+27.0,Male,Yes,,Lung Cancer
+66.0,Female,Yes,4.17,Lung Cancer
+65.0,Male,Yes,1.09,Bronchitis
+,Female,Yes,4.61,Pneumonia
+52.0,Male,Yes,5.18,Pneumonia
+20.0,Female,No,3.0,Bronchitis
+38.0,Male,No,3.24,Pneumonia
+50.0,Male,Yes,,Asthma
+33.0,Male,No,4.88,Lung Cancer
+72.0,Female,Yes,2.44,Lung Cancer
+67.0,Male,Yes,2.62,Lung Cancer
+81.0,Male,No,3.82,Asthma
+85.0,Male,Yes,1.81,Asthma
+,Female,Yes,,Bronchitis
+89.0,Male,No,5.5,COPD
+82.0,Male,No,4.44,Pneumonia
+52.0,Male,,5.93,Asthma
+60.0,Female,Yes,4.84,COPD
+67.0,Male,,5.71,COPD
+32.0,Male,No,2.08,Asthma
+50.0,Male,Yes,4.86,Bronchitis
+87.0,Male,No,1.1,COPD
+23.0,Female,Yes,4.35,Lung Cancer
+38.0,Male,No,3.35,COPD
+89.0,Male,No,2.73,Pneumonia
+32.0,Female,No,5.31,Asthma
+,Female,No,5.27,Pneumonia
+20.0,Female,Yes,1.11,Bronchitis
+73.0,Male,No,4.05,Lung Cancer
+34.0,Female,No,2.84,Asthma
+84.0,Male,No,3.08,COPD
+34.0,Female,Yes,5.16,Lung Cancer
+40.0,Male,Yes,2.55,COPD
+38.0,Female,Yes,,Bronchitis
+79.0,Male,Yes,1.9,Asthma
+52.0,Female,Yes,4.31,Bronchitis
+68.0,Male,Yes,4.36,Bronchitis
+54.0,Male,No,2.26,Bronchitis
+63.0,Male,No,2.62,Bronchitis
+30.0,Male,No,5.17,COPD
+85.0,Male,Yes,4.81,Pneumonia
+65.0,Male,No,2.65,COPD
+28.0,Male,No,3.67,Lung Cancer
+45.0,Female,No,2.04,Lung Cancer
+67.0,Male,Yes,3.43,COPD
+85.0,Male,No,1.43,Bronchitis
+89.0,Female,Yes,5.22,COPD
+47.0,Male,Yes,4.59,Bronchitis
+45.0,Female,Yes,5.72,COPD
+44.0,Male,No,4.47,Asthma
+31.0,Female,No,5.7,Pneumonia
+24.0,Female,Yes,3.77,Pneumonia
+67.0,Male,Yes,4.0,Bronchitis
+63.0,Male,No,4.21,Lung Cancer
+34.0,Male,Yes,1.15,Asthma
+62.0,Male,No,4.62,Bronchitis
+67.0,Male,No,5.53,Asthma
+89.0,Female,No,4.98,Lung Cancer
+65.0,Male,Yes,3.92,Bronchitis
+62.0,Female,Yes,4.36,Pneumonia
+40.0,Female,No,5.95,Asthma
+42.0,Male,Yes,1.45,Pneumonia
+66.0,Male,No,4.34,Pneumonia
+34.0,Male,No,2.42,COPD
+44.0,Male,Yes,4.2,Lung Cancer
+55.0,Female,,4.04,Asthma
+70.0,Male,Yes,1.77,Pneumonia
+34.0,Female,No,2.03,Pneumonia
+87.0,Male,,4.11,Lung Cancer
+40.0,,Yes,1.64,Pneumonia
+32.0,Male,Yes,2.33,Pneumonia
+38.0,Male,Yes,5.18,Pneumonia
+53.0,,No,2.64,Pneumonia
+87.0,Female,No,3.44,COPD
+46.0,Female,Yes,2.14,Bronchitis
+48.0,Female,Yes,2.95,Asthma
+54.0,Male,Yes,4.78,Bronchitis
+27.0,Female,Yes,5.51,COPD
+,Female,Yes,5.58,COPD
+55.0,Female,Yes,4.88,COPD
+49.0,Female,No,2.14,Bronchitis
+37.0,Male,Yes,1.12,COPD
+21.0,Male,No,2.92,Bronchitis
+68.0,Female,No,1.71,COPD
+23.0,Male,Yes,4.55,Pneumonia
+26.0,Female,No,4.31,Pneumonia
+58.0,Female,No,1.22,Asthma
+32.0,Male,,5.18,COPD
+50.0,Female,No,2.24,Asthma
+82.0,Female,No,3.16,Bronchitis
+75.0,Male,No,4.34,Asthma
+61.0,Male,No,3.15,COPD
+80.0,Female,,3.21,Bronchitis
+61.0,Female,No,1.33,Bronchitis
+55.0,Female,No,4.82,Bronchitis
+87.0,Female,Yes,5.58,Bronchitis
+26.0,Male,Yes,,Asthma
+73.0,Male,Yes,3.12,Bronchitis
+20.0,Male,No,4.51,Lung Cancer
+63.0,Male,No,5.71,Pneumonia
+64.0,Male,No,2.34,Pneumonia
+66.0,,Yes,3.2,Bronchitis
+32.0,Female,Yes,4.98,Asthma
+40.0,Male,No,,Pneumonia
+28.0,Male,Yes,4.14,Lung Cancer
+45.0,Female,Yes,1.93,Bronchitis
+28.0,Female,No,3.55,Pneumonia
+,Female,Yes,3.65,Pneumonia
+29.0,Male,No,5.38,Pneumonia
+61.0,Male,Yes,3.31,Pneumonia
+,Female,No,2.4,Asthma
+68.0,Male,No,,COPD
+45.0,Male,No,5.37,Lung Cancer
+56.0,Male,No,1.86,Asthma
+87.0,Female,No,3.13,Lung Cancer
+69.0,Female,Yes,1.94,Pneumonia
+43.0,,No,4.87,Lung Cancer
+38.0,,No,3.37,Bronchitis
+79.0,Male,No,2.76,Bronchitis
+58.0,Male,No,2.81,COPD
+37.0,Male,Yes,5.26,COPD
+38.0,Female,No,3.77,Lung Cancer
+55.0,Male,,4.59,Asthma
+74.0,Male,No,5.49,Asthma
+88.0,Male,No,,Pneumonia
+66.0,Female,Yes,2.64,Asthma
+68.0,Female,Yes,5.76,COPD
+52.0,Male,Yes,1.12,Asthma
+40.0,Female,,2.88,Pneumonia
+41.0,,Yes,,Bronchitis
+67.0,Female,No,2.37,Asthma
+56.0,Female,Yes,2.37,Asthma
+34.0,Female,Yes,,COPD
+54.0,Female,No,4.06,Lung Cancer
+51.0,Male,Yes,3.19,Bronchitis
+30.0,Female,Yes,4.63,Lung Cancer
+29.0,Female,No,5.47,Pneumonia
+44.0,Male,No,2.02,Lung Cancer
+21.0,,Yes,5.66,COPD
+83.0,Male,Yes,,COPD
+54.0,Female,Yes,1.75,COPD
+26.0,Female,Yes,1.45,Bronchitis
+37.0,Female,Yes,3.82,Pneumonia
+86.0,Female,No,1.57,Pneumonia
+61.0,Male,Yes,1.69,Pneumonia
+58.0,Female,No,2.5,Bronchitis
+,Female,Yes,2.41,Pneumonia
+43.0,Male,No,4.02,Lung Cancer
+79.0,Female,Yes,5.08,Asthma
+65.0,Female,Yes,4.81,Bronchitis
+38.0,Female,No,2.31,Asthma
+87.0,Female,Yes,2.23,Lung Cancer
+61.0,,No,5.83,COPD
+51.0,Male,Yes,1.04,COPD
+58.0,Male,Yes,5.4,COPD
+55.0,Male,No,2.0,Bronchitis
+55.0,Male,Yes,5.74,COPD
+22.0,Female,No,2.71,Bronchitis
+27.0,Female,Yes,3.2,Bronchitis
+89.0,Male,Yes,4.54,Asthma
+60.0,Male,Yes,3.94,COPD
+87.0,Male,Yes,,Pneumonia
+32.0,Female,Yes,3.77,COPD
+68.0,Male,Yes,,COPD
+79.0,Female,Yes,1.21,COPD
+21.0,Female,No,1.06,Pneumonia
+24.0,Female,Yes,1.66,Bronchitis
+63.0,Male,Yes,4.32,Pneumonia
+46.0,Female,No,2.07,Bronchitis
+51.0,Female,No,3.16,Asthma
+40.0,Male,Yes,1.99,Bronchitis
+27.0,Female,Yes,3.74,COPD
+69.0,Female,Yes,1.58,Lung Cancer
+86.0,Female,No,1.12,Lung Cancer
+63.0,Male,Yes,1.26,COPD
+77.0,Female,No,5.77,Bronchitis
+22.0,Female,,1.71,COPD
+89.0,Male,No,4.54,Pneumonia
+21.0,Male,No,1.34,Bronchitis
+63.0,Female,Yes,1.54,COPD
+21.0,Female,Yes,,Pneumonia
+54.0,Male,Yes,3.32,Pneumonia
+49.0,Female,Yes,5.76,Bronchitis
+27.0,Male,,,Asthma
+41.0,Female,Yes,4.9,Asthma
+63.0,Male,Yes,4.01,Pneumonia
+77.0,Female,No,3.27,Asthma
+55.0,Male,Yes,2.78,Pneumonia
+88.0,Male,,5.74,Asthma
+50.0,Male,No,4.01,Pneumonia
+66.0,,,3.9,Pneumonia
+74.0,,Yes,2.16,Pneumonia
+81.0,Female,Yes,1.23,Pneumonia
+49.0,Female,Yes,5.73,Lung Cancer
+,Male,No,,Asthma
+35.0,Female,,,Pneumonia
+31.0,Female,Yes,1.57,COPD
+36.0,Female,Yes,5.18,Bronchitis
+35.0,Female,No,1.14,COPD
+31.0,Female,Yes,5.17,COPD
+27.0,Female,No,1.7,Lung Cancer
+22.0,Male,No,5.43,Asthma
+35.0,Female,No,4.65,Lung Cancer
+49.0,Female,Yes,1.82,Asthma
+42.0,Female,Yes,3.83,Pneumonia
+24.0,Male,Yes,2.56,Lung Cancer
+84.0,Female,No,1.89,Bronchitis
+40.0,Female,Yes,3.02,Lung Cancer
+89.0,Male,No,2.99,Bronchitis
+41.0,Female,Yes,1.85,COPD
+52.0,Female,Yes,5.36,Pneumonia
+35.0,Male,No,2.82,COPD
+57.0,Male,Yes,5.76,Lung Cancer
+33.0,Male,No,5.73,COPD
+55.0,Female,No,1.72,Bronchitis
+42.0,Male,No,1.89,Asthma
+85.0,Male,Yes,5.31,Lung Cancer
+,Male,Yes,2.96,Asthma
+84.0,Male,Yes,1.02,COPD
+86.0,Female,No,2.37,Pneumonia
+71.0,Female,No,3.99,Asthma
+81.0,Female,Yes,5.0,Asthma
+42.0,Female,No,1.67,Pneumonia
+45.0,Male,Yes,1.55,Asthma
+87.0,Female,Yes,5.61,Asthma
+74.0,Male,Yes,4.76,Pneumonia
+25.0,Female,Yes,3.95,Pneumonia
+54.0,Female,Yes,,COPD
+41.0,Female,Yes,,COPD
+62.0,Male,,4.79,Asthma
+34.0,Female,No,2.86,Lung Cancer
+31.0,Female,No,4.65,COPD
+68.0,Male,No,3.1,Lung Cancer
+61.0,Female,Yes,5.91,Lung Cancer
+57.0,Female,No,2.75,Pneumonia
+54.0,,No,5.66,Bronchitis
+49.0,Female,Yes,2.21,Bronchitis
+49.0,Female,Yes,4.99,Asthma
+25.0,Female,Yes,3.17,COPD
+86.0,Male,Yes,5.59,Bronchitis
+26.0,Male,Yes,,COPD
+71.0,Male,No,4.72,COPD
+33.0,Female,No,3.33,Bronchitis
+34.0,Male,Yes,2.14,COPD
+40.0,Female,,2.0,Lung Cancer
+54.0,Male,No,3.13,Asthma
+85.0,,No,4.78,Pneumonia
+21.0,Male,No,4.03,Bronchitis
+54.0,Female,Yes,4.44,Pneumonia
+39.0,Female,Yes,2.41,Asthma
+29.0,Female,Yes,3.41,Lung Cancer
+44.0,Female,No,1.22,Lung Cancer
+85.0,Male,No,,Lung Cancer
+44.0,Female,Yes,5.95,Lung Cancer
+,Male,Yes,3.03,Bronchitis
+52.0,Female,No,1.05,Bronchitis
+55.0,Female,Yes,1.85,COPD
+84.0,Male,No,4.06,Asthma
+73.0,Female,No,4.94,COPD
+71.0,Female,Yes,2.27,Asthma
+22.0,Male,No,4.82,Asthma
+60.0,Male,Yes,4.44,Asthma
+25.0,Male,No,2.61,Lung Cancer
+44.0,Male,No,3.73,Pneumonia
+32.0,Male,Yes,1.74,Pneumonia
+27.0,,No,,Bronchitis
+40.0,Female,Yes,5.41,Asthma
+,Female,No,3.11,Lung Cancer
+44.0,,Yes,5.2,COPD
+87.0,Male,No,3.95,COPD
+64.0,Male,No,1.96,Bronchitis
+31.0,Female,No,3.53,Asthma
+51.0,Male,Yes,2.99,Asthma
+,Male,No,1.6,COPD
+50.0,Female,No,3.08,COPD
+39.0,Female,Yes,1.36,COPD
+37.0,Female,No,1.49,COPD
+79.0,Male,No,3.08,Pneumonia
+82.0,Male,Yes,2.53,Asthma
+25.0,Female,No,5.63,Asthma
+51.0,Female,Yes,,COPD
+62.0,Male,Yes,4.79,Lung Cancer
+21.0,Female,Yes,3.65,COPD
+79.0,Male,No,4.52,Bronchitis
+42.0,Female,No,2.3,Lung Cancer
+50.0,Female,Yes,5.71,Bronchitis
+24.0,Female,No,3.65,Lung Cancer
+,Male,Yes,5.16,Bronchitis
+29.0,Male,No,2.83,COPD
+21.0,Female,Yes,1.5,COPD
+,Male,Yes,4.37,Lung Cancer
+69.0,Female,No,1.04,Bronchitis
+50.0,Female,Yes,3.38,Pneumonia
+28.0,Male,No,4.14,Lung Cancer
+40.0,Male,Yes,5.9,Asthma
+47.0,Male,Yes,3.32,Lung Cancer
+81.0,Female,No,5.09,Pneumonia
+26.0,Male,Yes,3.54,COPD
+,,Yes,3.48,Bronchitis
+23.0,Female,Yes,5.65,Asthma
+23.0,,Yes,5.45,Bronchitis
+59.0,Female,Yes,4.93,COPD
+36.0,Female,Yes,2.48,Lung Cancer
+71.0,Male,Yes,3.73,Pneumonia
+71.0,Male,Yes,2.12,Asthma
+55.0,Female,No,3.22,Pneumonia
+57.0,Female,Yes,3.42,Pneumonia
+69.0,Male,Yes,5.16,Pneumonia
+82.0,Male,No,5.48,Pneumonia
+82.0,Male,Yes,3.07,COPD
+26.0,Male,Yes,5.31,Pneumonia
+46.0,Female,Yes,1.87,COPD
+33.0,Female,Yes,4.11,Bronchitis
+74.0,Female,No,,Lung Cancer
+21.0,Male,No,5.93,COPD
+40.0,Male,No,3.12,Lung Cancer
+40.0,Male,No,2.54,Lung Cancer
+,Male,Yes,5.35,Pneumonia
+58.0,Male,Yes,2.19,Lung Cancer
+24.0,Male,Yes,1.41,Lung Cancer
+84.0,Male,Yes,4.14,Bronchitis
+32.0,,No,2.68,Lung Cancer
+72.0,Male,No,4.36,Bronchitis
+64.0,Female,Yes,1.16,Pneumonia
+51.0,Female,Yes,1.67,Asthma
+55.0,Male,,4.43,Asthma
+79.0,Male,No,2.06,Pneumonia
+82.0,Female,Yes,1.29,COPD
+40.0,Female,No,2.08,Lung Cancer
+71.0,Female,Yes,5.99,Lung Cancer
+74.0,Male,No,3.17,Lung Cancer
+45.0,Male,No,4.51,Bronchitis
+87.0,Male,Yes,1.91,COPD
+53.0,Female,No,4.05,Lung Cancer
+71.0,Male,No,4.63,Bronchitis
+71.0,Female,Yes,2.57,Bronchitis
+48.0,Male,No,,Asthma
+57.0,Female,Yes,,Bronchitis
+61.0,Male,No,2.95,Pneumonia
+40.0,Male,Yes,3.79,Bronchitis
+,Female,Yes,,Pneumonia
+32.0,Female,No,1.83,Pneumonia
+83.0,Female,No,3.01,Asthma
+36.0,Female,Yes,2.72,Asthma
+28.0,Female,No,3.0,Bronchitis
+60.0,Male,No,4.81,Asthma
+20.0,Female,No,3.41,Asthma
+21.0,Male,Yes,5.7,Lung Cancer
+79.0,Male,Yes,2.47,Bronchitis
+67.0,Male,Yes,3.08,Bronchitis
+48.0,Male,No,4.93,Bronchitis
+29.0,,No,3.73,Asthma
+77.0,Female,,3.74,Asthma
+40.0,Male,No,,COPD
+47.0,Male,No,,COPD
+53.0,Female,No,6.0,COPD
+27.0,Female,No,2.54,Lung Cancer
+78.0,Male,,5.42,Asthma
+68.0,Female,No,4.38,Pneumonia
+36.0,Female,No,2.7,Pneumonia
+79.0,,Yes,3.72,COPD
+64.0,Male,Yes,5.2,Lung Cancer
+51.0,Male,Yes,1.8,COPD
+63.0,Male,No,,COPD
+84.0,Male,No,2.68,Asthma
+27.0,Male,Yes,1.21,Lung Cancer
+62.0,Male,Yes,3.99,Pneumonia
+20.0,Female,,5.27,COPD
+70.0,Male,Yes,2.91,Asthma
+43.0,Male,No,4.7,Pneumonia
+43.0,Male,No,4.14,Lung Cancer
+36.0,Female,No,2.88,COPD
+24.0,Female,Yes,1.71,COPD
+39.0,Female,No,4.55,Asthma
+40.0,Female,No,5.27,Asthma
+50.0,Female,Yes,1.09,COPD
+30.0,Female,No,,Asthma
+34.0,Male,No,3.85,Lung Cancer
+26.0,Female,Yes,4.78,COPD
+47.0,Male,No,1.55,Pneumonia
+70.0,Male,,5.19,COPD
+77.0,Female,Yes,3.78,Bronchitis
+24.0,Male,Yes,,Bronchitis
+24.0,Male,No,,Lung Cancer
+27.0,Female,No,,Lung Cancer
+83.0,Male,,5.51,Lung Cancer
+29.0,Female,Yes,1.63,Pneumonia
+57.0,Female,Yes,2.96,Pneumonia
+27.0,Male,No,5.26,COPD
+44.0,Male,Yes,5.53,Asthma
+85.0,Male,No,3.53,Bronchitis
+69.0,Female,No,3.97,Bronchitis
+86.0,Female,Yes,4.54,Bronchitis
+68.0,Female,No,5.16,COPD
+55.0,Male,,1.61,COPD
+87.0,Male,Yes,5.05,Lung Cancer
+60.0,Female,No,3.41,Asthma
+81.0,Male,Yes,3.25,Lung Cancer
+29.0,Male,No,3.12,COPD
+40.0,Female,Yes,3.55,Pneumonia
+55.0,Female,No,5.73,Lung Cancer
+31.0,Male,No,,COPD
+21.0,Female,No,5.77,COPD
+32.0,Male,Yes,1.9,Pneumonia
+72.0,Female,No,4.62,Pneumonia
+35.0,Female,Yes,,Asthma
+51.0,Male,Yes,4.03,COPD
+51.0,Male,Yes,3.82,Pneumonia
+30.0,Female,Yes,5.3,Asthma
+29.0,Female,No,5.11,Bronchitis
+34.0,Female,Yes,1.61,Bronchitis
+36.0,Male,No,5.24,Bronchitis
+37.0,Female,Yes,2.27,Asthma
+74.0,Female,No,5.35,Asthma
+44.0,Female,No,3.16,Bronchitis
+78.0,Male,Yes,5.04,Lung Cancer
+41.0,Male,No,2.32,Bronchitis
+49.0,Female,Yes,1.02,COPD
+63.0,Male,Yes,3.48,Bronchitis
+51.0,Male,Yes,1.5,Bronchitis
+70.0,Male,No,4.77,Asthma
+65.0,Female,No,,Bronchitis
+40.0,Male,No,3.22,Pneumonia
+51.0,Male,No,,Pneumonia
+58.0,Male,Yes,2.43,Lung Cancer
+31.0,,Yes,4.91,COPD
+66.0,Female,No,1.76,COPD
+37.0,Male,Yes,4.24,Asthma
+40.0,Male,No,5.59,COPD
+32.0,Female,Yes,4.4,Lung Cancer
+40.0,Female,Yes,5.06,Pneumonia
+27.0,Male,Yes,1.54,Asthma
+65.0,Male,Yes,2.25,Pneumonia
+26.0,Female,Yes,5.47,Lung Cancer
+41.0,Male,No,4.2,Bronchitis
+41.0,Female,Yes,4.32,COPD
+48.0,Male,No,3.07,Lung Cancer
+32.0,Male,Yes,1.22,Asthma
+21.0,Male,,4.92,Pneumonia
+48.0,Female,Yes,4.39,Asthma
+71.0,,Yes,3.36,Bronchitis
+69.0,Female,Yes,2.68,Asthma
+42.0,Female,No,2.47,Lung Cancer
+63.0,Male,Yes,,Lung Cancer
+41.0,Male,Yes,4.98,Pneumonia
+62.0,Female,No,3.57,COPD
+,Female,Yes,1.65,Bronchitis
+,Female,Yes,2.08,Asthma
+75.0,Male,,4.28,COPD
+22.0,,No,2.93,Pneumonia
+82.0,Male,No,5.18,COPD
+,Female,Yes,5.75,Lung Cancer
+42.0,Male,Yes,5.03,Lung Cancer
+48.0,Female,No,2.89,Bronchitis
+58.0,Female,Yes,2.76,Asthma
+44.0,Male,Yes,1.84,Pneumonia
+77.0,Female,No,2.93,Asthma
+35.0,Female,No,5.52,Lung Cancer
+20.0,Male,No,2.19,Bronchitis
+24.0,Female,Yes,2.03,COPD
+22.0,,Yes,5.85,Bronchitis
+84.0,Male,Yes,1.13,Bronchitis
+23.0,Female,Yes,4.93,Asthma
+83.0,Male,No,2.61,Pneumonia
+29.0,Male,Yes,1.19,Pneumonia
+65.0,Female,Yes,1.7,Asthma
+46.0,,Yes,3.76,Asthma
+85.0,Male,Yes,2.37,Pneumonia
+60.0,Male,No,,Asthma
+32.0,Male,Yes,1.25,COPD
+55.0,Male,No,1.36,Lung Cancer
+73.0,Female,No,3.43,Bronchitis
+31.0,Female,Yes,2.71,Lung Cancer
+33.0,Male,No,3.09,COPD
+53.0,Female,Yes,5.64,Bronchitis
+72.0,,No,5.55,COPD
+39.0,Male,No,4.58,Bronchitis
+35.0,Female,Yes,5.42,Asthma
+89.0,Male,Yes,2.6,Bronchitis
+75.0,,Yes,2.91,Asthma
+77.0,Male,Yes,4.07,Bronchitis
+23.0,Male,No,3.41,COPD
+39.0,Male,No,3.0,Bronchitis
+,Female,No,5.93,COPD
+43.0,Male,Yes,5.11,Bronchitis
+,Male,No,3.17,Pneumonia
+56.0,Male,,4.64,Lung Cancer
+73.0,Male,No,2.35,COPD
+40.0,Female,Yes,1.5,COPD
+57.0,Female,Yes,2.76,Asthma
+65.0,Male,Yes,3.01,Pneumonia
+23.0,Male,Yes,1.08,Asthma
+79.0,Male,Yes,5.07,Pneumonia
+76.0,Female,No,2.8,Pneumonia
+64.0,Female,Yes,3.9,Bronchitis
+39.0,Female,No,1.37,Asthma
+36.0,Female,No,1.87,Lung Cancer
+23.0,Male,Yes,5.45,Pneumonia
+33.0,Female,No,4.04,Pneumonia
+,Female,No,,COPD
+77.0,Male,No,5.99,Bronchitis
+74.0,,Yes,2.86,Lung Cancer
+23.0,Female,Yes,2.49,Pneumonia
+43.0,Female,Yes,5.29,COPD
+53.0,Female,Yes,5.99,Asthma
+49.0,Female,No,4.15,Pneumonia
+38.0,Male,No,4.98,COPD
+50.0,Male,No,4.91,Asthma
+79.0,Female,No,2.78,Bronchitis
+79.0,Female,No,3.87,Asthma
+38.0,Female,No,5.17,Pneumonia
+68.0,Female,Yes,4.44,Lung Cancer
+82.0,Female,No,1.11,Asthma
+41.0,Male,No,2.68,Lung Cancer
+43.0,Male,No,1.72,Lung Cancer
+49.0,Male,Yes,2.16,Asthma
+50.0,Female,No,1.18,Asthma
+83.0,Male,Yes,2.1,COPD
+38.0,Male,No,2.55,Lung Cancer
+67.0,Female,Yes,4.08,Pneumonia
+74.0,Female,No,2.09,Pneumonia
+74.0,Female,No,1.82,COPD
+37.0,Male,Yes,2.18,COPD
+82.0,Male,No,3.51,COPD
+66.0,Male,No,2.36,Asthma
+76.0,Female,Yes,5.74,Lung Cancer
+64.0,Female,Yes,,Pneumonia
+52.0,Male,No,1.29,COPD
+,Female,Yes,4.65,COPD
+23.0,Female,No,4.27,Lung Cancer
+66.0,Female,No,3.85,Pneumonia
+34.0,Male,Yes,4.86,Bronchitis
+89.0,Male,No,5.64,Lung Cancer
+66.0,Female,Yes,2.31,Pneumonia
+28.0,Male,No,2.67,Pneumonia
+35.0,Female,No,3.32,COPD
+88.0,Male,Yes,5.64,Pneumonia
+80.0,Male,No,5.51,Asthma
+29.0,Female,Yes,1.45,COPD
+22.0,Male,No,3.48,Lung Cancer
+89.0,Male,No,,Bronchitis
+70.0,Female,No,2.73,Lung Cancer
+38.0,Female,No,1.74,Asthma
+61.0,Male,Yes,4.18,COPD
+54.0,Male,No,5.75,COPD
+65.0,Male,No,5.98,Pneumonia
+45.0,Female,No,2.88,Bronchitis
+88.0,Female,No,4.0,Bronchitis
+83.0,Male,No,5.28,Pneumonia
+56.0,Female,Yes,1.59,Asthma
+68.0,Female,No,4.45,Bronchitis
+40.0,Female,Yes,3.04,COPD
+83.0,Female,No,2.03,Asthma
+24.0,Male,,3.01,Lung Cancer
+89.0,Female,No,1.38,Lung Cancer
+23.0,Female,Yes,4.48,Asthma
+58.0,Male,No,2.26,COPD
+54.0,,Yes,2.56,Lung Cancer
+20.0,Female,Yes,1.61,COPD
+,Female,No,5.32,Pneumonia
+76.0,Male,Yes,3.47,Bronchitis
+60.0,Male,No,3.85,Bronchitis
+73.0,,Yes,3.05,Pneumonia
+79.0,Male,No,4.73,COPD
+79.0,Female,Yes,1.64,COPD
+50.0,Female,Yes,4.55,Asthma
+43.0,Male,Yes,2.04,Bronchitis
+55.0,Male,Yes,2.53,Lung Cancer
+43.0,Female,No,3.25,Pneumonia
+49.0,Female,Yes,4.54,Pneumonia
+26.0,Female,Yes,4.12,COPD
+54.0,Female,No,4.22,Lung Cancer
+74.0,,No,4.57,Asthma
+33.0,Male,Yes,2.46,COPD
+29.0,Female,Yes,2.61,Lung Cancer
+35.0,Male,No,3.19,Bronchitis
+73.0,Male,Yes,2.54,Bronchitis
+89.0,Female,Yes,5.92,COPD
+63.0,Male,No,5.07,Asthma
+64.0,Male,Yes,1.82,Lung Cancer
+75.0,Female,No,1.03,Bronchitis
+76.0,Female,Yes,1.21,Bronchitis
+40.0,Female,No,2.22,Asthma
+87.0,Male,,1.57,COPD
+69.0,Female,No,3.67,Pneumonia
+52.0,,Yes,5.29,Lung Cancer
+26.0,Female,No,4.68,Bronchitis
+89.0,Female,Yes,2.08,Pneumonia
+34.0,Male,No,3.0,Asthma
+51.0,Female,No,3.54,COPD
+39.0,Male,No,5.05,Lung Cancer
+34.0,Female,Yes,5.2,Asthma
+,Male,Yes,5.55,COPD
+61.0,Male,,4.47,Bronchitis
+45.0,Female,Yes,1.56,Bronchitis
+33.0,Male,Yes,3.83,Pneumonia
+76.0,Female,No,2.24,Asthma
+,Female,Yes,3.16,Bronchitis
+77.0,Female,No,4.17,COPD
+40.0,,No,2.28,Pneumonia
+88.0,Female,No,1.26,Lung Cancer
+22.0,Male,Yes,1.05,Asthma
+56.0,Female,No,1.11,Bronchitis
+68.0,Male,Yes,,COPD
+38.0,Male,Yes,1.55,Asthma
+31.0,Male,No,2.2,COPD
+80.0,Male,No,2.11,Pneumonia
+60.0,Male,No,5.93,Bronchitis
+52.0,Male,Yes,2.53,Bronchitis
+69.0,Male,Yes,,Pneumonia
+87.0,Female,No,3.73,COPD
+52.0,Male,No,,Asthma
+80.0,Male,Yes,2.48,Asthma
+80.0,,No,3.81,Pneumonia
+47.0,Male,Yes,4.57,Lung Cancer
+77.0,Male,Yes,4.64,Asthma
+62.0,Female,,4.33,Bronchitis
+60.0,Female,Yes,5.35,Bronchitis
+58.0,Female,Yes,5.35,Bronchitis
+68.0,,Yes,,COPD
+36.0,Male,No,3.15,COPD
+89.0,Male,Yes,4.21,COPD
+84.0,Male,No,1.03,Asthma
+24.0,Female,Yes,5.96,Bronchitis
+21.0,Female,No,1.91,Asthma
+41.0,Male,No,3.35,COPD
+85.0,Female,Yes,2.13,COPD
+35.0,,No,,Pneumonia
+70.0,Female,Yes,1.66,Asthma
+58.0,Male,No,,Lung Cancer
+59.0,Male,No,1.89,COPD
+,Male,,2.82,Lung Cancer
+79.0,Male,No,2.87,Bronchitis
+29.0,Male,No,5.97,Pneumonia
+83.0,Female,No,1.57,Bronchitis
+82.0,Female,Yes,4.63,Lung Cancer
+68.0,Female,Yes,1.26,COPD
+83.0,Male,Yes,1.15,Asthma
+51.0,Female,No,1.53,Pneumonia
+,Male,Yes,5.83,COPD
+40.0,Male,Yes,5.7,Pneumonia
+39.0,Female,Yes,1.97,Asthma
+45.0,Male,Yes,1.81,Lung Cancer
+87.0,Female,Yes,2.2,Pneumonia
+33.0,Male,No,3.85,Pneumonia
+46.0,Female,Yes,2.11,COPD
+77.0,Female,Yes,2.55,COPD
+47.0,Female,Yes,5.61,COPD
+45.0,,Yes,4.28,Asthma
+82.0,Female,No,3.18,Bronchitis
+85.0,Female,Yes,4.95,Pneumonia
+44.0,Female,Yes,5.09,Lung Cancer
+22.0,Male,Yes,2.45,COPD
+63.0,Female,Yes,2.7,Bronchitis
+61.0,Male,No,5.68,COPD
+,Female,No,1.82,Bronchitis
+58.0,Female,No,1.21,Bronchitis
+71.0,Female,No,3.27,Lung Cancer
+42.0,Male,No,5.01,Bronchitis
+,Male,Yes,4.86,Lung Cancer
+62.0,Male,Yes,5.6,Asthma
+38.0,Male,,3.67,COPD
+88.0,Male,No,1.5,Lung Cancer
+70.0,Male,Yes,3.94,COPD
+31.0,Male,Yes,1.47,Asthma
+27.0,Female,No,1.86,Pneumonia
+43.0,Male,Yes,1.06,Pneumonia
+60.0,Male,Yes,3.97,Bronchitis
+55.0,Male,Yes,5.43,Bronchitis
+74.0,Female,Yes,,Pneumonia
+28.0,Male,No,5.91,Bronchitis
+66.0,Male,Yes,1.32,COPD
+34.0,Female,Yes,5.52,Bronchitis
+,Female,Yes,5.07,Pneumonia
+61.0,Female,No,2.57,Bronchitis
+89.0,Male,Yes,2.44,Lung Cancer
+31.0,Female,Yes,5.45,Lung Cancer
+26.0,Male,Yes,4.79,COPD
+22.0,,No,3.82,Asthma
+22.0,Male,No,1.6,Asthma
+46.0,Female,No,3.66,Pneumonia
+59.0,Male,Yes,2.78,COPD
+,Female,No,4.96,COPD
+27.0,Female,Yes,5.55,Lung Cancer
+51.0,Female,Yes,1.07,Pneumonia
+67.0,Female,Yes,5.05,Asthma
+23.0,Female,No,5.69,COPD
+89.0,Male,No,4.95,Pneumonia
+38.0,Male,No,1.65,Asthma
+51.0,,Yes,1.41,Lung Cancer
+,Female,No,1.1,Bronchitis
+31.0,Male,No,4.14,Asthma
+30.0,Female,Yes,4.15,Asthma
+65.0,Male,No,,Asthma
+35.0,Male,Yes,,Bronchitis
+,Male,No,4.12,Bronchitis
+40.0,Male,No,,Asthma
+49.0,Male,Yes,5.68,Lung Cancer
+32.0,Female,No,5.02,Asthma
+23.0,Female,No,4.17,Pneumonia
+47.0,Male,No,5.28,Lung Cancer
+78.0,Male,Yes,,Asthma
+46.0,Male,Yes,2.08,Bronchitis
+88.0,Male,No,1.85,Asthma
+44.0,Female,No,1.0,Asthma
+22.0,Male,No,4.59,Pneumonia
+87.0,Female,Yes,1.56,COPD
+44.0,Female,No,2.22,Asthma
+39.0,Male,No,2.49,Pneumonia
+53.0,,Yes,3.8,Bronchitis
+45.0,Female,Yes,2.99,Pneumonia
+24.0,Female,Yes,4.37,Pneumonia
+80.0,,No,1.28,Lung Cancer
+28.0,Male,Yes,1.62,COPD
+69.0,Male,Yes,3.5,COPD
+25.0,Male,No,2.68,Bronchitis
+79.0,Male,Yes,2.48,Pneumonia
+30.0,Male,No,5.48,Bronchitis
+85.0,Male,Yes,4.46,COPD
+66.0,Female,No,1.61,COPD
+22.0,Male,,1.33,COPD
+49.0,Male,Yes,5.87,Asthma
+40.0,Female,Yes,,Pneumonia
+47.0,Male,No,3.09,Bronchitis
+81.0,Female,Yes,,Pneumonia
+52.0,Male,No,4.78,Bronchitis
+54.0,Male,No,4.9,Bronchitis
+71.0,Male,No,3.39,Bronchitis
+53.0,Female,Yes,3.15,Bronchitis
+60.0,Female,No,1.06,Lung Cancer
+70.0,Female,No,5.63,Lung Cancer
+77.0,Male,Yes,2.02,COPD
+76.0,Female,No,5.6,Bronchitis
+42.0,Female,No,5.57,Pneumonia
+67.0,Female,Yes,5.95,Lung Cancer
+41.0,Male,No,5.37,COPD
+36.0,Male,No,5.99,Asthma
+88.0,Female,No,2.22,COPD
+30.0,Female,No,5.21,Bronchitis
+34.0,Male,Yes,5.12,COPD
+54.0,Female,No,2.15,Bronchitis
+52.0,Female,Yes,1.49,Lung Cancer
+35.0,Female,No,5.9,Lung Cancer
+53.0,Female,Yes,2.48,Bronchitis
+85.0,Male,No,5.35,Pneumonia
+59.0,Male,Yes,1.02,Lung Cancer
+47.0,Male,No,1.11,Pneumonia
+66.0,Female,Yes,,Bronchitis
+58.0,Female,No,,Bronchitis
+89.0,Male,No,4.45,Lung Cancer
+,Male,Yes,3.83,Pneumonia
+20.0,Male,Yes,1.39,Bronchitis
+82.0,Female,,1.81,Lung Cancer
+86.0,Male,Yes,2.94,Bronchitis
+23.0,Female,Yes,1.93,COPD
+77.0,Female,No,4.96,COPD
+44.0,Male,Yes,3.08,Lung Cancer
+66.0,Male,Yes,1.47,Bronchitis
+57.0,Female,No,3.42,Lung Cancer
+34.0,Male,Yes,1.45,Asthma
+82.0,Male,Yes,1.64,Lung Cancer
+40.0,Female,Yes,2.2,Lung Cancer
+76.0,Female,No,5.3,COPD
+72.0,Female,Yes,5.62,COPD
+65.0,Female,No,5.13,Bronchitis
+33.0,Female,No,2.67,Lung Cancer
+36.0,Male,Yes,2.36,Lung Cancer
+58.0,Female,No,3.75,Bronchitis
+28.0,Female,Yes,4.61,Pneumonia
+,Female,Yes,5.97,Bronchitis
+42.0,Male,,1.66,COPD
+65.0,Female,Yes,4.47,Lung Cancer
+57.0,Female,No,5.16,COPD
+33.0,Male,No,5.23,Bronchitis
+54.0,Female,No,5.77,Bronchitis
+38.0,Female,Yes,3.56,Bronchitis
+49.0,Male,Yes,5.57,Lung Cancer
+44.0,Male,No,5.84,Pneumonia
+59.0,Male,Yes,5.24,COPD
+33.0,,No,2.55,Asthma
+45.0,Female,No,1.98,Asthma
+41.0,Female,No,3.74,Asthma
+67.0,Male,No,3.27,COPD
+70.0,Male,Yes,5.39,Pneumonia
+61.0,Female,No,2.29,Lung Cancer
+38.0,Male,No,4.76,Pneumonia
+47.0,Male,No,1.47,Asthma
+,Male,No,2.6,COPD
+82.0,Male,No,2.94,COPD
+38.0,Female,Yes,4.11,Lung Cancer
+66.0,Male,No,1.79,Bronchitis
+33.0,Male,No,5.3,Pneumonia
+72.0,Female,Yes,5.59,Pneumonia
+80.0,Female,Yes,3.34,Bronchitis
+,Female,Yes,2.38,Bronchitis
+59.0,Female,,1.71,Bronchitis
+49.0,Male,Yes,1.02,Lung Cancer
+28.0,Male,Yes,3.66,COPD
+83.0,Male,Yes,,Asthma
+52.0,,Yes,2.96,Bronchitis
+71.0,Male,No,3.95,COPD
+33.0,Female,Yes,2.38,Bronchitis
+72.0,Male,No,1.88,Asthma
+78.0,Male,No,4.87,Bronchitis
+60.0,Female,No,5.73,COPD
+87.0,Female,No,1.5,Lung Cancer
+87.0,Male,No,1.78,Asthma
+27.0,Male,No,5.8,COPD
+60.0,Male,No,5.89,Pneumonia
+74.0,Male,Yes,1.02,Pneumonia
+81.0,Female,No,2.54,Bronchitis
+67.0,Female,No,5.69,Bronchitis
+49.0,Female,No,2.58,Bronchitis
+31.0,Male,Yes,4.27,Lung Cancer
+54.0,,No,1.4,Pneumonia
+30.0,Female,Yes,2.21,Bronchitis
+83.0,Male,Yes,,Lung Cancer
+40.0,Male,No,5.64,COPD
+88.0,Male,Yes,3.14,Bronchitis
+67.0,,No,5.35,Pneumonia
+39.0,Female,No,3.24,Asthma
+86.0,Female,Yes,5.9,Lung Cancer
+63.0,Female,Yes,5.8,COPD
+52.0,Female,No,2.65,Asthma
+80.0,Male,No,5.43,Lung Cancer
+28.0,Male,No,5.24,COPD
+87.0,Male,Yes,2.05,Bronchitis
+54.0,Male,No,4.12,COPD
+84.0,Female,Yes,1.36,Lung Cancer
+27.0,Male,Yes,5.18,Bronchitis
+64.0,Male,No,1.87,Pneumonia
+66.0,,Yes,1.35,COPD
+73.0,,No,3.88,Bronchitis
+65.0,Female,Yes,5.27,Bronchitis
+66.0,Male,,5.87,Pneumonia
+34.0,Female,Yes,3.2,COPD
+38.0,Male,Yes,1.3,Asthma
+45.0,Male,No,4.75,Pneumonia
+71.0,Male,No,3.83,COPD
+41.0,Female,No,3.24,Asthma
+40.0,Female,No,2.55,Asthma
+70.0,Male,Yes,3.51,Lung Cancer
+57.0,Male,Yes,2.69,Asthma
+,Female,Yes,,COPD
+70.0,Female,Yes,5.38,Pneumonia
+23.0,Male,Yes,3.72,Lung Cancer
+74.0,Male,No,2.19,COPD
+47.0,Male,No,5.26,Asthma
+23.0,Female,No,3.79,Lung Cancer
+41.0,Female,,2.03,Bronchitis
+64.0,Female,No,4.12,COPD
+86.0,Male,Yes,2.79,Lung Cancer
+85.0,Male,Yes,5.22,Pneumonia
+53.0,Female,Yes,,Lung Cancer
+,Male,Yes,4.63,Bronchitis
+20.0,Female,Yes,1.48,COPD
+57.0,Male,No,2.98,Lung Cancer
+25.0,Female,Yes,5.92,Asthma
+44.0,Male,No,5.04,COPD
+36.0,Male,Yes,1.8,Lung Cancer
+80.0,Female,Yes,2.39,Lung Cancer
+31.0,Female,No,2.65,COPD
+25.0,Female,Yes,4.25,Pneumonia
+46.0,Female,Yes,4.78,Asthma
+,Male,No,3.55,Asthma
+76.0,Female,Yes,5.05,Asthma
+59.0,Female,Yes,3.19,COPD
+33.0,Female,Yes,1.62,Lung Cancer
+54.0,Male,No,3.82,Pneumonia
+67.0,Female,Yes,5.76,Asthma
+75.0,Female,No,4.96,Asthma
+68.0,Female,No,3.89,Lung Cancer
+32.0,Male,Yes,4.23,COPD
+80.0,Male,No,5.65,Pneumonia
+68.0,Female,Yes,3.14,Asthma
+65.0,Male,Yes,2.66,Asthma
+81.0,Female,No,5.89,COPD
+27.0,Male,No,5.32,Lung Cancer
+62.0,Female,No,2.62,Bronchitis
+39.0,Male,No,3.32,Lung Cancer
+58.0,Female,No,3.08,Asthma
+68.0,Female,,1.75,Asthma
+83.0,Male,Yes,5.79,Pneumonia
+81.0,Female,,3.02,Lung Cancer
+,Female,Yes,5.38,Bronchitis
+28.0,Female,No,1.95,Pneumonia
+68.0,Male,No,1.12,Pneumonia
+60.0,Female,Yes,4.82,Lung Cancer
+36.0,Male,Yes,3.9,Asthma
+40.0,Male,No,4.13,Bronchitis
+70.0,Male,No,1.26,Lung Cancer
+78.0,,No,2.06,Bronchitis
+58.0,Female,No,1.37,Lung Cancer
+74.0,Female,Yes,2.44,Pneumonia
+60.0,Male,Yes,4.14,Lung Cancer
+58.0,Female,Yes,3.83,Pneumonia
+32.0,Male,No,4.06,Asthma
+83.0,Female,Yes,3.75,Pneumonia
+30.0,Female,No,2.37,COPD
+,Female,No,2.22,Asthma
+30.0,Male,No,1.69,Lung Cancer
+65.0,Male,Yes,5.25,Lung Cancer
+64.0,Female,Yes,4.08,COPD
+20.0,,No,1.93,Lung Cancer
+59.0,Male,Yes,1.89,Asthma
+,Female,No,5.37,Asthma
+80.0,Male,No,4.71,Pneumonia
+31.0,Female,No,4.3,Bronchitis
+64.0,Male,No,5.9,Asthma
+88.0,Female,Yes,4.99,Asthma
+27.0,Female,Yes,2.51,Asthma
+44.0,Male,Yes,5.24,Bronchitis
+65.0,Male,Yes,4.79,Bronchitis
+,Male,No,2.49,Lung Cancer
+66.0,Male,Yes,3.13,COPD
+68.0,Female,No,1.93,Bronchitis
+,Male,No,1.56,Pneumonia
+37.0,Male,Yes,4.61,Bronchitis
+85.0,Male,No,2.34,Asthma
+87.0,Male,No,5.1,COPD
+52.0,Female,,5.98,Lung Cancer
+55.0,Male,No,1.38,Bronchitis
+38.0,Female,No,,Asthma
+47.0,Male,Yes,5.01,Pneumonia
+59.0,Female,Yes,4.94,Pneumonia
+60.0,Male,Yes,2.74,Lung Cancer
+58.0,Female,Yes,3.27,Bronchitis
+21.0,Male,No,3.97,Lung Cancer
+82.0,Female,,5.87,Asthma
+48.0,,Yes,2.64,Asthma
+85.0,Female,Yes,5.62,Asthma
+70.0,Male,No,2.35,Bronchitis
+29.0,Female,Yes,5.95,Bronchitis
+33.0,Male,Yes,4.35,Lung Cancer
+70.0,Female,No,3.32,Bronchitis
+58.0,Female,No,4.07,Asthma
+47.0,Female,No,2.36,COPD
+89.0,Female,No,1.57,COPD
+46.0,Female,Yes,1.57,Lung Cancer
+21.0,Male,No,2.74,Pneumonia
+57.0,Male,Yes,4.81,Bronchitis
+35.0,Female,Yes,1.51,Asthma
+59.0,Male,No,5.26,Asthma
+21.0,Female,No,4.01,COPD
+60.0,Male,No,5.8,Bronchitis
+31.0,Male,Yes,4.35,Lung Cancer
+54.0,,No,1.88,Asthma
+84.0,Female,No,3.37,Bronchitis
+74.0,Male,Yes,4.24,Pneumonia
+64.0,Male,Yes,1.14,COPD
+81.0,Male,No,1.07,Asthma
+68.0,Male,No,1.65,Asthma
+44.0,Female,No,2.26,Lung Cancer
+42.0,Male,Yes,3.15,Asthma
+57.0,Female,Yes,1.69,Bronchitis
+47.0,Male,Yes,4.37,Bronchitis
+40.0,Female,No,3.98,Pneumonia
+73.0,Male,No,2.47,Pneumonia
+37.0,Female,Yes,1.07,Asthma
+55.0,Female,Yes,1.39,Pneumonia
+64.0,Male,No,2.96,Pneumonia
+72.0,Female,No,1.77,Lung Cancer
+49.0,Female,,,Pneumonia
+79.0,Male,Yes,4.14,COPD
+51.0,Female,Yes,3.74,COPD
+86.0,,No,2.16,COPD
+86.0,Male,Yes,2.72,Asthma
+47.0,Male,Yes,4.07,Bronchitis
+63.0,Female,No,5.3,Lung Cancer
+60.0,Female,Yes,4.77,Asthma
+82.0,Female,No,3.77,Bronchitis
+42.0,Male,No,,Lung Cancer
+67.0,Female,Yes,2.83,Lung Cancer
+51.0,Female,Yes,5.4,Lung Cancer
+76.0,Female,No,1.2,COPD
+52.0,Female,Yes,5.94,COPD
+43.0,Female,,4.32,COPD
+58.0,Female,Yes,4.41,Lung Cancer
+53.0,Male,Yes,1.19,Lung Cancer
+75.0,Male,,4.03,COPD
+47.0,Female,No,3.42,Lung Cancer
+56.0,Female,Yes,1.53,COPD
+87.0,Male,No,5.45,COPD
+56.0,Male,No,3.75,Bronchitis
+75.0,Female,Yes,3.07,Lung Cancer
+84.0,Female,No,1.36,Asthma
+84.0,Female,No,4.57,COPD
+66.0,Female,,4.51,Asthma
+39.0,Male,No,4.07,Bronchitis
+38.0,Male,No,3.55,Lung Cancer
+48.0,Male,Yes,3.17,COPD
+79.0,Male,No,3.97,COPD
+37.0,Female,Yes,2.17,COPD
+54.0,Female,No,5.71,Asthma
+62.0,Male,No,3.94,Bronchitis
+68.0,Male,No,3.25,Bronchitis
+57.0,Male,No,5.03,COPD
+83.0,Male,No,1.81,Bronchitis
+88.0,Female,Yes,2.46,Asthma
+27.0,Female,Yes,4.4,Pneumonia
+53.0,Male,Yes,2.58,Pneumonia
+67.0,Male,Yes,4.96,Lung Cancer
+75.0,Male,Yes,1.65,Lung Cancer
+84.0,Female,No,4.81,Bronchitis
+50.0,Female,Yes,1.34,Lung Cancer
+23.0,Female,Yes,1.06,Asthma
+69.0,Male,Yes,5.49,COPD
+88.0,Female,No,3.91,COPD
+49.0,Male,No,2.76,Bronchitis
+78.0,Female,Yes,2.16,COPD
+64.0,Female,No,3.55,Lung Cancer
+23.0,Male,No,5.96,Lung Cancer
+46.0,,Yes,4.18,COPD
+65.0,Male,Yes,3.21,Asthma
+83.0,Male,No,3.46,Pneumonia
+70.0,Male,No,4.41,Asthma
+69.0,Male,No,1.51,Bronchitis
+,Male,No,2.64,Bronchitis
+78.0,Male,Yes,1.38,Asthma
+34.0,,No,1.37,Lung Cancer
+49.0,Female,,1.98,Pneumonia
+61.0,Male,No,3.43,Asthma
+61.0,Female,No,3.43,Asthma
+54.0,Female,Yes,2.68,COPD
+25.0,,Yes,1.41,Bronchitis
+87.0,Female,Yes,3.75,COPD
+37.0,Male,,2.36,COPD
+48.0,Female,Yes,4.07,Pneumonia
+78.0,Female,,5.89,Lung Cancer
+66.0,Male,Yes,1.56,Bronchitis
+36.0,,Yes,2.06,COPD
+,Male,No,3.37,Bronchitis
+88.0,Male,No,,Asthma
+56.0,Female,No,5.49,COPD
+68.0,Male,No,2.67,Lung Cancer
+32.0,Male,No,5.96,Bronchitis
+53.0,Female,Yes,1.51,Lung Cancer
+72.0,Male,Yes,1.26,Asthma
+70.0,,No,5.28,Lung Cancer
+61.0,Male,Yes,1.45,COPD
+51.0,Male,No,1.57,COPD
+70.0,Female,Yes,1.17,Pneumonia
+40.0,Male,Yes,2.05,Pneumonia
+63.0,Female,Yes,5.85,Pneumonia
+30.0,Female,No,4.34,Asthma
+87.0,,Yes,4.89,Bronchitis
+20.0,Male,Yes,4.88,COPD
+82.0,Male,No,3.68,Bronchitis
+43.0,Male,Yes,4.99,Asthma
+32.0,Female,No,3.98,Bronchitis
+,Female,Yes,2.57,Bronchitis
+70.0,Male,No,3.81,Pneumonia
+36.0,Male,No,3.67,Bronchitis
+43.0,Female,No,5.12,Pneumonia
+38.0,Female,No,5.91,Pneumonia
+56.0,Male,No,3.06,Lung Cancer
+27.0,Female,Yes,4.82,Asthma
+47.0,Female,Yes,1.5,Pneumonia
+24.0,,No,4.88,Bronchitis
+36.0,Female,Yes,2.86,Pneumonia
+55.0,Female,No,1.2,Pneumonia
+38.0,Female,Yes,2.82,Pneumonia
+83.0,Female,Yes,4.05,COPD
+30.0,,No,1.6,COPD
+,Male,No,5.62,COPD
+64.0,Female,Yes,1.39,COPD
+66.0,Female,Yes,5.65,Lung Cancer
+31.0,Female,No,4.54,Pneumonia
+40.0,Male,Yes,2.65,Lung Cancer
+30.0,Male,Yes,2.95,Bronchitis
+24.0,Female,No,4.7,Asthma
+75.0,Male,Yes,4.01,Lung Cancer
+39.0,Female,No,4.36,COPD
+60.0,Female,No,2.95,COPD
+,Female,No,3.44,Bronchitis
+31.0,Female,Yes,5.95,Pneumonia
+89.0,Female,Yes,2.07,Asthma
+36.0,Female,No,3.09,Lung Cancer
+38.0,Female,,2.46,Pneumonia
+45.0,Male,Yes,4.83,Pneumonia
+67.0,Female,Yes,4.82,Lung Cancer
+71.0,Male,Yes,2.46,Lung Cancer
+89.0,Female,No,1.41,Lung Cancer
+74.0,Female,No,1.06,Lung Cancer
+52.0,Male,Yes,3.14,COPD
+81.0,Male,Yes,3.05,Pneumonia
+42.0,Female,Yes,,Pneumonia
+34.0,Male,No,3.35,COPD
+46.0,Female,No,2.28,Pneumonia
+83.0,Female,Yes,5.46,Lung Cancer
+70.0,Male,Yes,3.46,Asthma
+72.0,Male,No,4.0,Pneumonia
+70.0,Male,No,1.48,Asthma
+66.0,Male,Yes,,Asthma
+23.0,Female,Yes,5.72,COPD
+26.0,Male,Yes,3.95,Bronchitis
+54.0,Male,No,2.72,Pneumonia
+64.0,Male,No,5.55,COPD
+38.0,Male,No,2.37,Asthma
+57.0,Female,Yes,5.79,COPD
+86.0,Male,No,,Lung Cancer
+78.0,Male,Yes,4.6,COPD
+88.0,Female,No,4.07,Lung Cancer
+32.0,Male,Yes,4.4,Bronchitis
+66.0,Female,Yes,,Lung Cancer
+80.0,Female,Yes,2.57,Lung Cancer
+50.0,Male,Yes,4.42,Asthma
+41.0,Female,No,2.08,COPD
+62.0,Male,No,3.1,Bronchitis
+86.0,Male,No,1.94,COPD
+73.0,Female,Yes,1.04,Lung Cancer
+29.0,,No,5.85,Lung Cancer
+61.0,Male,No,3.16,COPD
+83.0,Female,No,5.85,Bronchitis
+40.0,Male,Yes,1.7,Bronchitis
+85.0,Female,No,3.94,Asthma
+60.0,Female,,2.0,Lung Cancer
+43.0,Male,Yes,4.95,Lung Cancer
+54.0,Male,No,4.92,Asthma
+75.0,Male,Yes,1.56,COPD
+49.0,Female,No,5.56,Lung Cancer
+76.0,Male,No,1.97,COPD
+66.0,Male,No,4.06,Bronchitis
+54.0,Female,No,5.93,Pneumonia
+38.0,Female,No,5.41,Asthma
+27.0,Male,Yes,5.78,Lung Cancer
+45.0,Male,No,2.71,Asthma
+49.0,Male,Yes,1.53,Bronchitis
+26.0,Male,No,1.94,Bronchitis
+86.0,Female,,3.5,Bronchitis
+84.0,Female,No,,Bronchitis
+55.0,Male,Yes,1.75,Pneumonia
+44.0,Male,Yes,4.3,COPD
+56.0,Male,Yes,2.62,COPD
+20.0,Female,Yes,2.71,Pneumonia
+34.0,Male,No,4.31,COPD
+56.0,Male,No,3.33,Bronchitis
+32.0,Female,Yes,5.06,COPD
+27.0,Female,Yes,1.78,Asthma
+24.0,Male,Yes,4.95,COPD
+79.0,Male,No,1.32,Asthma
+20.0,Female,Yes,1.97,Lung Cancer
+55.0,,Yes,4.28,Asthma
+54.0,Male,,5.27,Asthma
+85.0,Female,Yes,2.26,Bronchitis
+82.0,Female,No,2.64,Bronchitis
+42.0,Female,No,3.69,Bronchitis
+28.0,Male,No,2.06,Asthma
+53.0,Female,No,5.06,Pneumonia
+65.0,Female,No,4.87,Bronchitis
+23.0,Male,Yes,1.73,Bronchitis
+49.0,Male,Yes,,Asthma
+22.0,Female,No,4.87,Lung Cancer
+33.0,Female,No,2.69,Lung Cancer
+79.0,Male,Yes,4.17,COPD
+64.0,Male,Yes,1.25,Lung Cancer
+53.0,Female,No,4.04,Bronchitis
+64.0,Female,Yes,1.76,Pneumonia
+80.0,Male,Yes,5.15,COPD
+35.0,Female,No,2.78,Pneumonia
+85.0,Male,Yes,2.41,Pneumonia
+59.0,Female,Yes,,Bronchitis
+36.0,Male,Yes,1.25,Asthma
+53.0,Male,Yes,2.98,Asthma
+35.0,Female,No,2.85,Asthma
+79.0,Female,Yes,2.42,Lung Cancer
+85.0,Male,,5.56,Asthma
+85.0,Female,Yes,4.75,Bronchitis
+32.0,Female,No,1.32,Lung Cancer
+75.0,Female,No,4.57,Asthma
+50.0,,Yes,,Pneumonia
+53.0,Female,No,,Bronchitis
+58.0,Female,No,2.56,Bronchitis
+86.0,Male,No,3.87,COPD
+27.0,Female,No,3.5,Bronchitis
+74.0,Female,No,,Pneumonia
+46.0,Male,Yes,3.28,Bronchitis
+,Male,No,2.03,COPD
+58.0,Female,No,4.78,Bronchitis
+84.0,Female,Yes,3.26,Bronchitis
+36.0,Male,Yes,5.79,COPD
+49.0,Male,No,2.3,Bronchitis
+72.0,Female,Yes,4.41,Lung Cancer
+38.0,Male,Yes,5.36,Asthma
+72.0,Female,Yes,5.14,Lung Cancer
+38.0,Male,Yes,2.8,Bronchitis
+76.0,Male,No,4.0,Pneumonia
+44.0,Male,No,1.78,Bronchitis
+50.0,Female,Yes,3.68,Asthma
+74.0,Female,Yes,2.15,COPD
+42.0,Female,No,4.72,Lung Cancer
+51.0,Male,Yes,3.64,COPD
+81.0,Female,No,3.06,Pneumonia
+29.0,Male,Yes,2.34,Bronchitis
+73.0,Male,No,5.99,Pneumonia
+71.0,Male,No,1.36,COPD
+39.0,Male,Yes,1.22,Bronchitis
+51.0,Male,Yes,2.09,Pneumonia
+33.0,Male,Yes,5.86,Asthma
+69.0,Female,Yes,5.9,Asthma
+47.0,Male,No,4.27,Lung Cancer
+72.0,Female,Yes,5.4,Asthma
+43.0,,No,2.07,Asthma
+41.0,Female,Yes,5.86,COPD
+49.0,Female,No,1.71,Asthma
+,Female,Yes,1.51,Asthma
+23.0,,Yes,,COPD
+78.0,Male,No,3.87,Asthma
+27.0,Male,Yes,4.9,Asthma
+31.0,,Yes,2.83,Lung Cancer
+50.0,Male,Yes,5.89,Asthma
+53.0,Female,Yes,3.17,Asthma
+68.0,Female,Yes,1.75,Lung Cancer
+76.0,Female,No,3.33,COPD
+45.0,Male,Yes,4.4,Asthma
+37.0,Female,No,5.16,Pneumonia
+57.0,Male,Yes,3.29,COPD
+69.0,Female,Yes,3.97,COPD
+27.0,Female,No,2.34,Asthma
+60.0,Female,No,4.23,Lung Cancer
+88.0,Female,No,1.25,Lung Cancer
+63.0,Male,No,5.43,Pneumonia
+83.0,Female,Yes,3.81,Lung Cancer
+48.0,Male,No,2.26,Bronchitis
+47.0,Male,No,5.77,Lung Cancer
+30.0,Male,Yes,3.42,COPD
+84.0,Male,,2.66,Lung Cancer
+38.0,Male,No,1.91,Lung Cancer
+28.0,Male,No,2.22,Bronchitis
+46.0,Male,No,5.16,Bronchitis
+53.0,Male,,4.07,Asthma
+63.0,Female,No,5.57,COPD
+87.0,Female,Yes,2.16,Asthma
+32.0,Male,Yes,3.54,Bronchitis
+68.0,Female,No,5.99,Pneumonia
+89.0,Female,Yes,4.47,Lung Cancer
+75.0,Male,Yes,,Asthma
+70.0,Male,No,5.38,Lung Cancer
+56.0,Female,Yes,4.91,Pneumonia
+36.0,Female,No,1.08,Bronchitis
+77.0,Male,Yes,5.08,COPD
+48.0,,No,2.5,COPD
+,Male,Yes,,COPD
+79.0,Male,Yes,2.13,Bronchitis
+74.0,Female,No,3.34,COPD
+29.0,,Yes,3.12,Pneumonia
+66.0,Male,Yes,2.44,Bronchitis
+42.0,Male,No,1.86,COPD
+40.0,Male,Yes,4.81,Asthma
+52.0,Male,,4.89,Bronchitis
+43.0,Male,No,2.48,Lung Cancer
+30.0,Male,No,2.22,COPD
+,Female,No,2.09,Asthma
+87.0,Male,No,1.68,Pneumonia
+66.0,,Yes,3.76,Bronchitis
+44.0,Male,No,4.03,Pneumonia
+40.0,Male,Yes,4.53,Pneumonia
+31.0,Male,No,4.4,Pneumonia
+56.0,Female,Yes,2.46,Lung Cancer
+,Male,Yes,2.65,Pneumonia
+36.0,Male,No,4.41,COPD
+67.0,Female,Yes,2.75,COPD
+47.0,Female,Yes,2.06,Asthma
+,Female,No,2.87,Asthma
+66.0,,No,2.36,Pneumonia
+37.0,Female,No,1.44,Pneumonia
+32.0,Male,No,5.15,Lung Cancer
+32.0,Female,Yes,5.27,Pneumonia
+50.0,Female,Yes,2.1,Pneumonia
+21.0,Female,Yes,1.32,Pneumonia
+35.0,Male,Yes,4.69,Bronchitis
+28.0,,Yes,,Bronchitis
+57.0,Male,Yes,2.97,Lung Cancer
+73.0,Male,,1.32,Lung Cancer
+75.0,Male,Yes,2.13,COPD
+64.0,Male,Yes,4.96,Lung Cancer
+53.0,Male,,5.02,COPD
+28.0,Male,No,2.04,Pneumonia
+27.0,Male,No,2.68,Lung Cancer
+26.0,Female,No,,Lung Cancer
+,Female,No,1.37,Lung Cancer
+37.0,Male,Yes,5.96,COPD
+,Male,,4.28,COPD
+47.0,Male,Yes,3.71,Asthma
+89.0,Male,No,4.83,COPD
+63.0,Female,,5.2,COPD
+40.0,Female,,5.03,Bronchitis
+,Male,Yes,1.08,Lung Cancer
+73.0,Female,No,1.93,COPD
+73.0,Female,No,4.27,Lung Cancer
+84.0,Male,No,2.88,Lung Cancer
+40.0,Male,Yes,5.91,Bronchitis
+32.0,Male,Yes,,Lung Cancer
+76.0,Male,Yes,5.78,COPD
+68.0,Female,Yes,2.01,Lung Cancer
+73.0,Male,No,5.32,Asthma
+29.0,Female,Yes,2.61,Asthma
+72.0,Male,No,5.95,Bronchitis
+63.0,Female,Yes,1.79,COPD
+66.0,Male,No,,Bronchitis
+72.0,Male,Yes,4.96,Asthma
+,Female,Yes,3.16,COPD
+32.0,Female,No,3.34,Lung Cancer
+56.0,Female,No,5.93,COPD
+43.0,Male,,3.13,Pneumonia
+,Female,,4.02,COPD
+29.0,Female,No,5.21,Pneumonia
+54.0,Female,Yes,4.24,Bronchitis
+44.0,Female,No,3.02,COPD
+22.0,Female,Yes,1.08,Bronchitis
+36.0,Female,Yes,3.96,COPD
+31.0,Female,Yes,1.06,Asthma
+,Female,Yes,1.01,Asthma
+,Male,No,4.08,Lung Cancer
+48.0,Male,No,1.95,Asthma
+62.0,Female,,1.96,Pneumonia
+44.0,Male,Yes,4.27,Pneumonia
+79.0,Male,Yes,,COPD
+84.0,Female,No,2.57,Bronchitis
+47.0,Female,Yes,1.75,Pneumonia
+35.0,,No,3.9,COPD
+66.0,Female,No,4.31,Bronchitis
+77.0,Female,No,4.61,Asthma
+46.0,Female,No,2.28,COPD
+72.0,Male,Yes,1.45,Bronchitis
+61.0,Female,Yes,1.39,Lung Cancer
+78.0,Male,No,3.13,Lung Cancer
+66.0,Female,Yes,5.73,Pneumonia
+53.0,Female,Yes,2.09,Bronchitis
+56.0,Male,Yes,2.28,Lung Cancer
+25.0,Female,No,1.5,Pneumonia
+26.0,Female,Yes,4.03,COPD
+44.0,Male,Yes,4.4,COPD
+52.0,Female,Yes,4.21,Bronchitis
+74.0,Male,Yes,5.31,Bronchitis
+77.0,Female,,3.43,Bronchitis
+26.0,Female,Yes,1.67,Bronchitis
+76.0,Male,Yes,2.45,Lung Cancer
+31.0,Female,Yes,4.31,Lung Cancer
+35.0,Male,Yes,4.07,Pneumonia
+62.0,Male,Yes,3.66,Lung Cancer
+26.0,Male,No,4.41,COPD
+70.0,Female,Yes,4.19,Pneumonia
+51.0,Female,No,5.41,Lung Cancer
+27.0,Male,Yes,3.93,Bronchitis
+64.0,Female,No,4.89,Lung Cancer
+78.0,Female,No,2.24,Asthma
+23.0,Female,Yes,4.39,Pneumonia
+86.0,,No,5.51,Lung Cancer
+48.0,,No,2.93,Lung Cancer
+48.0,Male,No,4.9,COPD
+47.0,Female,Yes,4.62,Bronchitis
+63.0,Female,No,1.3,Bronchitis
+23.0,Male,No,3.91,COPD
+28.0,Female,Yes,1.65,COPD
+24.0,,No,5.84,Asthma
+75.0,,No,5.06,Pneumonia
+69.0,Male,No,1.55,Bronchitis
+34.0,Female,Yes,1.61,COPD
+51.0,Female,No,3.97,COPD
+47.0,Female,Yes,2.72,Pneumonia
+,Male,No,1.17,COPD
+36.0,Male,No,3.71,Asthma
+78.0,Male,No,2.94,Pneumonia
+76.0,Female,No,,Asthma
+45.0,Male,Yes,5.01,Lung Cancer
+44.0,Male,No,5.58,Bronchitis
+29.0,Male,Yes,4.78,COPD
+,Male,,2.08,Asthma
+72.0,Male,No,2.32,Bronchitis
+87.0,Male,No,2.04,Bronchitis
+47.0,Male,Yes,4.83,COPD
+84.0,Male,Yes,5.74,Bronchitis
+68.0,,Yes,4.58,COPD
+66.0,Female,Yes,5.41,Lung Cancer
+71.0,Female,No,4.19,COPD
+73.0,Male,Yes,2.94,Asthma
+79.0,Female,Yes,3.13,Bronchitis
+76.0,Female,Yes,1.38,Bronchitis
+66.0,Male,No,1.16,Bronchitis
+50.0,Male,No,4.48,COPD
+65.0,Male,No,3.19,Pneumonia
+45.0,Female,No,3.76,COPD
+24.0,Male,,3.79,Asthma
+71.0,Female,No,,COPD
+73.0,Male,Yes,3.38,Bronchitis
+52.0,Female,No,3.35,Lung Cancer
+69.0,Female,Yes,,Asthma
+57.0,Male,Yes,5.1,Lung Cancer
+34.0,Female,Yes,4.02,Asthma
+,Female,Yes,5.48,Bronchitis
+40.0,Male,No,5.33,COPD
+88.0,Female,Yes,2.35,Bronchitis
+25.0,Male,Yes,1.17,Bronchitis
+57.0,Female,Yes,2.31,Lung Cancer
+81.0,Male,No,,Asthma
+81.0,Male,No,5.55,Pneumonia
+65.0,Male,,4.25,COPD
+32.0,Female,Yes,1.41,Bronchitis
+22.0,,Yes,1.68,Asthma
+25.0,Female,Yes,1.78,COPD
+27.0,Male,No,4.15,Pneumonia
+63.0,Female,No,4.68,Pneumonia
+52.0,Female,,5.3,Bronchitis
+,Male,Yes,5.7,Pneumonia
+30.0,Female,Yes,2.01,Pneumonia
+47.0,Female,Yes,,COPD
+89.0,Female,Yes,2.2,COPD
+60.0,Female,No,2.79,Bronchitis
+35.0,Male,No,5.57,Asthma
+87.0,Male,Yes,3.88,Bronchitis
+67.0,Male,No,4.69,Lung Cancer
+75.0,Female,No,3.45,Pneumonia
+83.0,Female,No,,Asthma
+78.0,Male,Yes,1.32,COPD
+81.0,Male,No,3.69,Lung Cancer
+30.0,Female,No,4.59,Lung Cancer
+37.0,Male,Yes,2.08,Pneumonia
+38.0,Male,No,4.61,COPD
+74.0,Female,Yes,5.05,Asthma
+45.0,Male,No,,COPD
+25.0,Female,Yes,4.73,Pneumonia
+23.0,Male,Yes,3.02,Lung Cancer
+48.0,Female,No,4.39,Pneumonia
+78.0,Female,No,4.82,Bronchitis
+36.0,Female,Yes,5.96,Lung Cancer
+62.0,Female,Yes,2.73,Pneumonia
+85.0,Female,No,3.06,Asthma
+53.0,Male,No,,Asthma
+27.0,Male,No,2.02,Asthma
+32.0,Male,No,4.47,Bronchitis
+27.0,Female,,5.59,COPD
+84.0,Male,Yes,2.97,Asthma
+62.0,,Yes,1.9,Bronchitis
+58.0,Female,No,2.43,Asthma
+78.0,Male,No,3.28,Bronchitis
+63.0,Female,Yes,2.45,Asthma
+28.0,Male,Yes,2.17,COPD
+56.0,Female,Yes,4.68,Pneumonia
+55.0,Female,Yes,1.04,Asthma
+47.0,Male,Yes,3.7,Pneumonia
+61.0,Female,Yes,4.97,Asthma
+62.0,Male,No,2.33,COPD
+61.0,Female,Yes,4.02,Pneumonia
+85.0,Male,Yes,4.34,Bronchitis
+74.0,Female,Yes,4.28,Asthma
+67.0,Male,Yes,3.23,Asthma
+41.0,Male,Yes,2.73,Bronchitis
+46.0,Female,Yes,5.18,COPD
+86.0,Male,Yes,4.79,Lung Cancer
+32.0,Female,No,2.61,Asthma
+64.0,Female,Yes,1.52,Bronchitis
+29.0,Male,No,1.36,Lung Cancer
+28.0,Male,No,1.47,Asthma
+73.0,Male,No,3.91,Pneumonia
+,Male,Yes,2.68,Pneumonia
+51.0,Male,Yes,2.47,Lung Cancer
+86.0,Female,Yes,4.82,Bronchitis
+39.0,,Yes,4.73,Asthma
+54.0,Male,Yes,2.23,Asthma
+36.0,Male,Yes,,Lung Cancer
+,Female,Yes,4.74,Pneumonia
+72.0,Female,No,2.05,Bronchitis
+87.0,Female,Yes,3.61,Bronchitis
+84.0,Female,Yes,5.61,Pneumonia
+20.0,Male,Yes,4.2,Bronchitis
+77.0,Female,No,1.86,Pneumonia
+45.0,Male,Yes,4.41,Lung Cancer
+39.0,Female,Yes,3.14,Bronchitis
+29.0,Male,No,3.96,Pneumonia
+78.0,Female,Yes,4.67,Bronchitis
+60.0,Male,No,3.57,Asthma
+24.0,Male,,5.07,Asthma
+84.0,Male,,,COPD
+36.0,Female,No,4.08,Pneumonia
+41.0,Female,Yes,1.75,COPD
+60.0,Male,No,5.18,Pneumonia
+87.0,Female,No,5.68,Bronchitis
+88.0,Female,Yes,1.68,Pneumonia
+30.0,Female,Yes,3.44,Asthma
+75.0,Female,Yes,2.29,Bronchitis
+70.0,,No,4.77,Asthma
+40.0,Female,Yes,,Bronchitis
+,Female,No,1.7,Pneumonia
+,Male,No,5.39,Pneumonia
+79.0,Male,Yes,1.9,Asthma
+66.0,Female,Yes,4.99,Lung Cancer
+45.0,Male,Yes,3.28,Pneumonia
+59.0,Male,Yes,,Lung Cancer
+40.0,Female,Yes,1.84,Lung Cancer
+23.0,Female,No,4.31,Asthma
+42.0,Female,No,3.75,COPD
+34.0,Female,Yes,1.61,COPD
+27.0,Female,No,1.56,Asthma
+60.0,Male,No,1.36,COPD
+38.0,Female,No,4.72,Asthma
+65.0,Male,No,4.56,Pneumonia
+47.0,,No,1.29,Lung Cancer
+87.0,Male,No,3.8,COPD
+34.0,Female,Yes,1.42,Pneumonia
+56.0,Female,Yes,5.52,COPD
+20.0,Female,Yes,5.54,Bronchitis
+,Female,No,4.49,Asthma
+43.0,Female,Yes,5.63,Asthma
+46.0,Female,Yes,5.06,Pneumonia
+59.0,Male,Yes,5.14,Bronchitis
+82.0,Female,No,3.85,Lung Cancer
+80.0,Male,Yes,2.53,Bronchitis
+55.0,Female,No,2.09,Bronchitis
+43.0,Male,Yes,2.64,Lung Cancer
+43.0,Male,Yes,4.14,Lung Cancer
+23.0,Male,Yes,1.86,Bronchitis
+86.0,Male,No,2.29,COPD
+53.0,Male,No,3.34,COPD
+76.0,Male,No,2.17,Bronchitis
+68.0,Female,No,3.94,COPD
+72.0,Male,,5.62,Lung Cancer
+42.0,Female,Yes,4.74,Lung Cancer
+88.0,Female,Yes,4.33,COPD
+72.0,Male,No,3.91,Lung Cancer
+81.0,Male,No,3.44,Asthma
+76.0,Male,No,5.47,Bronchitis
+79.0,Male,Yes,2.24,Pneumonia
+73.0,Male,,1.46,COPD
+89.0,Male,,4.75,COPD
+76.0,Male,,,Lung Cancer
+29.0,Male,No,2.86,Lung Cancer
+59.0,Male,Yes,1.14,Pneumonia
+26.0,Female,Yes,1.69,Pneumonia
+57.0,Male,No,1.87,Bronchitis
+80.0,Female,No,1.27,Asthma
+22.0,Female,Yes,4.28,Bronchitis
+70.0,Female,No,5.19,COPD
+87.0,Male,Yes,5.37,Bronchitis
+57.0,Female,No,2.07,Lung Cancer
+55.0,Female,,2.63,Lung Cancer
+60.0,Female,Yes,,Bronchitis
+88.0,Female,No,4.1,Bronchitis
+32.0,Female,Yes,,Pneumonia
+77.0,Male,,4.07,Asthma
+69.0,Male,Yes,4.81,Pneumonia
+49.0,Female,Yes,3.73,Asthma
+81.0,,No,4.14,Bronchitis
+44.0,Male,Yes,5.68,Asthma
+46.0,Female,No,2.5,COPD
+70.0,Female,,2.8,Pneumonia
+58.0,Female,No,1.89,Lung Cancer
+35.0,Male,Yes,2.88,Lung Cancer
+41.0,Male,Yes,3.34,Bronchitis
+73.0,Male,Yes,3.1,Bronchitis
+40.0,Female,Yes,1.89,Lung Cancer
+35.0,Male,No,5.62,Pneumonia
+78.0,Female,No,4.81,Lung Cancer
+50.0,Female,Yes,3.41,Asthma
+61.0,Female,,4.4,Pneumonia
+51.0,Female,Yes,5.49,Lung Cancer
+,Female,Yes,1.68,Bronchitis
+53.0,Male,No,2.25,Lung Cancer
+28.0,Male,No,3.71,COPD
+30.0,Male,No,5.0,Lung Cancer
+29.0,Male,Yes,1.18,Pneumonia
+36.0,Male,Yes,5.92,Lung Cancer
+87.0,Female,,3.27,Bronchitis
+,Female,Yes,2.8,Asthma
+44.0,,No,1.87,Pneumonia
+40.0,,,4.96,Bronchitis
+84.0,Female,No,5.78,COPD
+82.0,Female,No,3.07,Lung Cancer
+70.0,Female,No,5.76,COPD
+55.0,Male,Yes,5.12,Asthma
+85.0,Male,Yes,3.41,COPD
+34.0,Male,No,4.37,COPD
+58.0,Male,No,3.17,Lung Cancer
+89.0,Female,No,3.79,Lung Cancer
+20.0,Male,Yes,1.29,Pneumonia
+42.0,Male,No,4.48,Lung Cancer
+76.0,Female,No,5.09,Asthma
+53.0,Female,Yes,5.12,Lung Cancer
+60.0,Male,No,2.19,Pneumonia
+32.0,Female,Yes,2.62,Pneumonia
+,Female,Yes,3.41,COPD
+25.0,Female,No,3.98,Lung Cancer
+71.0,Female,Yes,2.44,Lung Cancer
+22.0,Female,Yes,3.96,Pneumonia
+82.0,Male,Yes,2.49,Lung Cancer
+68.0,Male,,1.28,COPD
+66.0,Male,Yes,1.01,Asthma
+74.0,Female,No,1.51,COPD
+83.0,Female,No,4.96,Lung Cancer
+84.0,Female,No,5.81,COPD
+86.0,Female,Yes,3.13,Bronchitis
+34.0,,No,3.56,Bronchitis
+51.0,Male,Yes,1.73,Lung Cancer
+,,Yes,3.76,Lung Cancer
+37.0,Male,Yes,,Asthma
+62.0,Male,,4.06,COPD
+54.0,Male,No,5.67,Asthma
+77.0,Female,No,1.98,Lung Cancer
+52.0,Female,Yes,4.82,Lung Cancer
+33.0,Male,No,1.12,Pneumonia
+53.0,,No,2.88,Asthma
+,Male,No,1.55,Lung Cancer
+23.0,Male,Yes,2.76,Bronchitis
+78.0,Female,No,1.87,Pneumonia
+25.0,Male,No,3.09,Pneumonia
+68.0,Male,Yes,2.5,COPD
+,Female,Yes,4.28,Bronchitis
+,,Yes,5.59,COPD
+88.0,Female,No,3.0,Asthma
+46.0,Female,Yes,1.96,COPD
+25.0,Male,No,2.35,COPD
+32.0,Female,Yes,5.27,Pneumonia
+83.0,Female,No,3.86,Bronchitis
+81.0,Female,Yes,,COPD
+38.0,Male,No,1.75,Asthma
+62.0,Female,Yes,3.25,Pneumonia
+39.0,Female,Yes,2.39,Bronchitis
+87.0,Male,Yes,5.72,Bronchitis
+63.0,Male,No,5.42,Lung Cancer
+42.0,Male,Yes,1.42,Asthma
+21.0,Male,Yes,3.58,Pneumonia
+41.0,Female,Yes,2.13,Pneumonia
+76.0,Male,Yes,3.05,Asthma
+75.0,Female,Yes,3.64,COPD
+,Female,Yes,2.67,Asthma
+35.0,Female,No,2.04,Pneumonia
+70.0,Female,No,5.0,Asthma
+31.0,Male,No,4.12,Bronchitis
+,Female,Yes,3.34,Lung Cancer
+24.0,Female,No,2.09,Lung Cancer
+46.0,Female,,,COPD
+31.0,Male,No,5.8,COPD
+36.0,Female,Yes,3.6,Bronchitis
+25.0,Female,Yes,3.0,COPD
+24.0,Male,Yes,3.61,Lung Cancer
+76.0,Female,No,4.89,Bronchitis
+47.0,Female,Yes,2.7,Bronchitis
+88.0,Male,No,1.89,Bronchitis
+52.0,Female,No,4.33,COPD
+81.0,Female,Yes,4.56,Pneumonia
+69.0,Female,No,5.41,Lung Cancer
+38.0,Female,No,2.86,COPD
+88.0,Male,Yes,1.38,Lung Cancer
+85.0,Male,No,5.79,COPD
+58.0,Female,No,4.12,Lung Cancer
+87.0,Female,Yes,4.33,Pneumonia
+52.0,Female,No,3.73,Lung Cancer
+,Male,Yes,2.03,Asthma
+,Female,Yes,4.78,Asthma
+26.0,Female,No,5.02,Lung Cancer
+33.0,Female,No,3.76,Lung Cancer
+38.0,Male,No,3.44,Pneumonia
+73.0,Male,No,,Bronchitis
+39.0,Female,Yes,1.42,Lung Cancer
+48.0,,Yes,2.7,COPD
+43.0,,,2.55,COPD
+82.0,Male,Yes,5.77,COPD
+76.0,Male,No,4.92,Asthma
+27.0,Male,No,4.3,Pneumonia
+81.0,Female,No,3.59,Asthma
+48.0,Male,No,1.84,COPD
+36.0,Female,Yes,5.89,Lung Cancer
+85.0,Female,Yes,2.88,COPD
+25.0,Male,No,1.53,Lung Cancer
+77.0,Female,No,3.47,Pneumonia
+88.0,,Yes,5.37,Bronchitis
+47.0,Female,Yes,5.44,Lung Cancer
+81.0,Female,Yes,1.05,Asthma
+60.0,Male,No,5.43,COPD
+88.0,Female,Yes,2.36,COPD
+60.0,Female,No,1.19,COPD
+68.0,Female,No,5.24,Lung Cancer
+68.0,Female,Yes,5.32,Pneumonia
+22.0,Female,No,3.98,Lung Cancer
+54.0,Female,No,5.07,COPD
+21.0,Female,No,4.93,Lung Cancer
+43.0,Male,No,,COPD
+57.0,Male,No,3.76,Asthma
+41.0,Female,No,5.84,Bronchitis
+45.0,Female,No,5.98,Bronchitis
+62.0,Male,,1.58,Bronchitis
+74.0,Female,Yes,5.25,COPD
+58.0,Male,No,3.5,Lung Cancer
+39.0,Male,No,4.07,Pneumonia
+60.0,Female,Yes,1.28,Lung Cancer
+73.0,Female,Yes,3.53,Asthma
+39.0,Female,No,5.35,Bronchitis
+38.0,Male,Yes,,Lung Cancer
+85.0,Male,No,3.13,Lung Cancer
+49.0,Male,Yes,5.7,Bronchitis
+72.0,Female,No,3.14,Asthma
+53.0,Male,Yes,2.79,COPD
+41.0,,No,,COPD
+86.0,Female,Yes,3.6,Lung Cancer
+,Male,,4.16,Bronchitis
+46.0,Male,Yes,5.0,Pneumonia
+29.0,Female,No,3.26,Asthma
+67.0,Female,Yes,5.09,COPD
+89.0,Male,No,3.67,Asthma
+78.0,Female,Yes,2.69,Asthma
+78.0,Male,No,4.29,Asthma
+48.0,Male,No,3.79,Bronchitis
+87.0,Female,No,1.28,Bronchitis
+84.0,Male,Yes,,Lung Cancer
+45.0,,Yes,2.43,Bronchitis
+29.0,Female,Yes,2.41,Lung Cancer
+72.0,Female,No,4.37,COPD
+78.0,Female,No,1.09,COPD
+41.0,,No,4.78,COPD
+70.0,Female,No,2.33,COPD
+67.0,Female,No,2.55,COPD
+40.0,Male,Yes,3.64,Bronchitis
+49.0,Female,Yes,5.42,Bronchitis
+44.0,Female,No,1.43,Pneumonia
+,Male,,3.22,Bronchitis
+84.0,Male,No,5.25,COPD
+64.0,Female,No,4.08,Asthma
+87.0,Male,No,2.46,Pneumonia
+26.0,Male,No,3.1,Asthma
+68.0,,No,4.53,COPD
+28.0,Female,Yes,5.87,Pneumonia
+20.0,Male,No,2.71,Bronchitis
+29.0,Female,No,5.99,COPD
+55.0,Female,No,1.02,Bronchitis
+51.0,Female,Yes,5.12,COPD
+51.0,Male,No,2.0,Pneumonia
+25.0,Male,Yes,1.3,Lung Cancer
+67.0,Male,,2.19,Lung Cancer
+57.0,Male,Yes,3.13,COPD
+,Male,No,4.65,Lung Cancer
+46.0,Male,Yes,4.12,Asthma
+73.0,Female,,2.19,Pneumonia
+69.0,Female,No,3.52,Bronchitis
+54.0,Female,No,5.63,Bronchitis
+,,,5.08,COPD
+34.0,Male,Yes,5.91,Asthma
+23.0,Female,Yes,4.54,Asthma
+46.0,Male,No,1.31,COPD
+45.0,Female,No,1.18,Bronchitis
+38.0,Male,Yes,1.84,Lung Cancer
+36.0,Female,No,4.64,Lung Cancer
+62.0,Male,No,1.92,Pneumonia
+,Female,Yes,5.6,Lung Cancer
+,Female,Yes,2.72,Lung Cancer
+58.0,Female,Yes,5.54,Lung Cancer
+,Male,Yes,5.72,Pneumonia
+71.0,Male,No,1.03,COPD
+66.0,Male,No,3.32,Asthma
+82.0,Male,Yes,1.12,Asthma
+88.0,Male,No,5.54,Lung Cancer
+62.0,Female,No,3.59,COPD
+67.0,Male,Yes,1.37,COPD
+53.0,Female,No,1.55,Bronchitis
+59.0,Female,No,2.92,Bronchitis
+80.0,Male,Yes,5.7,Pneumonia
+69.0,,No,4.46,Bronchitis
+86.0,Male,No,5.34,Pneumonia
+81.0,Male,Yes,2.83,Asthma
+77.0,Male,No,1.22,Lung Cancer
+52.0,,No,5.87,COPD
+35.0,Male,No,1.09,Asthma
+67.0,Male,Yes,5.74,Asthma
+57.0,Female,No,1.05,Lung Cancer
+,Male,No,4.45,Pneumonia
+55.0,Female,Yes,5.9,Asthma
+78.0,Female,Yes,5.83,COPD
+82.0,Male,No,1.8,Bronchitis
+65.0,Female,Yes,1.91,Pneumonia
+22.0,Female,No,3.83,Asthma
+,Male,No,4.19,Bronchitis
+27.0,Male,Yes,4.7,Bronchitis
+70.0,Male,Yes,1.91,Asthma
+25.0,Female,No,5.8,Lung Cancer
+,Male,No,4.19,Asthma
+79.0,Female,Yes,5.24,COPD
+47.0,Female,No,3.7,Bronchitis
+73.0,Female,Yes,3.07,COPD
+56.0,Female,Yes,5.89,Pneumonia
+28.0,Female,Yes,3.91,Bronchitis
+75.0,Male,Yes,5.33,Lung Cancer
+78.0,Male,Yes,5.77,Asthma
+21.0,Female,No,,Pneumonia
+80.0,Female,Yes,3.74,COPD
+77.0,Male,Yes,1.02,Pneumonia
+79.0,Male,Yes,1.2,Lung Cancer
+,Female,Yes,,Asthma
+56.0,Male,Yes,2.27,COPD
+37.0,,Yes,,Pneumonia
+82.0,Female,No,2.8,Asthma
+41.0,Male,No,3.1,Pneumonia
+30.0,Male,No,1.49,COPD
+77.0,Female,No,1.21,Asthma
+76.0,Female,Yes,4.37,Lung Cancer
+,Female,No,3.69,Lung Cancer
+26.0,Male,Yes,3.22,Bronchitis
+80.0,Female,No,4.17,Pneumonia
+73.0,,No,5.14,COPD
+87.0,Female,,3.14,Pneumonia
+,Female,Yes,4.21,Asthma
+,,No,5.77,Bronchitis
+,Male,No,5.2,COPD
+20.0,Female,No,4.22,COPD
+57.0,Male,Yes,1.89,Asthma
+48.0,Female,No,3.8,Bronchitis
+24.0,,No,5.91,COPD
+40.0,Male,,3.59,Asthma
+86.0,Female,No,5.64,Lung Cancer
+66.0,Male,No,3.04,COPD
+54.0,Male,Yes,5.99,Bronchitis
+87.0,Male,Yes,3.9,COPD
+88.0,Female,Yes,1.21,COPD
+20.0,Male,Yes,3.93,Asthma
+87.0,Female,Yes,2.37,Pneumonia
+31.0,Female,No,1.16,Pneumonia
+46.0,Male,Yes,2.38,Bronchitis
+75.0,Male,No,4.98,Bronchitis
+42.0,Female,Yes,2.44,Asthma
+44.0,Female,Yes,1.97,COPD
+40.0,Male,Yes,5.87,COPD
+80.0,Female,Yes,2.81,Pneumonia
+82.0,Female,No,4.01,Asthma
+71.0,Male,No,4.05,Lung Cancer
+,Female,Yes,3.8,Bronchitis
+74.0,,No,5.57,Bronchitis
+65.0,Male,Yes,4.37,COPD
+51.0,Female,No,3.02,Asthma
+74.0,Male,No,5.31,Lung Cancer
+24.0,Male,No,1.91,Bronchitis
+55.0,Male,No,3.72,Asthma
+77.0,Female,No,4.13,COPD
+58.0,Female,No,5.08,Pneumonia
+80.0,Male,No,4.27,Bronchitis
+28.0,Male,No,5.2,Bronchitis
+54.0,Female,No,2.36,Pneumonia
+58.0,Male,,1.85,Asthma
+41.0,Female,No,3.42,COPD
+60.0,Female,Yes,,Asthma
+24.0,Female,No,2.14,Lung Cancer
+61.0,Female,Yes,1.02,Bronchitis
+49.0,Male,Yes,5.84,Asthma
+76.0,Female,No,4.47,COPD
+48.0,Female,No,3.01,Lung Cancer
+56.0,Male,,1.96,COPD
+51.0,Male,Yes,,COPD
+65.0,Male,No,,Asthma
+42.0,Female,No,5.53,Pneumonia
+64.0,Female,,5.99,Lung Cancer
+36.0,Female,No,1.82,Asthma
+85.0,Female,No,,Bronchitis
+25.0,Male,No,2.65,Bronchitis
+37.0,Male,No,3.31,COPD
+41.0,Female,,2.02,Bronchitis
+52.0,Female,,,Pneumonia
+49.0,Female,Yes,2.0,Lung Cancer
+51.0,Female,No,4.87,COPD
+61.0,Male,No,,Lung Cancer
+29.0,Female,No,4.17,Lung Cancer
+55.0,Male,No,2.94,Asthma
+53.0,Male,Yes,5.55,Bronchitis
+47.0,Male,Yes,5.85,Lung Cancer
+30.0,Male,No,1.87,Pneumonia
+58.0,,Yes,2.12,Pneumonia
+66.0,Female,Yes,3.63,Bronchitis
+34.0,Female,No,3.18,COPD
+47.0,Male,No,3.91,COPD
+43.0,Male,Yes,3.61,COPD
+28.0,Male,Yes,2.65,Bronchitis
+66.0,Female,No,3.71,Lung Cancer
+52.0,Male,No,5.79,Asthma
+81.0,Male,Yes,2.03,COPD
+38.0,Male,Yes,,Asthma
+86.0,Male,No,1.22,Pneumonia
+59.0,Female,Yes,1.33,Bronchitis
+66.0,Male,No,3.76,Pneumonia
+84.0,Male,No,1.52,COPD
+48.0,Female,Yes,1.11,Lung Cancer
+32.0,Female,Yes,3.82,Asthma
+20.0,Male,No,4.52,COPD
+53.0,Male,No,2.01,Lung Cancer
+,Male,No,4.34,Lung Cancer
+67.0,Male,No,1.91,Bronchitis
+,Male,No,3.06,Lung Cancer
+80.0,Male,Yes,4.27,Lung Cancer
+48.0,Female,No,5.98,Asthma
+58.0,Female,No,5.69,COPD
+45.0,Female,No,1.02,Bronchitis
+36.0,Male,No,5.43,Asthma
+32.0,Male,Yes,1.33,COPD
+88.0,Male,No,5.77,Bronchitis
+45.0,Male,Yes,2.41,Asthma
+68.0,Male,Yes,2.91,Pneumonia
+86.0,Female,No,1.46,Pneumonia
+26.0,Female,No,1.56,Bronchitis
+77.0,Male,,4.63,Asthma
+68.0,Male,Yes,5.72,COPD
+72.0,Male,No,4.05,COPD
+84.0,Male,Yes,4.58,Asthma
+81.0,,No,4.81,Pneumonia
+36.0,Female,No,2.31,Asthma
+62.0,Female,Yes,1.23,Pneumonia
+44.0,Female,No,1.01,Pneumonia
+22.0,Male,No,2.75,COPD
+48.0,Male,No,2.21,Bronchitis
+51.0,Female,Yes,1.31,Lung Cancer
+45.0,Female,Yes,1.9,Asthma
+35.0,Male,Yes,1.62,Pneumonia
+44.0,Female,No,5.57,Asthma
+73.0,Female,Yes,,Bronchitis
+47.0,,Yes,3.69,Bronchitis
+75.0,Female,Yes,3.97,Lung Cancer
+84.0,Female,No,3.72,Lung Cancer
+60.0,,No,,Pneumonia
+70.0,Male,Yes,,Lung Cancer
+48.0,Female,Yes,1.26,Pneumonia
+38.0,Female,Yes,2.98,COPD
+85.0,Female,No,1.94,Pneumonia
+60.0,Male,Yes,3.81,Lung Cancer
+64.0,Male,No,4.46,Asthma
+34.0,Female,No,3.66,Lung Cancer
+22.0,Male,No,3.17,Bronchitis
+30.0,Female,Yes,2.94,Lung Cancer
+72.0,Male,Yes,5.21,COPD
+65.0,Male,No,2.1,Pneumonia
+49.0,Female,No,4.67,Bronchitis
+76.0,Female,No,4.79,Pneumonia
+37.0,Female,No,3.1,Pneumonia
+67.0,Female,Yes,3.35,Asthma
+85.0,Male,No,1.47,Bronchitis
+27.0,Male,No,1.23,COPD
+41.0,Female,No,1.56,COPD
+25.0,Male,Yes,1.94,Asthma
+55.0,Male,,5.25,Lung Cancer
+76.0,Female,No,2.18,COPD
+68.0,Male,Yes,5.68,Bronchitis
+64.0,Male,Yes,5.77,Asthma
+85.0,Female,No,5.79,Asthma
+64.0,Male,Yes,5.19,Asthma
+39.0,Female,,2.82,Bronchitis
+,Male,Yes,1.36,COPD
+22.0,Male,,3.79,Bronchitis
+73.0,Female,No,5.25,Lung Cancer
+83.0,,No,5.98,Asthma
+59.0,Female,No,3.54,COPD
+74.0,Female,Yes,1.93,Lung Cancer
+81.0,Male,Yes,1.02,Pneumonia
+23.0,Male,Yes,3.55,Asthma
+49.0,Male,No,5.12,COPD
+21.0,Male,No,3.52,COPD
+68.0,Male,No,4.14,COPD
+28.0,Female,Yes,5.2,Bronchitis
+50.0,Male,Yes,1.74,Bronchitis
+80.0,,No,5.28,Asthma
+67.0,Female,No,4.38,COPD
+55.0,Female,No,1.95,Pneumonia
+27.0,Male,No,5.63,Pneumonia
+77.0,Male,No,1.16,Bronchitis
+81.0,Female,Yes,2.57,COPD
+58.0,Female,No,4.33,COPD
+77.0,Female,Yes,5.2,Pneumonia
+83.0,Male,Yes,2.8,Lung Cancer
+63.0,Male,No,3.13,Pneumonia
+48.0,Male,Yes,5.91,Lung Cancer
+78.0,Female,No,4.92,Asthma
+28.0,Male,Yes,5.49,Asthma
+25.0,Male,Yes,3.19,COPD
+48.0,,Yes,,Bronchitis
+77.0,Female,,3.06,COPD
+36.0,Female,Yes,4.58,COPD
+35.0,Male,,1.55,Bronchitis
+22.0,Male,Yes,2.35,COPD
+40.0,Male,No,1.23,Bronchitis
+83.0,Female,Yes,3.16,COPD
+55.0,Female,No,5.14,Asthma
+81.0,Female,Yes,1.12,Lung Cancer
+61.0,Female,Yes,4.38,COPD
+61.0,Male,Yes,5.66,Lung Cancer
+80.0,Male,No,2.18,Pneumonia
+32.0,Male,Yes,4.47,COPD
+,Male,Yes,5.88,Asthma
+73.0,Male,Yes,5.81,Bronchitis
+35.0,Male,Yes,2.17,Asthma
+27.0,,No,1.5,Lung Cancer
+78.0,Male,Yes,1.74,Bronchitis
+76.0,Female,,4.51,Asthma
+59.0,Female,Yes,4.63,Asthma
+78.0,Male,Yes,4.37,Asthma
+21.0,Female,No,2.68,Bronchitis
+29.0,Male,Yes,1.85,Asthma
+63.0,Male,Yes,3.9,Asthma
+30.0,Female,No,3.42,Lung Cancer
+,Male,Yes,4.64,Asthma
+69.0,Male,Yes,3.21,Asthma
+31.0,Male,Yes,2.69,Pneumonia
+42.0,Male,No,,Bronchitis
+81.0,Male,No,2.33,Lung Cancer
+81.0,Male,No,,Pneumonia
+57.0,Female,No,,COPD
+86.0,Female,No,1.18,Bronchitis
+57.0,Male,No,1.93,Asthma
+86.0,Female,No,4.73,Pneumonia
+80.0,Male,No,2.63,Pneumonia
+20.0,Male,Yes,4.34,Asthma
+,Male,Yes,4.58,Asthma
+47.0,Male,No,3.91,Lung Cancer
+,Female,No,5.79,Pneumonia
+32.0,Female,,1.11,Pneumonia
+46.0,Female,No,4.69,COPD
+26.0,Female,No,5.79,COPD
+41.0,,No,5.31,Pneumonia
+72.0,Female,Yes,1.84,COPD
+23.0,Male,Yes,2.63,Pneumonia
+42.0,Male,,1.86,Bronchitis
+89.0,Female,No,4.01,Lung Cancer
+52.0,Male,No,4.56,COPD
+47.0,Female,Yes,2.59,Pneumonia
+27.0,Female,,3.7,COPD
+20.0,Female,Yes,4.45,Lung Cancer
+56.0,Female,Yes,3.11,Bronchitis
+82.0,Female,Yes,,Asthma
+41.0,Male,No,4.86,Asthma
+89.0,Female,No,1.32,COPD
+40.0,Female,Yes,4.11,Pneumonia
+,Male,Yes,2.18,Lung Cancer
+24.0,,Yes,3.79,Bronchitis
+79.0,Female,Yes,5.78,Bronchitis
+65.0,Male,No,5.4,Bronchitis
+67.0,Female,No,2.46,Lung Cancer
+25.0,Male,Yes,2.17,Asthma
+75.0,Female,No,,COPD
+78.0,Male,Yes,1.57,Bronchitis
+48.0,Female,No,3.75,Lung Cancer
+37.0,Female,No,1.01,Bronchitis
+21.0,Female,No,2.62,Asthma
+,Male,Yes,2.1,Asthma
+73.0,Female,No,5.86,Asthma
+57.0,Male,Yes,4.64,Bronchitis
+67.0,Female,No,2.75,Lung Cancer
+46.0,Female,No,1.46,Lung Cancer
+39.0,Female,Yes,3.58,COPD
+62.0,Female,No,3.68,COPD
+80.0,Male,,5.18,COPD
+80.0,Male,No,4.17,COPD
+86.0,Female,No,3.71,Asthma
+54.0,Female,No,5.64,COPD
+34.0,Male,Yes,5.66,Lung Cancer
+35.0,Female,No,3.56,COPD
+32.0,Female,No,2.53,Asthma
+54.0,Female,No,3.3,Pneumonia
+78.0,Male,,1.93,Pneumonia
+40.0,Male,No,4.18,Pneumonia
+73.0,Male,No,3.5,Bronchitis
+49.0,Male,No,1.52,Lung Cancer
+67.0,Male,,1.99,Asthma
+54.0,Female,Yes,3.4,Pneumonia
+57.0,Female,Yes,5.44,Asthma
+50.0,Female,Yes,,Asthma
+43.0,Female,Yes,4.41,Bronchitis
+68.0,Male,No,2.7,Pneumonia
+74.0,Female,Yes,3.24,Asthma
+77.0,Male,Yes,4.3,Pneumonia
+22.0,Female,Yes,1.25,Asthma
+88.0,Female,No,3.47,Bronchitis
+29.0,Female,No,2.48,Bronchitis
+44.0,Female,Yes,2.63,COPD
+87.0,,Yes,,Bronchitis
+80.0,Female,Yes,1.91,Pneumonia
+48.0,Male,,2.56,Bronchitis
+,Female,Yes,3.55,COPD
+62.0,Female,No,5.32,Lung Cancer
+85.0,Female,Yes,3.08,Asthma
+80.0,Female,,4.72,Asthma
+62.0,Male,Yes,5.28,Pneumonia
+44.0,Female,Yes,2.55,COPD
+39.0,Male,,2.96,COPD
+67.0,Female,Yes,2.78,COPD
+43.0,Female,No,5.16,Asthma
+30.0,Female,No,1.22,Bronchitis
+74.0,Male,Yes,,Asthma
+47.0,Female,Yes,4.4,Asthma
+88.0,Female,No,3.83,Asthma
+82.0,Female,No,3.18,Bronchitis
+78.0,Female,Yes,3.7,Lung Cancer
+24.0,Female,No,,Pneumonia
+70.0,Male,Yes,3.15,Lung Cancer
+40.0,Male,No,3.51,Lung Cancer
+31.0,Female,Yes,5.51,Asthma
+69.0,Female,No,2.3,Lung Cancer
+23.0,Male,No,5.34,Asthma
+61.0,Female,Yes,4.22,Asthma
+57.0,Male,No,1.1,Pneumonia
+44.0,Female,No,4.62,COPD
+51.0,Male,No,5.99,Lung Cancer
+30.0,Female,No,5.36,Pneumonia
+80.0,Male,No,2.49,Lung Cancer
+37.0,Male,No,2.29,COPD
+46.0,Male,Yes,2.91,Bronchitis
+74.0,Female,No,2.78,COPD
+73.0,Male,No,2.86,Pneumonia
+40.0,Male,Yes,2.59,COPD
+63.0,Female,No,4.11,COPD
+24.0,Female,No,1.82,Pneumonia
+78.0,Female,,5.06,Lung Cancer
+73.0,Female,,3.38,Asthma
+41.0,Female,Yes,5.26,Bronchitis
+84.0,Male,,2.24,Bronchitis
+83.0,Female,No,1.09,Bronchitis
+23.0,Male,No,4.1,COPD
+84.0,Female,Yes,3.29,Pneumonia
+34.0,Male,No,,Pneumonia
+41.0,Male,Yes,5.5,Pneumonia
+66.0,Female,Yes,5.85,Asthma
+65.0,Female,Yes,4.17,Pneumonia
+33.0,Male,No,4.82,Pneumonia
+69.0,,Yes,1.42,COPD
+39.0,Female,Yes,1.8,Lung Cancer
+69.0,Male,Yes,4.67,Bronchitis
+52.0,Male,,3.16,COPD
+78.0,Male,No,3.23,COPD
+62.0,Female,No,2.54,COPD
+59.0,Female,No,1.93,COPD
+,Female,,4.13,Lung Cancer
+57.0,Male,Yes,1.87,Pneumonia
+47.0,Male,No,2.65,Pneumonia
+75.0,,No,2.16,Pneumonia
+32.0,Female,Yes,5.44,COPD
+85.0,Male,No,1.27,COPD
+56.0,Female,Yes,1.88,Bronchitis
+68.0,Female,Yes,3.74,Asthma
+85.0,Male,No,3.41,Lung Cancer
+55.0,Female,No,1.23,Bronchitis
+45.0,Male,No,5.94,Lung Cancer
+62.0,Male,No,2.83,Pneumonia
+41.0,Female,,3.35,Asthma
+39.0,Female,No,2.33,COPD
+27.0,Female,Yes,2.72,Asthma
+,Male,No,4.25,Asthma
+59.0,Female,No,5.41,COPD
+49.0,Female,Yes,1.92,Asthma
+74.0,Female,Yes,5.2,Bronchitis
+35.0,Female,,1.61,Bronchitis
+65.0,Male,Yes,2.07,COPD
+81.0,Male,Yes,1.19,COPD
+26.0,,No,1.7,Lung Cancer
+64.0,Male,Yes,5.59,Lung Cancer
+78.0,Female,Yes,3.3,Asthma
+,Female,Yes,1.39,Asthma
+67.0,Female,Yes,5.8,COPD
+46.0,Male,Yes,5.39,Asthma
+72.0,Female,Yes,4.77,Pneumonia
+54.0,Male,,5.67,Bronchitis
+70.0,Male,Yes,2.1,Asthma
+56.0,Female,No,5.18,Asthma
+76.0,Male,No,4.45,Lung Cancer
+27.0,Male,No,5.35,Pneumonia
+39.0,Female,Yes,4.98,Asthma
+72.0,Male,Yes,2.73,Bronchitis
+36.0,Female,Yes,2.64,Pneumonia
+,Female,Yes,5.68,Pneumonia
+48.0,Female,,2.46,Asthma
+,Male,No,3.6,Bronchitis
+30.0,Male,Yes,2.96,Bronchitis
+69.0,Female,No,5.8,Pneumonia
+77.0,Male,Yes,2.68,Lung Cancer
+53.0,Female,Yes,4.89,Lung Cancer
+69.0,Male,No,3.18,Lung Cancer
+29.0,Male,No,2.89,Pneumonia
+51.0,Female,,4.74,Lung Cancer
+71.0,Female,,5.56,COPD
+,Female,Yes,4.77,Asthma
+22.0,Female,No,2.14,Lung Cancer
+56.0,Male,No,,Pneumonia
+59.0,Female,Yes,2.94,Pneumonia
+59.0,Male,Yes,3.88,COPD
+75.0,Male,Yes,5.16,COPD
+42.0,Female,Yes,1.94,Bronchitis
+83.0,Male,,,Bronchitis
+,Female,No,5.47,Asthma
+75.0,Male,Yes,1.86,Pneumonia
+79.0,Male,Yes,3.1,Bronchitis
+29.0,Female,No,5.16,Pneumonia
+,Female,No,1.1,COPD
+47.0,Female,No,1.56,Asthma
+68.0,Female,,5.95,COPD
+32.0,Female,,5.88,Bronchitis
+55.0,Female,No,1.91,COPD
+45.0,Male,No,2.81,Lung Cancer
+23.0,Male,No,4.76,Asthma
+83.0,Female,Yes,4.29,Pneumonia
+57.0,Male,Yes,3.91,Bronchitis
+41.0,Male,Yes,3.65,COPD
+21.0,,Yes,5.22,Asthma
+50.0,Male,Yes,2.17,Bronchitis
+30.0,Female,Yes,3.21,COPD
+65.0,Male,No,1.78,Pneumonia
+81.0,Female,Yes,3.98,Lung Cancer
+88.0,Male,,2.25,Lung Cancer
+83.0,Male,Yes,2.67,Pneumonia
+,Male,,3.36,Asthma
+59.0,Female,No,1.13,Pneumonia
+43.0,Male,Yes,1.46,COPD
+63.0,Male,No,4.43,Asthma
+79.0,Female,Yes,3.14,Lung Cancer
+81.0,,Yes,5.32,COPD
+36.0,Male,Yes,4.47,Bronchitis
+84.0,Male,Yes,1.04,Bronchitis
+76.0,Male,No,4.08,Bronchitis
+74.0,Male,Yes,1.47,Lung Cancer
+72.0,Female,No,4.9,Pneumonia
+28.0,Male,No,3.66,Lung Cancer
+41.0,Female,Yes,4.41,COPD
+32.0,Male,No,2.19,COPD
+67.0,Male,Yes,3.19,Bronchitis
+37.0,Male,No,5.28,Asthma
+36.0,Female,Yes,2.33,COPD
+34.0,Male,Yes,3.23,COPD
+34.0,Male,Yes,4.56,Pneumonia
+82.0,,No,2.88,Pneumonia
+58.0,Male,No,5.64,Pneumonia
+32.0,Male,Yes,1.47,Bronchitis
+51.0,Female,No,2.85,Asthma
+28.0,Female,Yes,4.54,Pneumonia
+59.0,,Yes,2.13,Lung Cancer
+39.0,Male,No,4.28,Pneumonia
+82.0,Male,Yes,1.82,Bronchitis
+63.0,Male,Yes,1.28,Asthma
+57.0,Male,Yes,1.61,Pneumonia
+79.0,Female,Yes,,Asthma
+67.0,Male,Yes,3.76,Lung Cancer
+37.0,Male,No,4.98,COPD
+,Female,,2.66,Asthma
+74.0,Female,No,3.96,Pneumonia
+58.0,,Yes,3.47,Bronchitis
+87.0,Female,Yes,5.73,Bronchitis
+78.0,Female,Yes,,Bronchitis
+81.0,Male,Yes,4.65,Bronchitis
+32.0,Male,Yes,1.23,Asthma
+25.0,Male,Yes,3.75,Bronchitis
+79.0,Male,No,3.33,COPD
+33.0,Female,,5.64,Lung Cancer
+73.0,Female,No,2.29,Asthma
+23.0,,Yes,2.35,Asthma
+58.0,Male,No,3.06,Bronchitis
+44.0,Female,Yes,2.22,Bronchitis
+51.0,Male,No,1.65,Asthma
+78.0,Male,No,5.29,Bronchitis
+82.0,Male,Yes,3.79,Bronchitis
+57.0,Male,Yes,5.31,Bronchitis
+72.0,Female,No,5.16,Bronchitis
+86.0,Male,Yes,,Bronchitis
+47.0,Female,Yes,3.74,Pneumonia
+22.0,Male,Yes,1.42,Pneumonia
+57.0,Female,Yes,3.02,Asthma
+81.0,Male,No,2.97,Lung Cancer
+76.0,Female,No,2.51,Asthma
+25.0,Male,Yes,3.3,Pneumonia
+51.0,Male,No,2.26,Asthma
+29.0,Male,Yes,2.87,Lung Cancer
+22.0,Male,Yes,5.0,Bronchitis
+78.0,Male,No,,COPD
+68.0,Female,No,2.52,Pneumonia
+78.0,Female,No,3.35,Pneumonia
+50.0,Male,No,5.37,Lung Cancer
+88.0,Male,No,1.26,Bronchitis
+81.0,Female,Yes,5.45,Bronchitis
+71.0,Female,No,2.1,COPD
+60.0,Male,Yes,4.39,Bronchitis
+50.0,Male,Yes,3.91,Lung Cancer
+41.0,Female,No,3.76,Bronchitis
+23.0,Male,No,5.3,Lung Cancer
+32.0,Female,No,1.51,Pneumonia
+64.0,Male,No,2.74,Pneumonia
+61.0,Female,No,,Pneumonia
+68.0,Female,Yes,5.06,Asthma
+39.0,Male,Yes,2.08,Pneumonia
+73.0,Female,Yes,5.01,Lung Cancer
+55.0,Male,No,3.0,COPD
+34.0,Male,Yes,4.79,Pneumonia
+36.0,Male,No,1.45,Asthma
+43.0,Female,No,3.57,Asthma
+77.0,Male,No,1.32,Lung Cancer
+42.0,Male,Yes,2.78,COPD
+65.0,Male,No,4.01,Pneumonia
+27.0,Male,Yes,3.78,Pneumonia
+78.0,Female,No,3.02,Asthma
+78.0,Male,No,3.15,Lung Cancer
+32.0,Female,Yes,2.13,Asthma
+47.0,Female,No,5.77,COPD
+35.0,Male,Yes,1.73,COPD
+21.0,Male,No,1.15,Lung Cancer
+36.0,Male,No,5.67,Pneumonia
+49.0,Female,No,3.63,Bronchitis
+32.0,Female,,3.69,Bronchitis
+32.0,Male,No,4.9,Lung Cancer
+62.0,Male,Yes,2.57,Bronchitis
+40.0,Male,Yes,3.41,Asthma
+74.0,Male,No,5.84,Pneumonia
+59.0,Male,No,4.36,Pneumonia
+34.0,Male,Yes,1.77,Bronchitis
+71.0,Male,No,1.67,Lung Cancer
+72.0,Female,No,2.02,Asthma
+71.0,Female,No,,Lung Cancer
+49.0,Female,No,2.48,Bronchitis
+52.0,Female,No,1.11,Pneumonia
+76.0,Male,No,5.72,Pneumonia
+,Male,No,1.85,Lung Cancer
+28.0,Male,No,1.05,COPD
+73.0,Male,Yes,2.19,Lung Cancer
+20.0,Male,Yes,2.18,COPD
+63.0,Female,No,3.11,Lung Cancer
+28.0,Male,No,5.6,COPD
+51.0,Female,No,5.4,COPD
+34.0,Male,No,3.28,COPD
+31.0,Female,Yes,3.05,COPD
+27.0,Female,Yes,2.22,COPD
+46.0,Male,Yes,1.26,COPD
+81.0,Male,No,5.7,Pneumonia
+31.0,,No,1.93,Asthma
+84.0,Male,,1.99,COPD
+61.0,Female,Yes,3.36,Bronchitis
+81.0,Male,No,3.46,Asthma
+30.0,Female,No,1.09,Pneumonia
+62.0,Male,Yes,1.74,Lung Cancer
+36.0,Female,,2.89,Pneumonia
+51.0,Male,Yes,4.42,Pneumonia
+59.0,Male,Yes,2.14,Asthma
+42.0,Female,Yes,3.12,Asthma
+75.0,Male,No,3.79,Bronchitis
+25.0,Male,No,5.44,Bronchitis
+69.0,Female,Yes,2.63,Asthma
+56.0,Male,No,1.67,Asthma
+83.0,Female,No,3.45,Asthma
+73.0,Male,No,4.73,Lung Cancer
+68.0,Female,No,1.55,Pneumonia
+30.0,Female,Yes,3.12,Bronchitis
+68.0,Female,,1.09,Bronchitis
+40.0,Female,No,1.17,COPD
+85.0,Male,No,3.41,Lung Cancer
+82.0,Male,Yes,2.49,Asthma
+47.0,Female,No,5.23,Asthma
+36.0,Male,,4.01,Lung Cancer
+25.0,Male,Yes,3.27,Bronchitis
+38.0,Male,Yes,3.04,Asthma
+75.0,Female,Yes,3.49,COPD
+47.0,Male,No,1.2,Bronchitis
+85.0,Male,Yes,5.46,Pneumonia
+57.0,Female,Yes,5.99,Lung Cancer
+56.0,Male,Yes,1.91,Bronchitis
+87.0,Female,Yes,1.6,Pneumonia
+68.0,Female,Yes,1.72,COPD
+62.0,Female,No,4.31,Lung Cancer
+55.0,Male,Yes,4.31,Asthma
+77.0,Male,No,5.24,Asthma
+32.0,Female,No,4.76,Pneumonia
+71.0,Female,Yes,3.25,Bronchitis
+77.0,Female,No,4.06,COPD
+51.0,Female,No,4.44,Pneumonia
+79.0,Female,No,3.56,COPD
+77.0,Female,Yes,3.38,COPD
+47.0,Female,Yes,3.79,Lung Cancer
+20.0,Female,Yes,4.22,Pneumonia
+61.0,Female,Yes,4.06,Lung Cancer
+67.0,Male,Yes,4.6,Bronchitis
+59.0,Male,Yes,4.21,Bronchitis
+82.0,Male,No,3.6,Asthma
+23.0,Male,No,4.41,Asthma
+57.0,Female,Yes,3.25,Asthma
+46.0,Male,No,2.21,Bronchitis
+75.0,Female,Yes,3.95,Pneumonia
+50.0,Female,No,5.86,Bronchitis
+33.0,Female,Yes,2.81,Asthma
+44.0,,Yes,2.97,Bronchitis
+53.0,Male,Yes,2.01,COPD
+86.0,Male,Yes,1.35,COPD
+43.0,Male,No,4.86,Lung Cancer
+45.0,Male,Yes,2.25,Lung Cancer
+,Male,No,4.04,Pneumonia
+83.0,Female,No,4.44,Bronchitis
+29.0,,Yes,3.36,Lung Cancer
+86.0,Male,Yes,,Lung Cancer
+43.0,Male,No,3.22,Bronchitis
+24.0,Female,No,2.42,COPD
+86.0,Female,No,5.48,Pneumonia
+77.0,Female,No,5.31,Pneumonia
+46.0,Male,Yes,1.82,Pneumonia
+34.0,Male,No,1.13,Lung Cancer
+54.0,Male,No,1.45,COPD
+72.0,Male,No,2.43,Pneumonia
+63.0,Male,No,5.86,Bronchitis
+45.0,Female,Yes,3.79,Pneumonia
+66.0,Male,Yes,2.87,Asthma
+53.0,Female,Yes,5.44,COPD
+69.0,Male,No,,Asthma
+31.0,Female,No,2.58,COPD
+23.0,Female,Yes,,Bronchitis
+67.0,Female,Yes,5.25,Lung Cancer
+74.0,Female,No,5.22,Lung Cancer
+85.0,Male,No,4.95,Pneumonia
+49.0,Male,No,1.9,Asthma
+22.0,Female,,3.87,Bronchitis
+68.0,Male,No,2.45,Lung Cancer
+81.0,Male,No,4.97,Pneumonia
+57.0,Male,,3.45,Asthma
+34.0,Female,Yes,1.2,Lung Cancer
+71.0,Female,Yes,4.82,COPD
+65.0,Male,No,,Bronchitis
+44.0,Male,Yes,4.16,Bronchitis
+40.0,Male,No,1.43,Lung Cancer
+24.0,Female,No,5.73,COPD
+89.0,Female,No,2.46,Asthma
+66.0,Female,No,2.13,Bronchitis
+87.0,,Yes,1.65,Lung Cancer
+37.0,Female,Yes,5.73,Bronchitis
+40.0,Female,Yes,4.56,COPD
+42.0,Female,No,4.71,Asthma
+83.0,Female,Yes,3.5,COPD
+86.0,Female,Yes,3.37,Pneumonia
+59.0,Male,Yes,1.55,COPD
+71.0,Male,Yes,2.23,Bronchitis
+80.0,Male,No,5.89,COPD
+83.0,Female,Yes,4.98,Lung Cancer
+24.0,Male,No,3.06,Bronchitis
+72.0,Male,Yes,,Bronchitis
+74.0,Male,Yes,4.93,Pneumonia
+56.0,Female,Yes,1.61,Lung Cancer
+75.0,Male,,1.95,COPD
+78.0,Female,Yes,2.06,Pneumonia
+88.0,Female,Yes,3.78,Lung Cancer
+78.0,,No,4.94,Pneumonia
+21.0,Male,No,2.57,Asthma
+84.0,Female,No,1.42,COPD
+79.0,Male,No,3.32,Pneumonia
+70.0,Male,Yes,4.74,Asthma
+49.0,Male,Yes,2.11,COPD
+30.0,Female,No,2.1,Pneumonia
+58.0,Female,Yes,5.74,Pneumonia
+82.0,,No,5.77,Pneumonia
+,Female,Yes,5.95,Pneumonia
+80.0,Female,No,5.04,Bronchitis
+73.0,Female,,1.94,Pneumonia
+77.0,Male,No,2.06,Bronchitis
+75.0,Female,No,2.7,Bronchitis
+53.0,Female,Yes,2.59,Asthma
+50.0,Male,Yes,5.78,COPD
+71.0,Female,Yes,4.95,Bronchitis
+20.0,Male,No,4.62,Lung Cancer
+74.0,Female,Yes,1.93,Bronchitis
+41.0,,No,5.55,Lung Cancer
+59.0,Female,Yes,5.14,Asthma
+,Female,Yes,1.82,Lung Cancer
+84.0,Female,No,5.36,Asthma
+82.0,Female,,2.36,Asthma
+73.0,Male,Yes,1.4,Asthma
+61.0,Female,No,4.28,Lung Cancer
+,Female,No,4.27,Lung Cancer
+41.0,Female,Yes,1.47,Asthma
+57.0,Male,No,,Asthma
+27.0,Male,,5.96,COPD
+81.0,Male,Yes,4.39,Asthma
+66.0,Female,,4.65,Pneumonia
+36.0,Female,Yes,2.06,COPD
+36.0,Male,No,1.39,COPD
+32.0,Male,,2.38,COPD
+36.0,,No,2.24,Pneumonia
+57.0,Female,No,2.17,COPD
+64.0,Male,No,1.96,COPD
+25.0,Female,No,3.87,Lung Cancer
+54.0,,No,2.64,Lung Cancer
+33.0,Female,Yes,,Asthma
+80.0,Male,Yes,1.92,Asthma
+34.0,Female,No,3.32,Bronchitis
+73.0,Male,Yes,1.07,Pneumonia
+46.0,Male,No,3.41,Lung Cancer
+,Male,,1.28,Asthma
+50.0,Male,Yes,5.89,Pneumonia
+54.0,Female,Yes,4.95,COPD
+79.0,Female,,3.45,Pneumonia
+25.0,Female,No,,Lung Cancer
+88.0,Female,No,3.96,Bronchitis
+77.0,,No,4.79,Lung Cancer
+68.0,Male,No,1.95,Asthma
+42.0,Male,No,3.84,Asthma
+53.0,Male,Yes,5.07,Pneumonia
+45.0,Female,No,4.84,Lung Cancer
+66.0,Male,No,5.01,Asthma
+24.0,Female,Yes,5.4,COPD
+,Male,No,5.69,COPD
+25.0,Male,No,3.03,Bronchitis
+89.0,Male,Yes,3.84,Pneumonia
+78.0,Male,No,4.95,Asthma
+83.0,Female,Yes,4.49,Bronchitis
+37.0,Female,No,5.98,COPD
+23.0,Female,Yes,1.07,Bronchitis
+,Female,Yes,2.78,Bronchitis
+33.0,Male,Yes,2.41,Asthma
+32.0,Male,No,2.31,Asthma
+26.0,Female,No,2.11,Asthma
+63.0,Female,Yes,4.55,Pneumonia
+,Male,Yes,1.42,Bronchitis
+38.0,Male,No,4.71,Bronchitis
+,Female,No,4.47,Pneumonia
+54.0,Female,No,,COPD
+,Female,No,2.26,Lung Cancer
+38.0,Male,No,4.14,COPD
+39.0,Female,,4.81,Pneumonia
+54.0,Female,No,,Bronchitis
+51.0,Female,Yes,5.26,Bronchitis
+,Female,,5.82,Asthma
+,Female,Yes,3.91,Asthma
+43.0,Male,Yes,5.54,Bronchitis
+80.0,Female,No,5.04,Bronchitis
+36.0,Male,Yes,5.47,Asthma
+69.0,Female,Yes,1.06,Asthma
+84.0,Female,Yes,5.83,COPD
+55.0,Male,No,4.99,Bronchitis
+32.0,Male,Yes,1.64,Pneumonia
+89.0,Male,No,2.98,COPD
+77.0,Female,Yes,2.36,Lung Cancer
+33.0,Female,,2.46,Lung Cancer
+56.0,Male,No,1.62,Lung Cancer
+87.0,,No,,Asthma
+,Female,Yes,1.05,Lung Cancer
+78.0,Male,No,2.56,Pneumonia
+35.0,Female,No,1.87,Asthma
+81.0,Male,Yes,3.95,Asthma
+23.0,Male,No,2.27,Lung Cancer
+64.0,Male,Yes,2.29,Asthma
+47.0,Female,Yes,3.44,COPD
+85.0,Female,No,4.26,COPD
+50.0,Male,Yes,1.61,Lung Cancer
+22.0,Female,Yes,1.88,Pneumonia
+,,No,5.87,Bronchitis
+34.0,Female,Yes,2.99,Lung Cancer
+62.0,Male,Yes,3.99,Asthma
+50.0,Female,Yes,2.21,Lung Cancer
+64.0,Female,No,3.45,Lung Cancer
+85.0,Male,Yes,1.37,Pneumonia
+27.0,Female,No,1.17,Bronchitis
+,Female,Yes,3.34,Asthma
+49.0,Female,No,2.99,Lung Cancer
+37.0,Male,No,1.68,Lung Cancer
+88.0,Male,No,4.44,Asthma
+58.0,Female,Yes,5.96,Lung Cancer
+79.0,Female,Yes,2.98,Lung Cancer
+62.0,,Yes,4.12,Lung Cancer
+64.0,Male,No,5.81,COPD
+42.0,Male,Yes,5.16,COPD
+88.0,Female,Yes,3.32,Bronchitis
+25.0,,No,4.69,Pneumonia
+75.0,Male,Yes,1.64,Asthma
+23.0,Female,Yes,3.56,Pneumonia
+42.0,Female,No,2.4,Pneumonia
+25.0,Female,No,1.81,COPD
+37.0,Female,No,1.66,Pneumonia
+34.0,Female,Yes,4.49,Pneumonia
+59.0,Female,Yes,3.28,Lung Cancer
+25.0,Male,Yes,3.66,Asthma
+82.0,Male,Yes,1.73,Bronchitis
+86.0,Male,Yes,1.7,Asthma
+30.0,Male,No,3.92,COPD
+,Male,No,5.93,Pneumonia
+36.0,Male,Yes,1.48,Pneumonia
+,Male,No,2.43,Asthma
+82.0,Male,No,5.35,COPD
+87.0,Male,Yes,1.36,Lung Cancer
+60.0,Female,No,5.38,Lung Cancer
+24.0,Female,,3.62,Pneumonia
+51.0,Male,Yes,3.04,Pneumonia
+89.0,,Yes,2.55,Bronchitis
+41.0,Male,Yes,2.53,Pneumonia
+84.0,Male,Yes,5.42,COPD
+,Male,Yes,4.62,Asthma
+30.0,Female,Yes,4.35,Bronchitis
+22.0,Female,No,,Lung Cancer
+28.0,Male,Yes,2.29,Bronchitis
+79.0,Female,No,4.09,Asthma
+33.0,Female,No,3.3,Lung Cancer
+37.0,Female,Yes,4.91,COPD
+42.0,Male,No,2.55,Lung Cancer
+66.0,Female,No,4.22,Lung Cancer
+88.0,Female,No,5.41,COPD
+66.0,Female,Yes,3.01,Pneumonia
+49.0,Female,,1.33,Pneumonia
+44.0,Female,No,3.58,Lung Cancer
+47.0,Female,Yes,,Lung Cancer
+44.0,Female,No,4.36,Bronchitis
+77.0,Male,No,5.76,Pneumonia
+60.0,Male,No,3.43,COPD
+44.0,Female,No,3.33,Lung Cancer
+67.0,Male,No,4.27,Lung Cancer
+29.0,Female,Yes,1.52,Bronchitis
+30.0,Female,No,2.27,Bronchitis
+40.0,Female,Yes,5.59,Bronchitis
+64.0,Male,No,4.35,Asthma
+26.0,Female,Yes,1.07,COPD
+83.0,Female,Yes,2.02,Asthma
+83.0,Male,Yes,4.41,Lung Cancer
+21.0,,No,4.82,Bronchitis
+61.0,Female,No,5.2,Bronchitis
+73.0,,No,2.46,Bronchitis
+35.0,Male,No,5.66,Pneumonia
+37.0,Female,No,3.76,COPD
+78.0,,,4.48,Asthma
+,Female,Yes,3.98,COPD
+25.0,,Yes,1.61,Bronchitis
+76.0,Male,,5.82,Lung Cancer
+66.0,Male,No,1.61,Pneumonia
+67.0,Female,Yes,2.27,COPD
+,Male,No,4.09,Bronchitis
+23.0,Female,Yes,5.19,Bronchitis
+21.0,Female,Yes,3.58,Bronchitis
+,Female,No,2.88,Bronchitis
+46.0,Male,No,5.61,Pneumonia
+46.0,Female,Yes,1.18,Pneumonia
+26.0,,No,5.28,COPD
+82.0,Male,Yes,2.15,Bronchitis
+65.0,Female,Yes,5.24,Pneumonia
+82.0,,Yes,1.7,Lung Cancer
+31.0,Female,No,,Pneumonia
+32.0,Female,Yes,5.44,Pneumonia
+62.0,Female,Yes,3.37,COPD
+36.0,Male,No,4.73,Pneumonia
+82.0,Male,Yes,5.02,Lung Cancer
+55.0,Male,No,,Bronchitis
+27.0,,No,5.63,Asthma
+88.0,Male,No,3.23,COPD
+55.0,Female,,1.87,Lung Cancer
+47.0,Female,Yes,1.24,COPD
+66.0,Male,,2.23,Bronchitis
+49.0,Male,No,,Pneumonia
+42.0,Female,No,3.79,Pneumonia
+35.0,Male,Yes,1.92,Lung Cancer
+33.0,,No,1.19,Bronchitis
+71.0,Male,No,1.18,Asthma
+56.0,Male,No,5.16,Asthma
+48.0,Male,Yes,3.96,Pneumonia
+86.0,,No,2.79,Bronchitis
+34.0,Male,Yes,5.47,Bronchitis
+66.0,Female,Yes,1.35,Lung Cancer
+65.0,Male,No,5.9,Asthma
+71.0,Male,No,,Lung Cancer
+38.0,Male,No,1.92,COPD
+40.0,Female,Yes,4.4,Bronchitis
+83.0,Female,Yes,4.82,Asthma
+56.0,Female,Yes,3.15,Lung Cancer
+,Female,No,5.31,Pneumonia
+74.0,Female,Yes,1.75,COPD
+48.0,Male,No,2.39,Lung Cancer
+39.0,Male,No,1.47,Pneumonia
+44.0,Male,,,Asthma
+82.0,Female,Yes,5.59,COPD
+55.0,Male,,1.39,Pneumonia
+21.0,Female,No,3.14,Bronchitis
+41.0,Female,Yes,3.66,Asthma
+35.0,Female,Yes,5.49,Bronchitis
+37.0,Male,No,5.99,Bronchitis
+88.0,Male,No,4.77,Lung Cancer
+73.0,Female,Yes,5.85,Lung Cancer
+49.0,Female,No,4.94,Asthma
+64.0,Female,Yes,5.82,Bronchitis
+38.0,Female,No,4.54,Lung Cancer
+53.0,Male,No,1.4,Pneumonia
+32.0,Female,Yes,3.01,Pneumonia
+62.0,,No,,Pneumonia
+81.0,Male,No,2.75,Pneumonia
+41.0,Male,No,,Bronchitis
+71.0,Female,Yes,3.89,Pneumonia
+71.0,Male,No,5.67,Bronchitis
+55.0,Male,No,1.17,Asthma
+38.0,Female,Yes,4.85,Asthma
+57.0,Female,Yes,4.61,Pneumonia
+89.0,Female,No,5.82,Pneumonia
+76.0,Male,No,5.65,Pneumonia
+39.0,Female,No,4.81,Asthma
+28.0,Male,Yes,3.6,Lung Cancer
+51.0,Male,No,2.02,Asthma
+23.0,Female,Yes,,Pneumonia
+69.0,Male,Yes,4.83,Lung Cancer
+24.0,,No,5.48,Lung Cancer
+39.0,Male,No,4.95,COPD
+56.0,Male,Yes,1.98,Bronchitis
+41.0,Female,,,Pneumonia
+77.0,Male,No,2.66,Bronchitis
+63.0,Male,No,2.0,Bronchitis
+53.0,Male,Yes,1.57,Pneumonia
+61.0,Female,,5.21,COPD
+28.0,Male,Yes,2.29,Bronchitis
+26.0,Male,Yes,2.42,Asthma
+87.0,Male,No,5.8,Lung Cancer
+38.0,,Yes,2.9,COPD
+50.0,Male,Yes,1.05,Asthma
+54.0,Male,No,2.42,Pneumonia
+76.0,Female,No,1.6,Lung Cancer
+80.0,Female,No,1.51,COPD
+50.0,Female,Yes,1.39,Lung Cancer
+72.0,Male,Yes,3.97,COPD
+51.0,Male,Yes,1.95,COPD
+85.0,Male,No,2.81,Bronchitis
+78.0,Female,Yes,,Lung Cancer
+29.0,Male,Yes,3.12,Lung Cancer
+21.0,Female,No,5.58,Asthma
+85.0,Male,Yes,3.49,Pneumonia
+79.0,Male,No,2.99,Asthma
+,Male,No,4.75,Bronchitis
+35.0,Female,No,1.37,COPD
+35.0,Male,Yes,1.45,Bronchitis
+65.0,Female,Yes,4.26,Bronchitis
+58.0,Male,Yes,3.43,Asthma
+50.0,Male,No,4.95,COPD
+20.0,Female,No,5.58,Pneumonia
+30.0,Male,No,2.94,Bronchitis
+23.0,Male,Yes,3.98,Pneumonia
+45.0,,Yes,3.5,COPD
+69.0,Male,,5.91,COPD
+31.0,Female,Yes,5.16,Asthma
+84.0,Female,Yes,5.56,Lung Cancer
+66.0,Male,No,2.27,Asthma
+72.0,Male,Yes,4.86,Pneumonia
+21.0,Female,No,2.33,Asthma
+23.0,Female,Yes,5.72,Bronchitis
+38.0,Male,No,,Lung Cancer
+45.0,Female,Yes,5.83,COPD
+59.0,Female,Yes,1.75,Bronchitis
+69.0,Female,No,5.1,Pneumonia
+62.0,Female,Yes,2.38,Pneumonia
+86.0,Male,,2.75,Pneumonia
+31.0,Male,No,2.08,Asthma
+86.0,Female,No,3.93,Pneumonia
+46.0,Female,No,2.74,Pneumonia
+73.0,Female,No,4.29,Asthma
+85.0,Female,No,1.08,Bronchitis
+68.0,Male,No,1.32,COPD
+35.0,Female,Yes,1.5,Lung Cancer
+21.0,Female,Yes,3.09,Pneumonia
+79.0,Female,Yes,5.07,Pneumonia
+73.0,,No,5.44,Pneumonia
+49.0,Female,Yes,2.22,Asthma
+57.0,Female,,3.87,Asthma
+47.0,Female,Yes,4.84,Asthma
+44.0,Male,No,2.44,Lung Cancer
+29.0,Female,Yes,3.05,COPD
+79.0,Female,No,3.62,Pneumonia
+61.0,Female,No,1.67,Bronchitis
+59.0,Male,No,1.13,Pneumonia
+61.0,Male,No,1.76,Pneumonia
+66.0,Male,Yes,4.13,Pneumonia
+56.0,Female,Yes,1.37,Pneumonia
+76.0,Female,No,,Bronchitis
+46.0,Male,No,1.39,Asthma
+60.0,Female,Yes,1.96,Bronchitis
+53.0,Male,,5.56,Pneumonia
+51.0,Male,,,Bronchitis
+85.0,Male,Yes,4.27,Pneumonia
+59.0,Male,,4.36,Lung Cancer
+29.0,Female,Yes,3.94,Bronchitis
+67.0,Female,No,2.12,Asthma
+39.0,Male,No,5.24,Asthma
+58.0,Female,Yes,3.46,Bronchitis
+79.0,,No,5.11,Bronchitis
+85.0,Male,Yes,3.03,COPD
+84.0,Male,No,5.92,Bronchitis
+70.0,Female,No,4.85,Asthma
+55.0,Female,No,5.83,Lung Cancer
+,Female,No,3.57,Asthma
+46.0,Female,,3.37,COPD
+21.0,Male,Yes,4.78,Bronchitis
+50.0,Female,No,5.4,Lung Cancer
+76.0,Male,No,5.82,Asthma
+85.0,Male,Yes,2.62,Lung Cancer
+48.0,Female,Yes,4.99,Pneumonia
+34.0,Female,No,2.05,Asthma
+31.0,Female,Yes,3.73,Pneumonia
+47.0,Male,No,1.9,Lung Cancer
+43.0,Male,Yes,2.74,Bronchitis
+40.0,Male,Yes,5.66,Bronchitis
+29.0,Male,No,1.73,Bronchitis
+37.0,Female,Yes,4.16,Pneumonia
+33.0,Male,No,3.96,Bronchitis
+53.0,Male,Yes,1.6,COPD
+77.0,Female,Yes,2.63,Asthma
+41.0,Male,Yes,3.81,Asthma
+,Male,No,1.94,Lung Cancer
+55.0,Female,No,5.0,Pneumonia
+64.0,Male,Yes,5.86,Asthma
+55.0,Male,No,2.07,Pneumonia
+41.0,Male,No,1.93,Lung Cancer
+80.0,Male,,3.27,Bronchitis
+75.0,Female,Yes,4.74,Lung Cancer
+52.0,Male,No,2.41,COPD
+64.0,Female,Yes,1.1,Bronchitis
+55.0,Male,Yes,3.71,Bronchitis
+37.0,Female,Yes,2.96,Lung Cancer
+57.0,Female,Yes,3.1,COPD
+86.0,Male,No,5.84,Pneumonia
+42.0,Male,No,4.47,Lung Cancer
+35.0,Male,Yes,4.6,Asthma
+78.0,Female,No,3.81,Asthma
+88.0,Male,No,5.87,Lung Cancer
+87.0,Male,No,4.44,Pneumonia
+40.0,Male,No,5.48,Asthma
+31.0,Female,No,4.68,Bronchitis
+35.0,Female,No,2.45,Lung Cancer
+33.0,Male,Yes,2.52,Bronchitis
+80.0,Male,Yes,4.91,Asthma
+65.0,Male,Yes,2.48,Pneumonia
+51.0,Female,,,Bronchitis
+34.0,,No,2.25,Asthma
+63.0,Female,Yes,5.08,COPD
+60.0,Male,No,5.15,COPD
+73.0,Male,Yes,4.01,COPD
+63.0,Male,Yes,1.93,Asthma
+24.0,Female,Yes,3.71,Lung Cancer
+46.0,Female,No,2.41,Pneumonia
+62.0,Male,No,2.62,Asthma
+50.0,Female,No,2.76,Bronchitis
+36.0,Male,Yes,1.32,Pneumonia
+73.0,Male,Yes,5.93,Lung Cancer
+81.0,Female,No,1.16,Asthma
+51.0,Female,Yes,4.31,Lung Cancer
+32.0,Female,No,4.23,Asthma
+54.0,Male,Yes,2.78,Bronchitis
+,Male,Yes,4.37,Pneumonia
+48.0,Male,Yes,4.65,Pneumonia
+89.0,Female,No,,Lung Cancer
+44.0,Male,No,1.57,Lung Cancer
+41.0,Female,Yes,4.28,Pneumonia
+85.0,Female,No,,COPD
+64.0,Female,,1.14,Pneumonia
+88.0,Male,No,3.07,Asthma
+63.0,Female,No,3.34,Pneumonia
+,Female,Yes,4.52,Pneumonia
+73.0,Female,Yes,,Bronchitis
+48.0,Female,No,,Bronchitis
+35.0,Female,No,4.43,Bronchitis
+39.0,Female,,3.84,Lung Cancer
+65.0,Female,Yes,2.75,Pneumonia
+86.0,Female,Yes,4.53,Bronchitis
+84.0,Female,No,3.69,Asthma
+77.0,Female,No,3.35,Bronchitis
+72.0,Male,No,3.56,Pneumonia
+20.0,Male,No,4.18,COPD
+85.0,Female,Yes,4.3,Bronchitis
+48.0,Female,Yes,2.44,Lung Cancer
+27.0,Male,No,1.78,Asthma
+48.0,Male,Yes,4.2,Pneumonia
+70.0,Male,Yes,5.36,COPD
+,Female,Yes,3.05,Asthma
+22.0,Female,Yes,1.85,COPD
+,Female,,4.78,COPD
+54.0,Female,Yes,5.16,Lung Cancer
+88.0,Male,Yes,5.4,Bronchitis
+39.0,Female,Yes,4.03,Lung Cancer
+58.0,Male,Yes,5.3,Lung Cancer
+23.0,Male,No,1.08,Lung Cancer
+38.0,Female,No,1.54,Asthma
+64.0,Male,Yes,1.46,Bronchitis
+,Male,,4.56,Bronchitis
+32.0,Male,No,1.35,Asthma
+32.0,Male,No,3.48,Lung Cancer
+79.0,Female,No,3.36,Lung Cancer
+76.0,,Yes,2.55,COPD
+71.0,Male,No,5.35,COPD
+72.0,Female,No,1.85,Pneumonia
+62.0,Male,Yes,2.76,COPD
+61.0,Female,Yes,4.87,Bronchitis
+45.0,Female,Yes,1.15,Asthma
+42.0,Female,Yes,4.36,Lung Cancer
+,Female,No,,Pneumonia
+47.0,Female,Yes,5.66,COPD
+28.0,Male,No,5.38,Pneumonia
+39.0,Female,No,2.6,Asthma
+75.0,,Yes,3.93,Asthma
+58.0,Male,Yes,1.39,Pneumonia
+70.0,Female,No,2.29,Pneumonia
+31.0,Male,No,1.47,Pneumonia
+74.0,Female,Yes,,Lung Cancer
+30.0,Male,Yes,5.38,Bronchitis
+45.0,Male,Yes,2.74,COPD
+61.0,Female,,3.81,COPD
+46.0,Female,No,3.17,COPD
+57.0,Female,No,,Pneumonia
+62.0,Male,Yes,2.48,Pneumonia
+38.0,Female,No,4.14,Lung Cancer
+83.0,Male,No,3.1,Lung Cancer
+25.0,Male,Yes,1.31,Lung Cancer
+65.0,Male,Yes,3.45,Lung Cancer
+61.0,Male,Yes,,Asthma
+84.0,Male,No,1.49,Lung Cancer
+78.0,Male,No,1.35,Lung Cancer
+71.0,Female,Yes,,Lung Cancer
+66.0,Male,No,4.82,COPD
+26.0,Male,,4.62,COPD
+30.0,Male,No,3.83,COPD
+80.0,Female,Yes,3.34,Bronchitis
+87.0,Female,No,5.44,Asthma
+44.0,Male,No,4.83,Pneumonia
+31.0,Female,No,5.06,Lung Cancer
+45.0,Male,No,5.07,COPD
+31.0,Female,Yes,,Asthma
+62.0,Male,No,3.29,Lung Cancer
+70.0,Female,Yes,5.32,Bronchitis
+56.0,Female,Yes,5.63,Pneumonia
+65.0,Female,Yes,1.12,Lung Cancer
+72.0,Male,Yes,1.26,Pneumonia
+73.0,Male,Yes,2.39,Bronchitis
+76.0,Female,No,5.37,Asthma
+23.0,Female,No,2.94,Pneumonia
+68.0,Male,No,1.6,Pneumonia
+26.0,Female,No,1.4,Asthma
+30.0,Male,Yes,1.78,Pneumonia
+73.0,Male,No,2.25,COPD
+64.0,Male,Yes,3.44,Asthma
+47.0,,No,5.93,Lung Cancer
+76.0,Female,,3.21,Lung Cancer
+45.0,Female,No,3.59,Asthma
+44.0,Male,No,3.61,COPD
+73.0,Female,No,3.7,Bronchitis
+48.0,Male,No,3.59,Lung Cancer
+55.0,Male,No,1.04,Lung Cancer
+33.0,Male,Yes,1.01,COPD
+54.0,Male,No,1.49,Pneumonia
+49.0,Male,No,1.51,Asthma
+36.0,Male,Yes,4.52,COPD
+86.0,Female,No,,COPD
+49.0,Female,Yes,5.47,COPD
+64.0,Female,No,5.64,COPD
+70.0,Female,No,5.88,Pneumonia
+66.0,Male,Yes,5.7,Bronchitis
+72.0,Male,No,2.36,COPD
+83.0,Female,No,3.55,COPD
+57.0,,Yes,1.88,Asthma
+83.0,Female,Yes,5.03,Lung Cancer
+26.0,Female,No,5.44,Pneumonia
+,Female,Yes,5.26,COPD
+60.0,Female,No,3.17,Bronchitis
+29.0,Female,,4.79,Bronchitis
+76.0,Female,No,1.49,Bronchitis
+26.0,Male,Yes,1.2,Asthma
+69.0,Male,Yes,4.77,Bronchitis
+71.0,Male,Yes,3.13,Asthma
+52.0,Male,Yes,5.98,Pneumonia
+20.0,Female,Yes,1.49,Bronchitis
+72.0,Male,Yes,5.28,Lung Cancer
+,Female,Yes,3.4,COPD
+53.0,Male,Yes,,Pneumonia
+23.0,Female,Yes,5.09,Lung Cancer
+23.0,Male,Yes,2.49,Bronchitis
+62.0,Male,No,5.75,Pneumonia
+23.0,Female,Yes,1.76,Pneumonia
+20.0,Female,No,1.41,Pneumonia
+69.0,Female,No,3.16,Asthma
+80.0,Male,Yes,5.14,Lung Cancer
+54.0,Male,Yes,,Bronchitis
+43.0,Male,No,4.65,Bronchitis
+55.0,Female,,2.05,Bronchitis
+69.0,Male,Yes,5.74,Asthma
+62.0,Male,Yes,1.3,Asthma
+46.0,Male,,5.49,Pneumonia
+51.0,Male,Yes,2.52,Bronchitis
+37.0,Male,Yes,3.5,Lung Cancer
+47.0,Female,Yes,3.11,Asthma
+48.0,Female,Yes,1.86,Asthma
+35.0,Male,Yes,2.79,Lung Cancer
+,Female,No,1.96,Asthma
+50.0,Male,Yes,1.94,COPD
+23.0,Female,Yes,3.45,Lung Cancer
+56.0,Male,No,4.99,COPD
+36.0,Female,Yes,3.84,Pneumonia
+58.0,Female,No,5.47,Pneumonia
+67.0,Female,Yes,4.18,Asthma
+65.0,Female,No,4.45,Lung Cancer
+67.0,Female,No,4.34,Asthma
+58.0,Female,Yes,3.25,Lung Cancer
+23.0,Female,No,4.45,Asthma
+49.0,Male,Yes,1.35,Pneumonia
+49.0,Male,No,5.3,Pneumonia
+41.0,Male,Yes,4.89,Asthma
+85.0,Male,Yes,2.23,Lung Cancer
+31.0,Female,Yes,4.84,Bronchitis
+55.0,Female,No,1.06,Lung Cancer
+37.0,Female,Yes,2.09,Asthma
+,Male,Yes,1.33,Lung Cancer
+20.0,Male,Yes,4.9,COPD
+77.0,Male,No,4.78,Lung Cancer
+25.0,Female,Yes,5.07,Pneumonia
+89.0,Male,No,1.02,Pneumonia
+63.0,Female,No,3.51,COPD
+43.0,Male,No,4.52,Lung Cancer
+38.0,,Yes,1.78,Bronchitis
+37.0,Male,,,Lung Cancer
+49.0,Female,No,1.42,Pneumonia
+61.0,Male,Yes,1.91,Pneumonia
+52.0,Male,Yes,3.38,Asthma
+31.0,Female,No,4.27,Pneumonia
+46.0,Female,No,1.73,Asthma
+58.0,Male,Yes,1.93,Pneumonia
+28.0,Female,No,2.02,Pneumonia
+40.0,Male,Yes,2.19,Bronchitis
+48.0,Female,No,2.13,Asthma
+52.0,Male,,2.98,Asthma
+34.0,Male,No,3.19,Asthma
+21.0,Male,Yes,4.88,Pneumonia
+71.0,Male,Yes,4.6,Pneumonia
+63.0,Female,No,1.63,Lung Cancer
+73.0,Male,Yes,1.24,Asthma
+37.0,Female,Yes,5.39,COPD
+22.0,Female,Yes,1.4,Asthma
+26.0,Female,No,1.74,Asthma
+62.0,Male,No,1.11,Bronchitis
+57.0,Female,No,4.14,COPD
+56.0,Female,,3.91,COPD
+77.0,Female,No,5.93,Bronchitis
+52.0,Male,,,Bronchitis
+78.0,Female,Yes,3.05,Asthma
+30.0,,Yes,2.86,Lung Cancer
+87.0,Female,No,2.48,Bronchitis
+87.0,Female,Yes,1.76,COPD
+41.0,Male,No,1.69,COPD
+85.0,Male,Yes,1.66,Asthma
+63.0,Female,No,1.57,Lung Cancer
+25.0,Female,Yes,,Pneumonia
+61.0,Female,Yes,2.53,Bronchitis
+44.0,Female,No,5.81,Bronchitis
+76.0,Male,Yes,3.89,Asthma
+74.0,Male,Yes,5.94,Lung Cancer
+,Male,No,2.86,COPD
+33.0,Male,Yes,3.29,COPD
+58.0,Female,Yes,2.62,Pneumonia
+47.0,Female,No,1.91,COPD
+70.0,Male,No,1.72,Bronchitis
+68.0,Male,No,5.73,Pneumonia
+28.0,Female,No,5.93,Lung Cancer
+77.0,Female,No,1.22,Pneumonia
+64.0,Female,Yes,1.75,Lung Cancer
+41.0,Female,,3.12,COPD
+51.0,Female,No,1.93,Asthma
+88.0,Male,Yes,2.82,Pneumonia
+88.0,Male,Yes,1.65,Pneumonia
+61.0,Female,Yes,3.28,Bronchitis
+72.0,Female,Yes,2.36,Bronchitis
+78.0,Male,Yes,2.76,Lung Cancer
+58.0,Female,No,1.47,Asthma
+34.0,Male,Yes,3.14,Bronchitis
+48.0,Male,No,5.92,Bronchitis
+22.0,,Yes,2.64,COPD
+,Male,No,5.38,COPD
+48.0,Female,Yes,5.22,Bronchitis
+25.0,Male,No,,Asthma
+31.0,Female,No,4.3,Bronchitis
+57.0,Female,No,5.28,Lung Cancer
+38.0,Female,No,1.38,Lung Cancer
+86.0,Female,No,3.31,Bronchitis
+27.0,Male,No,5.95,Lung Cancer
+27.0,Female,No,4.85,Pneumonia
+66.0,Male,No,,Lung Cancer
+23.0,Male,No,4.9,Bronchitis
+70.0,Female,Yes,5.37,Lung Cancer
+86.0,,No,4.53,Bronchitis
+64.0,Female,No,4.8,COPD
+27.0,Female,Yes,3.62,Bronchitis
+35.0,Male,No,5.62,Lung Cancer
+86.0,Female,No,5.13,Bronchitis
+28.0,Male,Yes,5.22,Asthma
+79.0,Male,Yes,4.37,Bronchitis
+34.0,Female,No,2.52,Bronchitis
+,Female,Yes,1.18,Asthma
+41.0,Female,No,5.68,Asthma
+43.0,Male,No,3.93,Asthma
+63.0,Female,No,2.49,Pneumonia
+20.0,Male,Yes,,Bronchitis
+29.0,Male,No,5.15,Asthma
+75.0,Female,No,5.18,Asthma
+69.0,Female,Yes,5.07,COPD
+31.0,Female,No,4.23,Pneumonia
+79.0,Male,No,2.83,Bronchitis
+45.0,Female,No,2.52,Lung Cancer
+60.0,Male,No,1.04,Pneumonia
+55.0,Female,No,5.17,Pneumonia
+42.0,Female,No,1.44,COPD
+62.0,Male,Yes,4.15,Bronchitis
+25.0,Male,No,3.52,Bronchitis
+88.0,Female,No,3.63,Asthma
+,Female,Yes,5.63,Asthma
+44.0,Female,No,1.16,Pneumonia
+37.0,Female,No,4.87,COPD
+81.0,Female,Yes,1.26,Bronchitis
+32.0,Male,Yes,1.19,COPD
+62.0,Male,Yes,3.15,Lung Cancer
+,Male,Yes,4.95,Asthma
+78.0,Female,Yes,3.65,Pneumonia
+79.0,Male,Yes,1.15,COPD
+82.0,Male,No,1.2,Asthma
+76.0,Male,No,4.06,Pneumonia
+70.0,Female,No,5.03,Asthma
+75.0,Male,Yes,3.19,Bronchitis
+51.0,Male,Yes,5.0,Lung Cancer
+28.0,Female,No,4.05,Asthma
+87.0,Male,No,2.12,COPD
+65.0,Female,No,4.07,Bronchitis
+86.0,Male,No,4.14,Asthma
+45.0,,Yes,4.67,Bronchitis
+27.0,Female,Yes,4.1,Lung Cancer
+25.0,Male,No,5.85,Lung Cancer
+43.0,,Yes,1.99,Pneumonia
+67.0,Female,Yes,5.76,Pneumonia
+64.0,Male,No,3.69,Pneumonia
+32.0,Male,Yes,4.36,Bronchitis
+88.0,Female,,1.5,Pneumonia
+44.0,Male,Yes,,COPD
+39.0,Male,Yes,,Bronchitis
+85.0,Male,No,4.53,Bronchitis
+64.0,Female,No,1.2,Pneumonia
+66.0,Female,Yes,3.73,Pneumonia
+82.0,Female,No,1.44,Bronchitis
+74.0,Female,No,5.98,Lung Cancer
+38.0,Female,No,5.49,Lung Cancer
+,,Yes,1.11,Pneumonia
+72.0,Female,Yes,5.29,Lung Cancer
+45.0,Male,No,5.6,COPD
+33.0,Female,No,2.77,COPD
+64.0,Female,Yes,4.6,COPD
+63.0,Male,No,3.21,Bronchitis
+84.0,Male,Yes,4.28,Bronchitis
+70.0,Male,No,,Bronchitis
+42.0,Male,Yes,3.12,Bronchitis
+75.0,,Yes,1.73,Pneumonia
+,Female,Yes,5.16,Lung Cancer
+79.0,Male,Yes,3.0,Lung Cancer
+78.0,Male,No,5.47,Pneumonia
+52.0,Female,Yes,3.48,COPD
+38.0,Female,Yes,3.72,Asthma
+47.0,Female,No,,Bronchitis
+71.0,Male,No,5.43,Asthma
+68.0,Female,No,1.85,Asthma
+56.0,Male,Yes,3.37,COPD
+45.0,Female,Yes,5.86,Asthma
+59.0,Male,No,2.86,Asthma
+57.0,Female,Yes,2.86,COPD
+73.0,Male,No,,Lung Cancer
+41.0,Male,Yes,1.57,Pneumonia
+35.0,Male,Yes,,Asthma
+,Male,Yes,4.85,Bronchitis
+54.0,Male,No,5.85,COPD
+79.0,Male,Yes,4.87,Asthma
+64.0,Female,No,2.22,Lung Cancer
+65.0,Female,No,1.2,Lung Cancer
+74.0,Female,Yes,,Bronchitis
+45.0,Female,No,,Asthma
+44.0,Male,No,2.56,Bronchitis
+25.0,Male,No,3.93,Lung Cancer
+42.0,Male,,2.07,Pneumonia
+83.0,Male,Yes,5.45,Lung Cancer
+62.0,Female,Yes,5.97,COPD
+42.0,Male,Yes,1.43,Pneumonia
+49.0,Female,,5.31,Bronchitis
+37.0,Female,No,2.95,Lung Cancer
+40.0,,Yes,3.62,COPD
+76.0,,No,5.57,Pneumonia
+42.0,,Yes,5.87,COPD
+64.0,Male,Yes,2.31,Pneumonia
+63.0,Male,Yes,2.06,Pneumonia
+66.0,Female,No,1.4,Pneumonia
+59.0,Male,No,3.81,Bronchitis
+70.0,Female,Yes,1.07,Pneumonia
+61.0,Male,Yes,3.06,Pneumonia
+26.0,Male,No,1.37,COPD
+67.0,Male,No,1.2,Bronchitis
+25.0,Male,Yes,5.18,COPD
+28.0,Male,Yes,2.05,Pneumonia
+76.0,Male,No,2.64,COPD
+50.0,Male,No,5.35,Bronchitis
+40.0,Male,No,4.73,COPD
+59.0,Male,No,2.1,Bronchitis
+64.0,Male,No,,Lung Cancer
+68.0,Male,Yes,4.58,Pneumonia
+39.0,Male,Yes,2.95,Bronchitis
+60.0,,Yes,2.73,Asthma
+85.0,Male,Yes,3.26,Asthma
+44.0,Male,No,4.74,Asthma
+77.0,Male,No,5.51,Bronchitis
+60.0,Male,Yes,1.25,Pneumonia
+57.0,Female,,,Pneumonia
+25.0,Female,Yes,3.34,Bronchitis
+64.0,Male,No,5.43,Pneumonia
+33.0,Male,Yes,2.81,Pneumonia
+85.0,Male,Yes,5.66,Asthma
+59.0,Female,Yes,4.15,COPD
+22.0,Male,No,5.67,Lung Cancer
+43.0,Male,Yes,4.79,Bronchitis
+38.0,Female,No,1.52,Bronchitis
+,Male,Yes,4.81,Asthma
+25.0,Female,No,5.72,Lung Cancer
+47.0,Female,Yes,4.4,Asthma
+49.0,Male,No,4.94,Asthma
+45.0,Female,Yes,2.02,Pneumonia
+,Female,Yes,3.13,Bronchitis
+55.0,,Yes,1.02,Asthma
+36.0,Male,Yes,4.89,Bronchitis
+46.0,Male,Yes,3.76,Asthma
+58.0,,Yes,5.3,Lung Cancer
+88.0,,Yes,2.82,Pneumonia
+38.0,Female,,5.72,Bronchitis
+34.0,,No,3.84,Pneumonia
+,Female,No,2.54,Lung Cancer
+67.0,Male,Yes,3.78,Asthma
+79.0,Male,Yes,4.28,Lung Cancer
+,Male,Yes,2.29,Bronchitis
+22.0,Male,No,5.2,COPD
+51.0,Male,Yes,5.69,Bronchitis
+77.0,Male,No,1.83,COPD
+,Female,,5.26,Asthma
+51.0,Male,Yes,1.95,COPD
+23.0,Female,No,2.94,Pneumonia
+43.0,Male,No,,Asthma
+30.0,Female,No,3.94,Asthma
+,Male,,3.91,COPD
+38.0,Female,Yes,1.39,COPD
+54.0,Female,Yes,4.85,COPD
+74.0,Male,No,5.77,Bronchitis
+22.0,Male,No,5.43,Asthma
+62.0,Female,Yes,5.97,COPD
+59.0,Female,Yes,3.8,Lung Cancer
+50.0,,Yes,2.86,Pneumonia
+67.0,Male,Yes,5.55,COPD
+78.0,Female,No,3.8,Pneumonia
+37.0,Male,Yes,1.72,Asthma
+32.0,Male,Yes,5.18,COPD
+49.0,Female,No,5.56,Lung Cancer
+72.0,Male,Yes,2.61,Lung Cancer
+41.0,Male,Yes,2.08,Pneumonia
+52.0,Female,Yes,2.51,Pneumonia
+22.0,Female,No,,Asthma
+65.0,Female,,,Pneumonia
+63.0,Male,,,Bronchitis
+75.0,Male,No,2.5,Pneumonia
+78.0,Male,No,4.61,Lung Cancer
+33.0,Female,No,2.46,Lung Cancer
+,Female,No,3.32,Bronchitis
+46.0,,Yes,5.47,COPD
+44.0,Male,Yes,5.24,Bronchitis
+56.0,Female,No,,COPD
+33.0,Male,No,2.55,Asthma
+83.0,Male,No,3.56,COPD
+22.0,,Yes,4.94,COPD
+,Male,No,2.36,Asthma
+58.0,Female,Yes,1.93,Bronchitis
+46.0,Male,Yes,1.26,COPD
+51.0,Male,Yes,2.92,Pneumonia
+,Female,Yes,4.7,COPD
+24.0,Male,No,3.49,COPD
+86.0,Female,No,3.5,Bronchitis
+81.0,,No,2.75,Pneumonia
+77.0,Female,No,5.53,Bronchitis
+39.0,Female,Yes,5.62,Asthma
+44.0,,No,5.58,Bronchitis
+72.0,Female,Yes,3.34,Lung Cancer
+80.0,Male,No,3.27,Bronchitis
+24.0,,,1.52,Pneumonia
+27.0,Female,Yes,5.49,Bronchitis
+39.0,Female,,,Asthma
+87.0,Male,Yes,1.36,Lung Cancer
+68.0,Male,Yes,3.89,COPD
+44.0,Male,No,1.14,Lung Cancer
+60.0,,Yes,1.25,Pneumonia
+20.0,,Yes,1.97,Lung Cancer
+86.0,Female,No,5.53,Asthma
+37.0,Male,No,2.36,COPD
+81.0,Female,Yes,4.51,Pneumonia
+,Female,,3.4,Asthma
+73.0,Female,No,3.7,Bronchitis
+26.0,Male,No,2.39,COPD
+21.0,Female,Yes,3.08,Lung Cancer
+58.0,Female,No,1.1,COPD
+43.0,Male,Yes,2.87,Bronchitis
+,,No,3.81,Bronchitis
+83.0,Female,No,,Asthma
+,Female,No,5.93,Lung Cancer
+52.0,Female,No,5.66,COPD
+77.0,Male,Yes,2.48,Asthma
+75.0,,Yes,2.29,Bronchitis
+,Male,Yes,5.12,Lung Cancer
+,Female,No,4.11,COPD
+55.0,Male,Yes,5.25,Lung Cancer
+29.0,Female,No,3.36,Asthma
+35.0,Female,Yes,3.8,COPD
+59.0,Female,Yes,1.05,Lung Cancer
+21.0,,Yes,1.5,COPD
